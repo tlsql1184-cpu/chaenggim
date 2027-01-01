@@ -108,6 +108,7 @@ def subset_fonts(fonts_dir: Path, text: str):
         try:
             opts = subset.Options()
             opts.flavor = "woff2"
+            opts.font_number = 0  # TTC collections (fonts-noto-cjk in CI) need an explicit face index
             opts.layout_features = ["*"]
             opts.name_IDs = ["*"]
             opts.notdef_outline = True
