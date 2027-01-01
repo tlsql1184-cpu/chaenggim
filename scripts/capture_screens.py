@@ -170,7 +170,7 @@ def main():
             shot(q, "16-question-weekly-mobile.png")
             scroll_to(q, "text=4주 흐름")
             shot(q, "17-question-series-mobile.png")
-            q.goto(base + "c/products-food-wine/", wait_until="networkidle")
+            q.goto(base + "c/products-fashion-jewelry/", wait_until="networkidle")
             q.wait_for_timeout(250)
             shot(q, "18-category-mobile.png")
             q.goto(base + "analysis/", wait_until="networkidle")

@@ -7,7 +7,7 @@ GenRank.com 개발 트랙 출품작(참가 번호 1202, v2 재제출). 부모님
 - 실서비스(정적): **https://tlsql1184-cpu.github.io/chaenggim/** — GitHub Pages
 - 저장소: **https://github.com/tlsql1184-cpu/chaenggim**
 - 시연 영상: **https://youtu.be/Zlwk73GJfDE** (2027-01-01 공개 · 81.9초)
-- 데이터 출처: **출처: GenRank.com** · 측정 주 `2026-53주` (`2026-12-27`) · 선물 질문 24개 · 답변 144/144 정상 · 브랜드 80개 · 카테고리 8개 · 정적 페이지 **116개** · 테스트 **60개**(단위 48 + Playwright E2E 12) 통과
+- 데이터 출처: **출처: GenRank.com** · 측정 주 `2026-53주` (`2026-12-27`) · 선물 질문 24개 · 답변 144/144 정상 · 브랜드 80개 · 카테고리 8개 · 정적 페이지 **116개** · 테스트 **61개**(단위 49 + Playwright E2E 12) 통과
 - 실화면 갤러리: **[`docs/screens/`](docs/screens/)** (390×844 휴대폰 19장 · 320×568 2장 · 데스크톱 1280×900 6장 · 빈 결과·오류 상태 6장 = 33장) — 이 문서 아래에 그대로 실었습니다.
 
 ---
@@ -175,17 +175,17 @@ GenRank.com 개발 트랙 출품작(참가 번호 1202, v2 재제출). 부모님
 
 \* 33번은 동기화가 실제로 실패했을 때 자동으로 뜨는 화면을 확인하려고, 같은 데이터셋에 실패 안내 문구를 넣어 빌드해 찍은 상태 예시입니다(평상시 배포본에는 뜨지 않습니다).
 
-### 테스트 (60개 통과)
+### 테스트 (61개 통과)
 
 ```bash
-python3 -m unittest discover -s tests -v      # 단위 48 + Playwright E2E 12 = 60 tests OK (2027-01-01)
+python3 -m unittest discover -s tests -v      # 단위 49 + Playwright E2E 12 = 61 tests OK (2027-01-01)
 ```
 
 - [`tests/test_build.py`](tests/test_build.py) (21): 산출물 불변식 — 필수 페이지, `grk_` 키 비노출, 런타임 API 0회, robots·sitemap, 모든 페이지 메타·`출처: GenRank.com`·`noindex` 0건, 내부 링크, og:image, 디자인 금지 요소, 집계 단위 테스트.
-- [`tests/test_v2.py`](tests/test_v2.py) (27): 떠보기 카드(브랜드·AI 이름 비노출), 두 갈래·주별 비교·4주 흐름 섹션, 동기화 실패 배너(모든 페이지), 빈 데이터셋·빈 질문 빌드, 첫 측정 질문, 4주 패널·주별 diff·자카드·단독 픽 계산, 캐시 손상 복구, 429→503 재시도 후 성공, 500 3회 후 GenRankError, 요청 예산, `/runs` 실패 폴백, 질문 실패를 건너뛰고 데이터셋을 쓰는 동기화, 실데이터(24질문·775이름·15쌍·떠보기 문구에 브랜드/AI 이름 없음).
+- [`tests/test_v2.py`](tests/test_v2.py) (28): 떠보기 카드(브랜드·AI 이름 비노출), 두 갈래·주별 비교·4주 흐름 섹션, 동기화 실패 배너(모든 페이지), 빈 데이터셋·빈 질문 빌드, 첫 측정 질문, 4주 패널·주별 diff·자카드·단독 픽 계산, 캐시 손상 복구, 429→503 재시도 후 성공, 500 3회 후 GenRankError, 요청 예산, `/runs` 실패 폴백, 질문 실패를 건너뛰고 데이터셋을 쓰는 동기화, 실데이터(24질문·775이름·15쌍·떠보기 문구에 브랜드/AI 이름 없음).
 - [`tests/test_e2e.py`](tests/test_e2e.py) (12, Playwright Chromium): 390×844·320×568 가로 넘침 0, 누르는 칸 44px 이상, 두 갈래 전환·검색 0건 빈 상태·초기화, 히든픽 대체 안내, 떠보기 카드 왕복(상대 선택 → 답 링크 → 준비표 반영 → 지우기), 후보 선택·새로고침 유지·.ics 5개 일정·카드 PNG 다운로드·주소 복사, 지난 날짜/먼 날짜/잘못된 주소, 오프라인 배너, 저장 차단 배너, 데이터 손상 배너, 떠보기 페이지 기본값.
 
-> Playwright(Chromium)가 없는 환경(GitHub Actions 기본 실행)에서는 E2E 12개가 자동으로 건너뛰어지고 단위 48개가 돌아갑니다. 로컬에서는 `LD_LIBRARY_PATH`에 브라우저 라이브러리 경로를 잡아 60개 전부 통과했습니다.
+> Playwright(Chromium)가 없는 환경(GitHub Actions 기본 실행)에서는 E2E 12개가 자동으로 건너뛰어지고 단위 49개가 돌아갑니다. 로컬에서는 `LD_LIBRARY_PATH`에 브라우저 라이브러리 경로를 잡아 61개 전부 통과했습니다.
 
 ---
 
@@ -212,7 +212,7 @@ data/dataset.json       화면에 쓰는 가공 데이터 (sync가 생성)
 site/                   배포 산출물 (정적 HTML·CSS·JS·OG 그림·글꼴)
 docs/screens/           실화면 스크린샷 33장 (390·320·데스크톱·상태 화면)
 docs/v2-changes.md      1차 심사평 → v2 반영 대조표
-tests/                  test_build.py (21) · test_v2.py (27) · test_e2e.py (12)
+tests/                  test_build.py (21) · test_v2.py (28) · test_e2e.py (12)
 .github/workflows/deploy.yml  월요일 06:00 KST 주간 재빌드 + Pages 배포
 ```
 
@@ -226,7 +226,7 @@ tests/                  test_build.py (21) · test_v2.py (27) · test_e2e.py (12
 | `/hint/` | 떠보기 카드 (브랜드·AI 이름 없이 세 가지 선택지 → 답 링크) | https://tlsql1184-cpu.github.io/chaenggim/hint/?rel=parents |
 | `/analysis/` | AI 6곳 성향표·자카드 6×6·질문별 합의도·주별 변화·4주 흐름 전체 표 | https://tlsql1184-cpu.github.io/chaenggim/analysis/ |
 | `/q/{slug}/` (24개) | 질문 원문, AI 6곳이 부른 이름 순위(뱃지), 두 갈래, 지난 주 비교, 4주 흐름, AI별 분열표, 인용 출처 | https://tlsql1184-cpu.github.io/chaenggim/q/food-wine-best-wine-gift/ |
-| `/c/{key}/` (8개) | 카테고리 상위 10개·점수·지난 에디션 순위, 이 카테고리의 선물 질문 | https://tlsql1184-cpu.github.io/chaenggim/c/products-food-wine/ |
+| `/c/{key}/` (8개) | 카테고리 상위 10개·점수·지난 에디션 순위, 이 카테고리의 선물 질문 | https://tlsql1184-cpu.github.io/chaenggim/c/products-fashion-jewelry/ |
 | `/b/{slug}/` (80개) | 브랜드: 이 이름을 부른 선물 질문, 카테고리 순위, 공식 홈페이지 | https://tlsql1184-cpu.github.io/chaenggim/b/j-estina/ |
 | `/how/` | 계산 원칙·출처·라이선스·한계·v2 계산식·상태 화면·AI 사용 범위 | https://tlsql1184-cpu.github.io/chaenggim/how/ |
 | `/sitemap.xml`, `/robots.txt`, `/404.html` | 색인·안내 | https://tlsql1184-cpu.github.io/chaenggim/sitemap.xml |

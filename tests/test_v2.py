@@ -511,6 +511,26 @@ class RealDatasetTest(unittest.TestCase):
             for s in surfaces:
                 self.assertNotIn(s, phrase, (slug, s))
 
+    def test_readme_example_urls_exist_in_build(self):
+        import re as _re
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        base = "https://tlsql1184-cpu.github.io/chaenggim/"
+        urls = sorted({u.rstrip("*") for u in _re.findall(r"https://tlsql1184-cpu\.github\.io/chaenggim/[^\s)\]`\"<]*", readme)})
+        self.assertGreater(len(urls), 5)
+        site, _ = build(self.ds, site_url=base.rstrip("/"))
+        try:
+            for u in urls:
+                path = u.split("#")[0].split("?")[0][len(base):]
+                if path.endswith((".xml", ".txt")) or path.startswith("assets/"):
+                    self.assertTrue((site / path).exists(), u)
+                    continue
+                target = site / path / "index.html" if path == "" or path.endswith("/") else site / path
+                self.assertTrue(target.exists(), f"README의 예시 주소가 빌드에 없음: {u}")
+            for img in _re.findall(r'src="(docs/screens/[^"]+)"', readme):
+                self.assertTrue((ROOT / img).exists(), img)
+        finally:
+            shutil.rmtree(site, ignore_errors=True)
+
     def test_real_build_has_v2_sections_and_no_secrets(self):
         site, b = build(self.ds, site_url="https://tlsql1184-cpu.github.io/chaenggim")
         try:
