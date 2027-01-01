@@ -22,6 +22,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
+CONFIG = ROOT / "config" / "sources.json"
+
+
+def load_blind_choices():
+    """Plain-language blind-hint phrases per question slug (config/sources.json blind_choices)."""
+    try:
+        cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+        return {k: str(v) for k, v in (cfg.get("blind_choices") or {}).items()}
+    except Exception:
+        return {}
 
 
 def _find_font(*candidates):
@@ -196,6 +206,9 @@ class Builder:
         self.site_url = (site_url or "").rstrip("/")
         self.repo_url = repo_url or ""
         self.is_fixture = bool(dataset.get("is_fixture"))
+        self.analysis = dataset.get("analysis") or {}
+        self.blind = load_blind_choices()
+        self.fallback_notice = dataset.get("fallback_notice") or ""
         ws = parse_iso(dataset.get("week_start") or "") or today
         self.week_start = ws
         self.week_label = week_label(ws)
@@ -233,6 +246,9 @@ class Builder:
             banner = ('<div class="fixture-banner" role="note"><div class="wrap"><b>샘플 데이터 미리보기</b> — '
                       '지금 화면의 브랜드·수치는 실제 GenRank.com 측정값이 아닙니다. API 키로 실제 측정을 불러와 다시 빌드하면 '
                       '이 배지가 사라집니다.</div></div>')
+        if self.fallback_notice:
+            banner += ('<div class="fallback-banner" role="alert"><div class="wrap"><b>지난 측정으로 보여 드려요</b> — '
+                       + esc(self.fallback_notice) + '</div></div>')
         canon = f'<link rel="canonical" href="{esc(canonical)}">' if canonical else ""
         og_url = f'<meta property="og:url" content="{esc(canonical)}">' if canonical else ""
         return f"""<!doctype html>
@@ -263,9 +279,12 @@ class Builder:
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 {banner}
+<noscript><div class="state-banner warn"><div class="wrap">자바스크립트를 켜면 날짜·관계에 맞춘 준비표와 떠보기 카드가 동작합니다. 지금도 이 화면의 이번 주 질문·후보·근거는 그대로 읽을 수 있어요.</div></div></noscript>
+<div class="state-banner" id="net-banner" role="status" hidden><div class="wrap">인터넷 연결이 끊겼어요. 이 화면은 이미 내려받은 데이터로 계속 계산되니 준비표·카드·캘린더 파일은 그대로 쓸 수 있어요.</div></div>
+<div class="state-banner" id="store-banner" role="status" hidden><div class="wrap">이 브라우저에서는 저장(localStorage)이 막혀 있어요. 체크·고른 후보는 이번 화면에서만 유지되고, 새로고침하면 사라집니다. 준비표 주소를 복사해 두면 다시 열 수 있어요.</div></div>
 <header class="top"><div class="wrap">
   <a class="wordmark" href="{root}"><span class="seal" aria-hidden="true">챙</span>챙김</a>
-  <nav aria-label="안내"><a href="{root}how/">계산 원칙</a><a href="{root}#thisweek">이번 주 질문</a><a href="{esc(self.d['site']['home'])}" rel="noopener">GenRank.com</a></nav>
+  <nav aria-label="안내"><a href="{root}how/">계산 원칙</a><a href="{root}analysis/">합의 지도</a><a href="{root}#thisweek">질문</a><a href="{esc(self.d['site']['home'])}" rel="noopener">GenRank.com</a></nav>
 </div></header>
 <main id="main" class="wrap">
 {body}
@@ -274,7 +293,7 @@ class Builder:
   <p class="src">출처: GenRank.com · 측정 주 {esc(self.week_label)} ({esc(self.edition)} 에디션, 방법론 {esc(self.d.get('methodology_version') or '')})</p>
   <p>GenRank.com Data 이용약관(3조)에 따라 순위·수치를 인용하고 요약합니다. AI 추천은 품질의 순위가 아니며, 브랜드에 대한 GenRank.com의 보증이 아닙니다.</p>
   <p>화면의 수치는 GenRank.com API v2 응답을 집계한 것입니다.{(' 저장소: ' + esc(self.repo_url)) if self.repo_url else ''}</p>
-  <nav aria-label="바닥글"><a href="{root}">준비표 만들기</a><a href="{root}how/">계산 원칙과 출처</a><a href="{esc(self.d['site']['api'])}" rel="noopener">GenRank API 문서</a><a href="{esc(self.d['site']['data_license'])}" rel="noopener">데이터 이용약관</a></nav>
+  <nav aria-label="바닥글"><a href="{root}">준비표 만들기</a><a href="{root}how/">계산 원칙과 출처</a><a href="{root}analysis/">이번 주 데이터 읽기</a><a href="{esc(self.d['site']['api'])}" rel="noopener">GenRank API 문서</a><a href="{esc(self.d['site']['data_license'])}" rel="noopener">데이터 이용약관</a></nav>
 </div></footer>
 {'<script src="' + root + 'assets/app.js" defer></script>' if script else ''}
 </body>
@@ -282,6 +301,114 @@ class Builder:
 """
 
     # ---- index --------------------------------------------------------
+    def _dots(self, on, total):
+        out = ['<span class="dots" aria-hidden="true">']
+        for i in range(total):
+            out.append(f'<span class="dot{" on" if i < on else ""}"></span>')
+        out.append("</span>")
+        return "".join(out)
+
+    def _pct(self, a, b):
+        return f"{round(a / b * 100)}%" if b else "0%"
+
+    def _blind_for(self, relation):
+        """Question slots a blind-hint card offers for a relation."""
+        rows = []
+        for slug in (relation.get("question_slugs") or [])[:3]:
+            phrase = self.blind.get(slug)
+            if phrase:
+                rows.append({"slug": slug, "phrase": phrase})
+        return rows
+
+    def _discoveries(self):
+        """Evidence-backed findings computed in assemble.cross_analysis (real numbers only)."""
+        a = self.analysis or {}
+        t = a.get("totals") or {}
+        w = a.get("weekly") or {}
+        if not t.get("unique_names"):
+            return []
+        qs = self.d.get("questions", {})
+        n = self.surfaces_total
+        items = []
+
+        all6 = a.get("all_surface_names") or []
+        all6_links = ", ".join(
+            f'<a href="q/{esc(x["question_slug"])}/">{esc(x["name"])}</a>' for x in all6[:4]) or "없음"
+        items.append(("all6", (
+            f"선물 질문 {len(qs)}개에서 AI {n}곳이 부른 이름은 모두 <b>{t['unique_names']:,}개</b>. "
+            f"그중 <b>{n}곳 모두가 같은 이름을 부른 선물은 <b>{t['all_surfaces']}개</b>뿐</b> — {all6_links}."),
+            f'<a href="analysis/#surfaces">AI별 합의 지도</a>'))
+
+        solo = t.get("single_surface", 0)
+        pw = (a.get("pairwise") or [{}])
+        close = pw[0] if pw else {}
+        far = pw[-1] if pw else {}
+        items.append(("solo", (
+            f"이름 <b>{t['unique_names']:,}개 가운데 <b>{solo:,}개({self._pct(solo, t['unique_names'])})</b>는 단 한 곳의 AI만 불렀어요. "
+            f"AI 두 곳이 함께 부른 이름의 비율(자카드)은 가장 가까운 짝 "
+            f"<b>{esc(close.get('a_name', ''))}×{esc(close.get('b_name', ''))} {round((close.get('jaccard') or 0) * 100)}%</b>, "
+            f"가장 먼 짝 {esc(far.get('a_name', ''))}×{esc(far.get('b_name', ''))} {round((far.get('jaccard') or 0) * 100)}%뿐이에요."),
+            '<a href="analysis/#surfaces">AI 6곳 성향표</a>'))
+
+        if w.get("new_total") or w.get("dropped_total"):
+            prev = w.get("prev_week") or "지난 주"
+            cur_pairs = sum(q.get("insight", {}).get("total_brands", 0) for q in qs.values())
+            items.append(("weekly", (
+                f"지난 주({esc(prev)})와 견주면 이번 주 이름 <b>{w.get('new_total', 0):,}개</b>가 새로 등장하고 "
+                f"<b>{w.get('dropped_total', 0):,}개</b>가 빠졌어요(이번 주 {cur_pairs:,}개 중 {self._pct(w.get('new_total', 0), cur_pairs)}가 새 얼굴). "
+                f"4주 내내 한 AI 이상이 이름을 부른 ‘스테디셀러’는 <b>{w.get('steady_4w', 0):,}개</b>."),
+                '<a href="analysis/#weekly">주별 변화</a>'))
+
+        ag = a.get("agreement") or []
+        if len(ag) >= 2:
+            hi, lo = ag[0], ag[-1]
+            items.append(("agree", (
+                f"질문마다 합의도는 극과 극 — ‘{esc(hi['text'])}’ 질문은 {hi['total_brands']}개 중 <b>{hi['multi_surface']}개({self._pct(hi['multi_surface'], hi['total_brands'])})</b>를 둘 이상이 함께 불렀고, "
+                f"‘{esc(lo['text'])}’ 질문은 이름 <b>{lo['total_brands']}개가 모두 단 한 곳만</b> 불렀어요(합의 0%)."),
+                f'<a href="q/{esc(hi["slug"])}/">가장 합의가 큰 질문</a> · <a href="q/{esc(lo["slug"])}/">가장 갈리는 질문</a>'))
+
+        hidden_top = sorted([x for x in ag if x.get("hidden_picks")], key=lambda x: (-x["hidden_picks"], x["text"]))
+        if hidden_top:
+            h = hidden_top[0]
+            items.append(("hidden", (
+                f"‘{esc(h['text'])}’ 질문은 {h['total_brands']}개 이름 중 <b>{h['hidden_picks']}개</b>가 "
+                f"‘단 한 AI만 부르고, 그 AI가 1순위로 꼽은’ 이름이에요. 그래서 챙김은 후보를 "
+                f"<b>안전빵</b>(여러 AI가 함께 부른 순)과 <b>히든픽</b>(한 곳만의 1순위) 두 갈래로 보여 줍니다."),
+                f'<a href="q/{esc(h["slug"])}/">이 질문의 히든픽</a>'))
+
+        mq = a.get("multi_question_names") or []
+        if mq:
+            top = mq[0]
+            items.append(("multi", (
+                f"<b>{t.get('names_in_multiple_questions', len(mq))}개</b> 이름은 서로 다른 선물 질문에서도 반복해 불렸어요. "
+                f"가장 여러 번 불린 이름은 <b>{esc(top['name'])}</b>({top['questions']}개 질문)."),
+                '<a href="analysis/#weekly">질문을 가로질러 불린 이름</a>'))
+        return items
+
+    def _weekly_changes(self):
+        qs = self.d.get("questions", {})
+        news, dropped, ups, steady = [], [], [], []
+        for slug, q in qs.items():
+            h = q.get("history") or {}
+            df = h.get("diff") or {}
+            for x in df.get("new") or []:
+                news.append({"slug": slug, "text": q["text"], "name": x["name"], "brand_slug": x.get("slug", ""),
+                             "sc": x["surface_count"], "best": x.get("best_rank")})
+            for x in df.get("dropped") or []:
+                dropped.append({"slug": slug, "text": q["text"], "name": x["name"], "sc": x["surface_count"]})
+            for x in df.get("up") or []:
+                ups.append({"slug": slug, "text": q["text"], "name": x["name"], "brand_slug": x.get("slug", ""),
+                            "sc": x["surface_count"], "prev": x["prev_surface_count"]})
+            for t in q.get("tally", []):
+                if t.get("is_steady") and t["surface_count"] >= 3:
+                    steady.append({"slug": slug, "text": q["text"], "name": t["name"], "brand_slug": t.get("slug", ""),
+                                   "sc": t["surface_count"], "named": t["named_count"]})
+        news.sort(key=lambda x: (-x["sc"], x["best"] or 99, x["name"]))
+        dropped.sort(key=lambda x: (-x["sc"], x["name"]))
+        ups.sort(key=lambda x: (-(x["sc"] - x["prev"]), x["name"]))
+        steady.sort(key=lambda x: (-x["sc"], -x["named"], x["name"]))
+        return news, dropped, ups, steady
+
     def build_index(self):
         d = self.d
         rels = d.get("relations", [])
@@ -293,7 +420,7 @@ class Builder:
         default_date = (self.today + dt.timedelta(days=21)).isoformat()
         form = f"""<form id="plan-form" class="form-col" novalidate>
   <h2>누구의 무슨 날인가요?</h2>
-  <p class="hint">관계와 날짜만 넣으면 오늘 할 일을 순서대로 보여 줍니다.</p>
+  <p class="hint">관계와 날짜만 넣으면 오늘 할 일을 순서대로 보여 줍니다. 브랜드 이름 없이 ‘떠보기 카드’로 상대 취향도 살짝 떠볼 수 있어요.</p>
   <fieldset>
     <legend>관계</legend>
     <div class="chips">{''.join(chips)}</div>
@@ -319,86 +446,173 @@ class Builder:
         parents = next((r for r in rels if r["key"] == "parents"), rels[0] if rels else None)
         if parents and parents.get("question_slugs"):
             q = d["questions"].get(parents["question_slugs"][0])
-        ssr = self._ssr_plan(q)
+        ssr = self._ssr_plan(q, parents)
 
         # this week's questions
         qrows = []
         for slug, qq in d.get("questions", {}).items():
             top = qq.get("tally", [])[:3]
             names = ", ".join(f'<b>{esc(t["name"])}</b> (AI {self.surfaces_total}곳 중 {t["surface_count"]}곳)' for t in top)
+            hist = qq.get("history") or {}
+            df = hist.get("diff") or {}
+            wnote = ""
+            if hist.get("first_measured"):
+                wnote = f" · 이번 주 처음 측정"
+            elif df:
+                wnote = f" · 지난 주 대비 새 이름 {df['new_count']}개·빠진 이름 {df['dropped_count']}개"
             qrows.append(f"""<li class="qrow">
   <h3><a href="q/{esc(slug)}/">{esc(qq['text'])}</a></h3>
-  <p class="qmeta">GenRank.com 질문 · {esc(self.week_label)} 측정 · 응답 {qq['answers_ok']}개 / {qq['answers_total']}개 · 브랜드 {qq['insight']['total_brands']}개</p>
+  <p class="qmeta">GenRank.com 질문 · {esc(self.week_label)} 측정 · 응답 {qq['answers_ok']}개 / {qq['answers_total']}개 · 브랜드 {qq['insight']['total_brands']}개{esc(wnote)}</p>
   <p class="qnames">{names}</p>
-  <p class="qlinks"><a href="q/{esc(slug)}/">이 질문의 AI 답 전체 보기</a><a href="{esc(qq['genrank_url'])}" rel="noopener">GenRank.com 원문</a></p>
+  <p class="qlinks"><a href="q/{esc(slug)}/">이 질문의 AI 답·지난 주 비교 보기</a><a href="{esc(qq['genrank_url'])}" rel="noopener">GenRank.com 원문</a></p>
 </li>""")
 
-        facts = []
-        for slug, qq in list(d.get("questions", {}).items())[:6]:
-            ins = qq.get("insight", {})
-            n = ins.get("surfaces_total", self.surfaces_total)
-            sentence = (f"‘{qq['text']}’ 질문에서 AI {n}곳은 모두 {ins.get('total_brands', 0)}개의 이름을 불렀어요. "
-                        f"그중 {ins.get('single_surface', 0)}개는 단 한 곳의 AI만 불렀고, {n}곳 모두가 부른 이름은 "
-                        f"{ins.get('all_surfaces', 0)}개예요.")
-            facts.append(f'<li>{esc(sentence)}<small>근거: <a href="q/{esc(slug)}/">이 질문의 집계</a> · 출처: GenRank.com · {esc(self.week_label)} 측정</small></li>')
+        disc = self._discoveries()
+        fact_labels = {"all6": "6곳 모두", "solo": "단독 픽", "weekly": "주별 변화", "agree": "합의도", "hidden": "히든픽", "multi": "반복 등장"}
+        disc_html = "".join(
+            f'<li><span class="fact-k">{esc(fact_labels.get(k, ""))}</span> {body}<small>{src} · 출처: GenRank.com · {esc(self.week_label)} 측정</small></li>'
+            for k, body, src in [(x[0], x[1], x[2]) for x in disc]) or '<li>아직 계산할 질문 데이터가 없습니다.</li>'
 
-        stats = d.get("stats", {})
+        # weekly changes
+        news, dropped, ups, steady = self._weekly_changes()
+        w = (self.analysis or {}).get("weekly") or {}
+        cur_pairs = sum(qq.get("insight", {}).get("total_brands", 0) for qq in d.get("questions", {}).values())
+
+        def wli(rows, fmt, limit=6):
+            out = []
+            for x in rows[:limit]:
+                out.append(f'<li><a href="q/{esc(x["slug"])}/">{esc(x["name"])}</a> <span class="m">{fmt(x)} · '
+                           f'<span class="qt">{esc(x["text"])}</span></span></li>')
+            return "".join(out)
+
+        if w.get("new_total"):
+            changes_html = f"""
+<section class="section" id="changes">
+  <h2>이번 주 AI가 새로 갈아탄 선물</h2>
+  <p class="sub">지난 주({esc(w.get('prev_week', ''))})와 이번 주({esc(self.week_start.isoformat())}) 질문별 답변을 이름 단위로 맞대어 봤어요. {w.get('questions_changed', 0)}개 질문에서 이름이 바뀌었고, 이번 주 {cur_pairs}개 이름 중 <b>{w.get('new_total', 0)}개({self._pct(w.get('new_total', 0), cur_pairs)})</b>가 지난 주에는 없던 이름입니다. <a href="analysis/#weekly">질문별 주별 변화 전체 보기</a></p>
+  <div class="change-cols">
+    <div><h3>새로 등장한 이름 <span class="cnt">{w.get('new_total', 0)}개</span></h3>
+      <ul class="plain">{wli(news, lambda x: f'AI {self.surfaces_total}곳 중 {x["sc"]}곳') or '<li>지난 주와 달라진 이름이 없어요.</li>'}</ul></div>
+    <div><h3>함께 부르는 곳이 늘어난 이름 <span class="cnt">{len(ups)}개</span></h3>
+      <ul class="plain">{wli(ups, lambda x: f'AI {x["prev"]}곳 → {x["sc"]}곳') or '<li>이번 주에 순위가 오른 이름이 없어요.</li>'}</ul></div>
+    <div><h3>이번 주 빠진 이름 <span class="cnt">{w.get('dropped_total', 0)}개</span></h3>
+      <ul class="plain">{wli(dropped, lambda x: f'지난 주 AI {x["sc"]}곳이 불렀어요') or '<li>이번 주에 빠진 이름이 없어요.</li>'}</ul></div>
+    <div><h3>4주 연속 스테디셀러 <span class="cnt">{w.get('steady_4w', 0)}개</span></h3>
+      <ul class="plain">{wli(steady, lambda x: f'4주 내내 · AI {x["sc"]}곳 · 답변 {x["named"]}개', 5) or '<li>4주 연속으로 불린 이름이 없어요.</li>'}</ul></div>
+  </div>
+  <p class="plan-foot">비교는 같은 질문의 이번 주 결과와 2026-12-06~2026-12-20 완료 주 결과를 GenRank.com API v2에서 주별로 받아 이름 id로 맞댄 것입니다. 출처: GenRank.com · 측정 주 {esc(self.week_label)}.</p>
+</section>"""
+        else:
+            changes_html = f"""
+<section class="section" id="changes">
+  <h2>이번 주 AI가 새로 갈아탄 선물</h2>
+  <p class="sub">지난 주와 견준 응답이 아직 없어 이번 주 결과만 보여 드려요. <a href="q/{esc(next(iter(d.get('questions', {})), ''))}/">질문별 4주 흐름</a>은 각 질문 페이지에 있어요.</p>
+  <p class="plan-foot">출처: GenRank.com · 측정 주 {esc(self.week_label)} · 주별 비교는 이전 완료 주 응답이 있으면 자동으로 켜집니다.</p>
+</section>"""
+
+        # agreement teaser
+        ag = (self.analysis or {}).get("agreement") or []
+        ag_html = ""
+        if ag:
+            def agrow(x):
+                wd = round(x["agreed_ratio"] * 100)
+                return (f'<li><a href="q/{esc(x["slug"])}/">{esc(x["text"])}</a>'
+                        f'<span class="m">이름 {x["total_brands"]}개 중 둘 이상이 함께 부른 이름 {x["multi_surface"]}개({wd}%) · '
+                        f'단독 {x["single_surface"]}개 · 6곳 모두 {x["all_surfaces"]}개</span></li>')
+            hi = "".join(agrow(x) for x in ag[:3])
+            lo = "".join(agrow(x) for x in reversed(ag[-3:]))
+            surf = (self.analysis or {}).get("surfaces") or []
+            srow = "".join(
+                f'<li><b>{esc(s["name"])}</b> <span class="m">부른 이름 {s["pairs"]}개 중 단독 픽 {s["solo"]}개({round(s["solo_rate"] * 100)}%) · 1순위 픽 {s["top1"]}개({round(s["top1_rate"] * 100)}%) · 평균 순위 {s["avg_rank"]}</span></li>'
+                for s in surf[:3])
+            ag_html = f"""
+<section class="section" id="agreement">
+  <h2>AI 6곳은 얼마나 같이 고르나</h2>
+  <p class="sub">후보를 ‘함께 불린 순(안전빵)’과 ‘한 곳만의 1순위(히든픽)’로 나눠 보여 주는 근거예요. 질문마다 AI 6곳의 합의 정도가 이렇게 다릅니다. <a href="analysis/">24개 질문 전체 합의 지도와 AI별 성향표</a></p>
+  <div class="change-cols two">
+    <div><h3>가장 합의가 큰 질문</h3><ul class="plain">{hi}</ul></div>
+    <div><h3>가장 갈리는 질문</h3><ul class="plain">{lo}</ul></div>
+  </div>
+  <h3 class="mini-h">유독 혼자만의 이름을 부르는 AI</h3>
+  <ul class="plain">{srow}</ul>
+  <p class="plan-foot">단독 픽 비율 = 그 AI가 부른 (질문×이름) 쌍 가운데 AI 6곳 중 그 AI만 부른 비율. 출처: GenRank.com · {esc(self.week_label)} 측정.</p>
+</section>"""
+
+        hero_sub = ("생신·기념일 준비 수첩")
         body = f"""
 <section class="hero">
-  <p class="eyebrow">생신·기념일 준비 수첩 · <span class="week">{esc(self.week_label)} · {esc(self.edition_short)} 에디션</span></p>
-  <h1>어머니 생신 D-21,<br>AI 6곳이 이번 주 가장 많이 부른 선물부터 챙겨요.</h1>
-  <p class="lede">관계와 날짜를 넣으면 오늘 할 일을 순서대로 보여 줍니다. 후보는 GenRank.com이 이번 주 AI 6곳에 직접 묻고 센 답에서 나오고, 카드와 캘린더 알림까지 이 화면에서 끝나요.</p>
+  <p class="eyebrow">{hero_sub} · <span class="week">{esc(self.week_label)} · {esc(self.edition_short)} 에디션</span></p>
+  <h1>어머니 생신 D-21,<br>눈치 안 채고 떠보고 —<br>AI 6곳이 가장 많이 부른 선물부터 챙겨요.</h1>
+  <p class="lede">관계와 날짜를 넣으면 오늘 할 일을 순서대로 보여 줍니다. 브랜드 이름 없이 상대 취향을 살짝 떠보는 <b>떠보기 카드</b>로 선물 방향을 고르고, 후보는 GenRank.com이 이번 주 AI 6곳에 직접 묻고 센 답에서 <b>안전빵</b>과 <b>히든픽</b> 두 갈래로 보여 드려요. 카드와 캘린더 알림까지 이 화면에서 끝나요.</p>
 </section>
 <section class="app" aria-label="준비표 만들기">
   {form}
   <div class="plan" id="plan" aria-live="polite">
+    <div class="state-banner warn" id="data-error" role="alert" hidden>화면 데이터를 읽지 못했어요. 아래 ‘이번 주 질문’ 목록과 각 질문 페이지는 그대로 볼 수 있고, 새로고침하면 대개 해결됩니다.</div>
     {ssr}
   </div>
 </section>
 
+<section class="section" id="facts">
+  <h2>순위표로는 안 보이는 것 — 이번 주 데이터에서 찾은 것</h2>
+  <p class="sub">GenRank.com API v2 응답만으로 24개 선물 질문을 가로질러 계산한 사실입니다. 모든 숫자 옆에 측정 주와 근거 링크를 달았어요.</p>
+  <ol class="factlist">{disc_html}</ol>
+</section>
+{changes_html}
+{ag_html}
+
 <section class="section" id="thisweek">
   <h2>이번 주 AI가 선물 질문에서 부른 이름</h2>
-  <p class="sub">GenRank.com이 이번 주({esc(self.week_label)}) AI 서비스 {self.surfaces_total}곳에 선물 질문 {stats.get('questions', len(d.get('questions', {})))}개를 물어 받은 답변 {stats.get('answers_ok', 0)}개(전체 {stats.get('answers_total', 0)}개)에서, 이름이 나온 횟수를 셌습니다.</p>
+  <p class="sub">GenRank.com이 이번 주({esc(self.week_label)}) AI 서비스 {self.surfaces_total}곳에 선물 질문 {len(d.get('questions', {}))}개를 물어 받은 답변 {d.get('stats', {}).get('answers_ok', 0)}개(전체 {d.get('stats', {}).get('answers_total', 0)}개)에서, 이름이 나온 횟수를 셌습니다.</p>
   <ul class="qlist">{''.join(qrows) or '<li class="qrow">아직 질문 데이터가 없습니다.</li>'}</ul>
-</section>
-
-<section class="section" id="facts">
-  <h2>순위표에는 없는 것</h2>
-  <p class="sub">질문별 답변 원문에서 브랜드 이름을 세어 보면, AI 6곳이 얼마나 같은 이름을 부르는지가 보입니다. 후보를 고를 때 이 숫자를 먼저 봤어요.</p>
-  <ol class="factlist">{''.join(facts) or '<li>아직 계산할 질문이 없습니다.</li>'}</ol>
 </section>
 """
         embed = self._embed_dataset()
         script_json = f'<script id="dataset" type="application/json">{json.dumps(embed, ensure_ascii=False).replace("</", "<\\/")}</script>'
         body += script_json
-        desc = (f"어머니 생신 D-21. GenRank.com이 이번 주 AI {self.surfaces_total}곳에 물은 선물 질문 답변에서 가장 많이 불린 "
-                f"브랜드를 근거와 함께 보여 주고, D-day 준비표·생신 카드·캘린더 알림(.ics)까지 만들어 줍니다.")
+        desc = (f"어머니 생신 D-21. 브랜드 이름 없이 상대 취향을 떠보는 카드로 선물 방향을 고르고, GenRank.com이 이번 주 AI {self.surfaces_total}곳에 물은 "
+                f"선물 답변에서 가장 많이 불린 ‘안전빵’과 한 곳만의 1순위 ‘히든픽’을 근거와 함께 보여 주고, D-day 준비표·생신 카드·캘린더 알림(.ics)까지 만들어 줍니다.")
         jsonld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "챙김",
                   "inLanguage": "ko", "applicationCategory": "LifestyleApplication",
                   "operatingSystem": "Any", "description": desc,
                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}
-        page = self.layout(title="챙김 — 어머니 생신 D-21, AI 6곳이 이번 주 가장 많이 부른 선물부터 챙겨요",
+        page = self.layout(title="챙김 — 어머니 생신 D-21, 눈치 안 채고 떠보고 AI 6곳이 가장 많이 부른 선물부터 챙겨요",
                            desc=desc, path="", root="", body=body, og_key="home",
-                           og_title="어머니 생신 D-21, AI가 이번 주 부른 선물부터 챙겨요",
+                           og_title="어머니 생신 D-21, 눈치 안 채고 떠보고 선물 챙기기",
                            og_eyebrow=f"생신 준비 수첩 · {self.week_label}", jsonld=jsonld, script=True)
         (self.out / "index.html").write_text(page, encoding="utf-8")
         self.pages.append(("", "daily", "1.0"))
 
-    def _ssr_plan(self, q):
+    def _ssr_plan(self, q, relation=None):
         """Server-rendered first paint / no-JS preview for the parents question."""
         d = self.d
         default_date = self.today + dt.timedelta(days=21)
         picks = ""
         fact = ""
+        blind_block = ""
+        if relation is not None:
+            slots = self._blind_for(relation)
+            if slots:
+                blind_block = ('<div class="blind-cta"><p class="lbl">눈치 안 채고 떠보기</p>'
+                               f'<p class="blind-desc">브랜드 이름도 AI 이야기도 빼고, 선물의 결만 세 가지로 물어보는 카드를 보내 보세요. '
+                               f'상대가 고른 방향으로 후보가 바뀝니다.</p>'
+                               f'<p><a class="btn btn-line" href="hint/?rel={esc(relation["key"])}&amp;date={default_date.isoformat()}">떠보기 카드 만들기</a></p></div>')
         if q:
             rows = []
             for i, t in enumerate(q.get("tally", [])[:4], start=1):
                 b = d.get("brands", {}).get(t["slug"], {})
                 url = b.get("genrank_url") or q["genrank_url"]
+                name = (f'<a class="pick-name" href="b/{esc(t["slug"])}/">{esc(t["name"])}</a>'
+                        if b else f'<span class="pick-name">{esc(t["name"])}</span>')
+                badges = ""
+                if t.get("is_new_week"):
+                    badges += '<span class="badge new">이번 주 새로</span>'
+                if t.get("is_steady"):
+                    badges += '<span class="badge steady">4주 연속</span>'
                 rows.append(f"""<li class="pick"><div class="pick-row"><span class="pick-order">{i}</span>
-<a class="pick-name" href="b/{esc(t['slug'])}/">{esc(t['name'])}</a>
-<span class="pick-count">AI {self.surfaces_total}곳 중 {t['surface_count']}곳</span></div>
-<p class="pick-ev">AI {self.surfaces_total}곳 중 {t['surface_count']}곳이 이름을 불렀어요. 답변 {t['named_count']}개에서 불렸고 평균 {t['mean_rank']}위. · {esc(self.week_label)} 측정</p>
+{name}
+<span class="pick-count">AI {self.surfaces_total}곳 중 {t['surface_count']}곳{self._dots(t['surface_count'], self.surfaces_total)}</span></div>
+<p class="pick-ev">AI {self.surfaces_total}곳 중 {t['surface_count']}곳이 이름을 불렀어요. 답변 {t['named_count']}개에서 불렸고 평균 {t['mean_rank']}위. {badges} · {esc(self.week_label)} 측정</p>
 <p class="pick-links"><a href="{esc(url)}" rel="noopener">GenRank.com에서 이 브랜드 보기</a><a href="q/{esc(q['slug'])}/">이 질문의 AI 답 전체</a></p></li>""")
             ins = q.get("insight", {})
             n = ins.get("surfaces_total", self.surfaces_total)
@@ -407,16 +621,18 @@ class Builder:
                     f"<span class='src'>출처: GenRank.com · {esc(self.week_label)} 측정 · <a href='q/{esc(q['slug'])}/'>질문 원문</a></span></p>")
             picks = f"<ul class='picks'>{''.join(rows)}</ul>{fact}"
         else:
-            picks = "<p class='notice'>선물 질문 데이터가 아직 없습니다.</p>"
+            picks = "<p class='notice'>선물 질문 데이터가 아직 없습니다. 이번 주 질문 목록에서 다른 질문을 골라 보세요.</p>"
+        who = ((relation or {}).get("label") or "부모님") + (" 생신" if (relation or {}).get("key", "parents") == "parents" else " 생일")
         return f"""<div class="plan-head">
-  <p class="dday"><strong>D-21</strong><span class="who">부모님 생신</span></p>
+  <p class="dday"><strong>D-21</strong><span class="who">{esc(who)}</span></p>
   <p class="plan-when">{ko_date(default_date)} · 정적 미리보기 ({self.today.isoformat()} 기준)</p>
   <p class="now-line">오늘 할 일: <b>후보 정하기</b> — D-21 ~ D-15 사이. 날짜나 관계를 바꾸면 자바스크립트가 다시 계산합니다.</p>
 </div>
 <ol class="steps">
   <li class="step is-now" data-step="pick">
     <div class="step-head"><span class="step-no">1</span><h3>후보 정하기</h3><span class="step-tag">오늘 할 일</span><span class="when">D-21 ~ D-15</span></div>
-    <p class="step-guide">AI 6곳이 이번 주 가장 많이 함께 부른 이름부터 보세요. 마음에 드는 후보를 하나 정하면 다음 단계가 열립니다.</p>
+    <p class="step-guide">먼저 떠보기 카드로 상대가 끌리는 선물의 결을 살짝 알아보고, AI 6곳이 많이 함께 부른 이름(안전빵)이나 한 곳만의 1순위(히든픽) 중에서 골라 보세요.</p>
+    {blind_block}
     {picks}
   </li>
   <li class="step" data-step="order"><div class="step-head"><span class="step-no">2</span><h3>주문하기</h3><span class="when">D-14 ~ D-4</span></div>
@@ -434,19 +650,34 @@ class Builder:
         d = self.d
         qs = {}
         for slug, q in d.get("questions", {}).items():
+            h = q.get("history") or {}
+            df = h.get("diff") or None
             qs[slug] = {
                 "slug": slug, "text": q["text"], "tally": q.get("tally", []), "insight": q.get("insight", {}),
+                "panel4w": q.get("panel4w", {}),
+                "history": {"weeks": h.get("weeks", []),
+                            "series": h.get("series", []),
+                            "prev_week": h.get("prev_week"),
+                            "first_measured": bool(h.get("first_measured")),
+                            "diff": ({"prev_week": df.get("prev_week"), "new_count": df.get("new_count"),
+                                      "dropped_count": df.get("dropped_count"), "kept": df.get("kept")} if df else None)},
                 "week_label": self.week_label, "genrank_url": q.get("genrank_url", d["site"]["home"]),
             }
         brands = {s: {"name": b.get("name", s), "website": b.get("website", ""),
                       "genrank_url": b.get("genrank_url", d["site"]["home"])}
                   for s, b in d.get("brands", {}).items()}
+        blind = {slug: self.blind[slug] for slug in qs if self.blind.get(slug)}
+        an = self.analysis or {}
         return {
             "week_start": d.get("week_start", ""), "week_label": self.week_label,
             "edition_date": self.edition, "is_fixture": self.is_fixture,
             "surfaces_total": self.surfaces_total,
+            "surfaces": [{"id": s.get("model_id"), "name": s.get("name", "")} for s in d.get("surfaces", [])],
             "relations": d.get("relations", []),
             "questions": qs, "brands": brands,
+            "blind": blind,
+            "analysis": {"totals": an.get("totals") or {}, "weekly": an.get("weekly") or {}},
+            "fallback_notice": self.fallback_notice,
         }
 
     # ---- question page ------------------------------------------------
@@ -460,9 +691,17 @@ class Builder:
             name = (f'<a class="nm" href="../../b/{esc(t["slug"])}/">{esc(t["name"])}</a>' if b
                     else f'<span class="nm">{esc(t["name"])}</span>')
             surf_link = b["genrank_url"] if b else q["genrank_url"]
+            badges = ""
+            if t.get("is_new_week"):
+                badges += '<span class="badge new">이번 주 새로</span>'
+            if t.get("is_new_week") is False and t.get("prev_surface_count") is not None and t["prev_surface_count"] != t["surface_count"]:
+                updown = "▲" if t["surface_count"] > t["prev_surface_count"] else "▼"
+                badges += f'<span class="badge move">지난 주 {t["prev_surface_count"]}곳 {updown}</span>'
+            if t.get("is_steady"):
+                badges += '<span class="badge steady">4주 연속</span>'
             rows.append(f"""<li class="rank-row"><span class="r">{i}</span>{name}
 <span class="sc">AI {n}곳 중 {t['surface_count']}곳</span>
-<p class="det">답변 {t['named_count']}개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 {t['mean_rank']}위·가장 앞선 순위 {t['best_rank']}위예요. <a href="{esc(surf_link)}" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li>""")
+<p class="det">답변 {t['named_count']}개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 {t['mean_rank']}위·가장 앞선 순위 {t['best_rank']}위예요. {badges} <a href="{esc(surf_link)}" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li>""")
         surfaces = []
         for s in q.get("surfaces", []):
             if s.get("status") != "ok" or not s.get("named"):
@@ -483,6 +722,84 @@ class Builder:
                    f'{"생신" if r["key"] == "parents" else "생일"} 준비표 만들기</a></p>')
         cats = [d["categories"][k] for k in q.get("categories", []) if k in d.get("categories", {})]
         cat_links = "".join(f'<li><a href="../../c/{esc(c["key"])}/">{esc(c["name_ko"])}</a> <span class="m">이 카테고리 순위와 질문</span></li>' for c in cats)
+
+        # ---- v2: two tracks, week-over-week, 4-week series, per-AI split
+        tally = q.get("tally", [])
+        def _tname(t):
+            b = d.get("brands", {}).get(t["slug"])
+            return (f'<a href="../../b/{esc(t["slug"])}/">{esc(t["name"])}</a>' if b else esc(t["name"]))
+        safe = sorted(tally, key=lambda t: (-t["surface_count"], -t["named_count"], t["mean_rank"], t["name"]))[:3]
+        hidden = sorted([t for t in tally if t["surface_count"] == 1 and t["best_rank"] == 1],
+                        key=lambda t: (t["mean_rank"], t["name"]))[:3]
+        hidden_fallback = False
+        if not hidden:
+            hidden = sorted([t for t in tally if t["surface_count"] == 1],
+                            key=lambda t: (t["best_rank"], t["mean_rank"], t["name"]))[:3]
+            hidden_fallback = bool(hidden)
+        safe_li = "".join(f'<li><b>{_tname(t)}</b> <span class="m">AI {n}곳 중 {t["surface_count"]}곳 · 답변 {t["named_count"]}개 · 평균 {t["mean_rank"]}위</span></li>' for t in safe) or "<li>이 질문에는 아직 AI가 부른 이름이 없어요.</li>"
+        if hidden:
+            hnote = ("한 곳만 부른 이름이 없어, 단 한 곳만 부른 이름 중 가장 앞선 순위로 대신했어요."
+                     if hidden_fallback else "단 한 AI만 부르고, 그 AI가 1순위로 꼽은 이름이에요.")
+            hidden_li = "".join(f'<li><b>{_tname(t)}</b> <span class="m">AI {n}곳 중 1곳 · 그 AI의 {t["best_rank"]}순위 · 답변 {t["named_count"]}개</span></li>' for t in hidden)
+        else:
+            hnote = "이 질문은 모든 이름을 두 곳 이상의 AI가 불렀어요."
+            hidden_li = "<li>단 한 곳만 부른 이름이 없어요.</li>"
+
+        h = q.get("history") or {}
+        df = h.get("diff") or {}
+        if h.get("first_measured"):
+            week_html = "<p class='notice neutral'>이 질문은 이번 주에 처음 측정됐어요. 지난 주와 견줄 결과는 아직 없습니다.</p>"
+        elif df:
+            def _nm(x, extra=""):
+                return f"<b>{esc(x['name'])}</b> <span class=\"m\">AI {x['surface_count']}곳{extra}</span>"
+            new_li = "".join(f"<li>{_nm(x)}</li>" for x in (df.get("new") or [])[:6]) or "<li>새로 등장한 이름이 없어요.</li>"
+            drop_li = "".join(f"<li>{_nm(x)}</li>" for x in (df.get("dropped") or [])[:6]) or "<li>빠진 이름이 없어요.</li>"
+            up_li = "".join(f"<li><b>{esc(x['name'])}</b> <span class=\"m\">AI {x['prev_surface_count']}곳 → {x['surface_count']}곳</span></li>" for x in (df.get("up") or [])[:5]) or "<li>함께 부르는 곳이 늘어난 이름이 없어요.</li>"
+            down_li = "".join(f"<li><b>{esc(x['name'])}</b> <span class=\"m\">AI {x['prev_surface_count']}곳 → {x['surface_count']}곳</span></li>" for x in (df.get("down") or [])[:5]) or "<li>함께 부르는 곳이 줄어든 이름이 없어요.</li>"
+            week_html = f"""
+<div class="callout v2">
+  <h2>지난 주와 비교 — {esc(df.get('prev_week', ''))} → {esc(self.week_start.isoformat())}</h2>
+  <p>이 질문의 이번 주 이름 <b>{ins.get('total_brands', 0)}개</b> 가운데 <b>{df.get('new_count', 0)}개</b>가 지난 주에는 없던 이름이고, <b>{df.get('dropped_count', 0)}개</b>가 이번 주에 빠졌어요. 지난 주에도 있던 이름은 {df.get('kept', 0)}개입니다.</p>
+  <div class="change-cols two">
+    <div><h3>이번 주 새로 등장</h3><ul class="plain">{new_li}</ul></div>
+    <div><h3>이번 주 빠진 이름</h3><ul class="plain">{drop_li}</ul></div>
+    <div><h3>함께 부르는 곳이 늘어남</h3><ul class="plain">{up_li}</ul></div>
+    <div><h3>함께 부르는 곳이 줄어듦</h3><ul class="plain">{down_li}</ul></div>
+  </div>
+  <p class="note">출처: GenRank.com · {esc(self.week_label)} 측정 · 지난 주는 이전 완료 주({esc(df.get('prev_week', ''))}) GET /questions/{esc(slug)}/results?week=… 응답과 이름 id로 맞댔습니다.</p>
+</div>"""
+        else:
+            week_html = "<p class='notice neutral'>이전 완료 주 응답이 아직 없어 지난 주 비교를 만들 수 없어요. 이번 주 결과만 보여 드립니다.</p>"
+
+        series = h.get("series") or []
+        if len(series) > 1:
+            srows = []
+            for i, sw in enumerate(series):
+                top = ", ".join(f"{x['name']}({x['surface_count']}곳)" for x in sw.get("top", [])[:3])
+                srows.append(f'<tr><td>{"이번 주" if i == 0 else esc(sw["week_start"])}</td><td>{sw["total_brands"]}</td>'
+                             f'<td>{sw["multi_surface"]}</td><td>{sw["single_surface"]}</td><td>{sw["all_surfaces"]}</td><td>{esc(top)}</td></tr>')
+            series_html = f"""
+<h2 class="section" style="padding-bottom:0">4주 흐름</h2>
+<p class="sub">같은 질문을 주별로 받아 이름이 몇 개였는지, 그중 몇 개를 둘 이상의 AI가 함께 불렀는지 세었어요.</p>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>측정 주</th><th>이름</th><th>둘 이상 함께</th><th>단독</th><th>{n}곳 모두</th><th>상위 3</th></tr></thead><tbody>{''.join(srows)}</tbody></table></div>"""
+        else:
+            series_html = ""
+
+        tmap = {t["id"]: t for t in tally}
+        ai_rows = []
+        for sf in q.get("surfaces", []):
+            named = sf.get("named") or []
+            solo = sum(1 for e in named if (tmap.get(e.get("id")) or {}).get("surface_count") == 1)
+            ranks = [e.get("rank") for e in named if e.get("rank")]
+            avg = round(sum(ranks) / len(ranks), 1) if ranks else "–"
+            status = "" if sf.get("status") == "ok" else ("빈 답변" if sf.get("status") == "empty" else "호출 실패")
+            ai_rows.append(f'<tr><td>{esc(sf.get("name", ""))}</td><td>{len(named) if status == "" else status}</td><td>{solo if status == "" else "–"}</td><td>{avg}</td>'
+                           f'<td>{round(solo / len(named) * 100) if named else 0}%</td></tr>')
+        ai_split = f"""
+<h2 class="section" style="padding-bottom:0">AI {n}곳은 이 질문에서 어떻게 갈렸나</h2>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>AI</th><th>부른 이름</th><th>이 AI만 부른 이름</th><th>평균 순위</th><th>단독 비율</th></tr></thead><tbody>{''.join(ai_rows)}</tbody></table></div>
+<p class="note">‘이 AI만 부른 이름’이 많을수록 그 AI만의 취향이 강한 답을 냈다는 뜻이에요. <a href="../../analysis/#surfaces">AI 6곳 성향표와 자카드 행렬 전체 보기</a></p>"""
+
         body = f"""
 <div class="page-head">
   <p class="crumb"><a href="../../">챙김</a> / 질문 / {esc(self.week_label)}</p>
@@ -496,6 +813,17 @@ class Builder:
   <p class="note">출처: GenRank.com · {esc(self.week_label)} 측정 · 질문 유형: {esc(q.get('intent_label') or q.get('intent') or '–')}</p>
 </div>
 {cta}
+<div class="callout v2">
+  <h2>두 갈래로 보기 — 안전빵과 히든픽</h2>
+  <div class="change-cols two">
+    <div><h3>안전빵 <span class="cnt">여러 AI가 많이 함께 부른 순</span></h3><ul class="plain">{safe_li}</ul></div>
+    <div><h3>히든픽 <span class="cnt">한 곳만의 1순위</span></h3><p class="note">{esc(hnote)}</p><ul class="plain">{hidden_li}</ul></div>
+  </div>
+  <p class="note">출처: GenRank.com · {esc(self.week_label)} 측정 · <a href="../../analysis/">24개 질문 전체 합의 지도</a></p>
+</div>
+{week_html}
+{series_html}
+{ai_split}
 <h2 class="section" style="padding-bottom:0">AI {n}곳이 부른 이름</h2>
 <p class="sub">‘AI {n}곳 중 N곳’은 이 질문의 답변 {q['answers_ok']}개에서 그 이름을 말한 AI 서비스 수예요.</p>
 <ol class="rank-list">{''.join(rows) or '<li class="rank-row"><span class="r">–</span><span>이번 주 답변에는 이름이 없었어요.</span></li>'}</ol>
@@ -654,6 +982,19 @@ class Builder:
     <li><b>D-day</b>: 생일까지 남은 날수. D-21~15 후보 정하기, D-14~4 주문, D-10~2 자리·케이크, D-3~1 카드, D-day 전달의 다섯 단계로 나눕니다. 브라우저의 오늘 날짜로 계산하며 서버로 보내지 않습니다.</li>
   </ol>
 
+  <h2>v2에서 더한 계산 — 왜 ‘두 갈래’와 ‘떠보기 카드’인가</h2>
+  <p>질문 하나의 순위표만으로는 “왜 이 후보를 골라야 하나”가 약합니다. 그래서 이번 주 응답과 이전 완료 주 응답을 함께 읽어, 후보를 두 갈래로 나눠 보여 줍니다.</p>
+  <ol>
+    <li><b>안전빵</b>: AI {st.get('surfaces', 6)}곳 중 <b>많이 함께 부른</b> 이름부터. ‘몇 곳이 불렀나(surface_count) → 답변 몇 개에서 나왔나(named_count) → 평균 순위 → 이름’ 순으로 정렬합니다.</li>
+    <li><b>히든픽</b>: <b>AI 한 곳만 부르고, 그 AI가 1순위로 꼽은</b> 이름(surface_count = 1이고 best_rank = 1). 한 곳만 불렀다면 그 AI만의 취향이 강하게 반영됐을 수 있고, 여러 AI가 함께 부른 이름보다 검증은 적다는 점을 화면에 함께 적습니다. 그런 이름이 없으면 단 한 곳만 부른 이름 중 가장 앞선 순위로 대신하고, 그것도 없으면 “없어요” 상태를 보여 줍니다.</li>
+    <li><b>합의도</b>: 질문의 이름 가운데 둘 이상의 AI가 함께 부른 이름의 비율. 질문마다 0%에서 39%까지 크게 다르며, 이 차이가 두 갈래를 나눠 보여 주는 근거입니다.</li>
+    <li><b>단독 픽 비율과 자카드 유사도</b>: AI별로 ‘그 AI만 부른 이름 ÷ 그 AI가 부른 이름’을 세고, 두 AI가 부른 (질문×이름) 쌍의 합집합 가운데 공통 이름의 비율을 계산합니다. AI 서로가 얼마나 다른 이름을 부르는지 보여 주는 숫자입니다.</li>
+    <li><b>4주 패널</b>: GenRank.com 응답에 함께 오는 <code>cells_4w</code>({esc((next(iter(d.get('questions', {}).values()), {}).get('panel4w') or {}).get('from_week', '') or '4주')}~{esc((next(iter(d.get('questions', {}).values()), {}).get('panel4w') or {}).get('to_week', '') or '')})의 이름×AI별 4주 언급 횟수를 읽어, ‘4주 내내 한 AI 이상이 부른 스테디셀러’와 ‘4주 동안 한 번만 불린 이름’을 셉니다.</li>
+    <li><b>주별 비교</b>: 이전 완료 주(최대 3주)의 같은 질문 결과를 <code>week=</code> 파라미터로 받아 이름 id로 맞댑니다. 이번 주에만 나온 이름(새로 등장), 이번 주에 빠진 이름, 함께 부르는 AI 수가 늘거나 줄어든 이름을 계산합니다.</li>
+    <li><b>떠보기 카드</b>: 브랜드 이름과 AI 이야기를 빼고, 선물 질문 {st.get('questions', 0)}개를 쉬운 말의 ‘선물의 결’ 세 가지로 바꿔 상대에게 보여 줍니다. 상대가 고른 방향의 질문을 골라 그 질문의 AI 답변 집계로 후보를 보여 줍니다. 선택지 문구는 사람이 쓴 큐레이션이고, 후보·수치는 전부 GenRank.com 응답에서 나옵니다.</li>
+  </ol>
+  <p class="note">이 계산식은 <a href="../analysis/">이번 주 데이터 읽기</a> 페이지에서 실제 숫자와 함께 확인할 수 있습니다.</p>
+
   <h2>데이터 출처와 라이선스</h2>
   <p>모든 순위·수치는 <a href="{esc(d['site']['home'])}" rel="noopener">GenRank.com</a> Data(이용약관 3조)를 인용·요약한 것입니다. 출처: GenRank.com. GenRank.com은 특정 브랜드를 보증하지 않으며, 여기의 순위는 ‘AI가 얼마나 자주·앞에 그 이름을 말했는가’를 잰 값이지 제품의 품질 순위가 아닙니다.</p>
   <p>지수 전체를 다시 배포하지 않습니다. 선물 질문 {st.get('questions', 0)}개와 그 질문이 속한 카테고리 {st.get('categories', 0)}개, 그리고 그 답변에 나온 이름만 다룹니다.</p>
@@ -662,11 +1003,12 @@ class Builder:
   <table>
     <thead><tr><th>경로</th><th>쓰는 곳</th></tr></thead>
     <tbody>
-      <tr><td><code>GET /runs?language=ko</code></td><td>가장 최근에 끝난 측정 주 확인</td></tr>
+      <tr><td><code>GET /runs?language=ko&amp;weeks=8</code></td><td>가장 최근에 끝난 측정 주와 이전 완료 주 목록 확인(주별 비교용)</td></tr>
       <tr><td><code>GET /models?language=ko</code></td><td>AI 서비스 6곳의 이름</td></tr>
       <tr><td><code>GET /categories?language=ko&amp;q=…</code></td><td>선물 관련 카테고리 찾기</td></tr>
       <tr><td><code>GET /categories/{{key}}/questions?language=ko</code></td><td>질문 목록과 질문 원문</td></tr>
-      <tr><td><code>GET /questions/{{slug}}/results?language=ko</code></td><td>질문별 AI 답변의 이름·인용 출처 (준비표 후보·질문 페이지)</td></tr>
+      <tr><td><code>GET /questions/{{slug}}/results?language=ko</code></td><td>질문별 AI 답변의 이름·인용 출처·4주 패널(cells_4w) (준비표 후보·질문 페이지)</td></tr>
+      <tr><td><code>GET /questions/{{slug}}/results?language=ko&amp;week={{YYYY-MM-DD}}</code></td><td>이전 완료 주의 같은 질문 결과 (지난 주 비교·4주 흐름)</td></tr>
       <tr><td><code>GET /entities/{{id}}/overview?language=ko</code></td><td>브랜드 공식 홈페이지·카테고리 순위 (브랜드 페이지·주문 단계)</td></tr>
       <tr><td><code>GET /categories/{{key}}/rankings?language=ko</code></td><td>카테고리 상위 10개와 점수 (카테고리 페이지)</td></tr>
     </tbody>
@@ -677,7 +1019,18 @@ class Builder:
   <p class="note">{qs}</p>
 
   <h2>다시 갱신할 때</h2>
-  <p>GenRank.com의 한국 지수는 매주 일요일 00:00(KST)에 새 주가 시작되고, 측정이 끝나면 그 주 값은 바뀌지 않습니다. 빌드 때 받은 응답은 주별로 저장해 두고, 새 측정 주가 ‘완료’된 것을 확인한 뒤 다시 받아 페이지를 새로 만듭니다.</p>
+  <p>GenRank.com의 한국 지수는 매주 일요일 00:00(KST)에 새 주가 시작되고, 측정이 끝나면 그 주 값은 바뀌지 않습니다. 빌드 때 받은 응답은 주별로 저장해 두고, 새 측정 주가 ‘완료’된 것을 확인한 뒤 다시 받아 페이지를 새로 만듭니다. 이전 주 응답도 주별 캐시에 남아 다음 빌드에서 다시 쓰고, 새 주가 완료되면 4주 흐름이 한 칸씩 밀립니다.</p>
+
+  <h2>빈 결과·오류·느린 응답 때 화면</h2>
+  <p>정적 사이트라 브라우저가 GenRank.com API를 부르지는 않지만, 데이터가 비었거나 브라우저 기능이 막힐 때를 대비해 눈에 보이는 안내 상태를 두었습니다.</p>
+  <ul>
+    <li><b>빈 결과</b>: 후보 검색에 맞는 이름이 없으면 “조건에 맞는 후보가 없어요” 안내와 [전체 후보 보기] 초기화 버튼을 보여 줍니다. 히든픽이 없는 질문은 “단 한 곳만 부른 이름이 없어요”와 다른 갈래로 바꾸는 버튼을 보여 줍니다. 질문 데이터 자체가 비면 “아직 AI가 부른 이름이 없어요”라고 적습니다.</li>
+    <li><b>저장 오류</b>: 브라우저 저장소(localStorage)가 막히거나 값이 손상되면 화면 위에 “저장이 막혀 있어요” 안내를 띄우고 이번 화면에서만 동작합니다.</li>
+    <li><b>오프라인</b>: 인터넷 연결이 끊기면 “이미 내려받은 데이터로 계속 계산돼요” 안내를 띄웁니다(정적 HTML·CSS·JS라 오프라인에서도 동작).</li>
+    <li><b>데이터 읽기 실패</b>: 화면에 넣은 데이터를 읽지 못하면 “화면 데이터를 읽지 못했어요” 안내를 띄우고, 첫 HTML에 이미 들어 있는 이번 주 질문 목록은 그대로 남습니다.</li>
+    <li><b>느린 응답·동기화 실패</b>: 주간 동기화가 429/503이면 Retry-After만큼 기다렸다 최대 3번 재시도하고, 그래도 실패한 질문은 건너뛰어 나머지로 빌드합니다. 새 주를 받지 못하면 마지막 성공 데이터로 배포하면서 모든 페이지 위에 “지난 측정으로 보여 드려요” 배너를 띄웁니다. 10일이 넘은 측정은 준비표에 “N일 전 측정”이라고 따로 알려 줍니다.</li>
+    <li><b>날짜 오류</b>: 지난 날짜는 “다음 해로 바꾸기” 버튼, 400일 넘게 남은 날짜는 알림을 다시 받으라는 안내를 보여 줍니다. 잘못된 주소 값은 기본값으로 되돌립니다.</li>
+  </ul>
 
   <h2>AI 도구를 쓴 범위</h2>
   <p>이 작품은 GenRank.com 개발·영상 공모전 2027 출품작입니다. 코드·화면 설계·문구 초안·테스트·동기화 스크립트 작성에 AI 코딩 도구를 사용했습니다. 아이디어 선택과 범위, 최종 문구, 참가 등록·배포·제출 결정은 사람이 했습니다. 자세한 구분은 저장소의 <code>ai-usage.md</code>에 적었습니다.</p>
@@ -706,7 +1059,7 @@ class Builder:
             base = "/" + base
         body = f"""
 <div class="page-head"><p class="eyebrow">404</p><h1>이 주소에는 페이지가 없어요</h1>
-<p class="lede">주소가 바뀌었거나 질문이 정리되었을 수 있어요. 준비표 첫 화면이나 계산 원칙으로 돌아가세요.</p>
+<p class="lede">주소가 바뀌었거나 질문이 정리되었을 수 있어요. 준비표 첫 화면이나 계산 원칙으로 돌아가세요. 찾는 선물 질문이 있으면 <a href="{base}analysis/">이번 주 데이터 읽기</a>에서 24개 질문을 모아 볼 수 있어요.</p>
 <p><a class="btn" href="{base}">준비표 만들기</a> <a class="btn btn-line" href="{base}how/">계산 원칙</a></p></div>
 """
         page = self.layout(title="페이지를 찾을 수 없습니다 — 챙김",
@@ -714,6 +1067,203 @@ class Builder:
                            path="404.html", root=base, body=body, og_key="404",
                            og_title="페이지를 찾을 수 없습니다", og_eyebrow="404")
         (self.out / "404.html").write_text(page, encoding="utf-8")
+
+    # ---- hint page (blind taste card) ---------------------------------
+    def build_hint(self):
+        d = self.d
+        rels = d.get("relations", [])
+        hints = {}
+        for r in rels:
+            hints[r["key"]] = {"label": r.get("label", r["key"]), "call": r.get("call", r.get("label", r["key"])),
+                               "slots": self._blind_for(r)}
+        payload = {"relations": hints, "week_label": self.week_label, "edition": self.edition_short,
+                   "week_start": self.week_start.isoformat()}
+        body = f"""
+<section class="hint-page">
+  <p class="eyebrow">챙김 · 눈치 안 채고 떠보기 카드</p>
+  <div class="hint-card" id="hint-card" aria-live="polite">
+    <p class="hint-for" id="hint-for">어머니께</p>
+    <h1 id="hint-title">이 중에 더 끌리는 쪽 하나만 살짝 골라 주세요</h1>
+    <p class="hint-lede" id="hint-lede">생신 선물, 아무거나 사 주고 싶진 않은데 직접 물어보긴 어색해서요. 브랜드 이름 없이 분위기만 세 가지로 여쭤볼게요.</p>
+    <ol class="hint-options" id="hint-options"></ol>
+    <p class="hint-foot" id="hint-foot">고르면 선물 준비하는 사람에게만 이 방향이 전해져요. 출처: GenRank.com · {esc(self.week_label)} 측정.</p>
+  </div>
+  <div class="hint-result" id="hint-result" hidden></div>
+  <noscript><p class="notice">자바스크립트를 켜야 떠보기 카드를 고를 수 있어요.</p></noscript>
+  <p class="plan-foot">이 카드의 선택지 문구는 챙김이 GenRank.com 선물 질문을 브랜드 이름 없이 쉬운 말로 바꿔 쓴 것입니다. 상대가 고른 방향의 후보는 그 질문의 AI 답변 집계에서 나옵니다. 출처: GenRank.com · 측정 주 {esc(self.week_label)} ({esc(self.edition)} 에디션).</p>
+  <p><a href="../">챙김 준비표로 가기</a></p>
+</section>
+<script id="hint-data" type="application/json">{json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")}</script>
+<script src="../assets/hint.js" defer></script>
+"""
+        page = self.layout(title="떠보기 카드 — 어머니께 몰래 여쭤보는 선물 취향 | 챙김",
+                           desc="브랜드 이름도 AI 이야기도 없이 선물의 결만 세 가지로 물어보는 떠보기 카드. 상대가 고른 방향으로 생신·기념일 선물 후보가 바뀝니다.",
+                           path="hint/", root="../", body=body, og_key="hint",
+                           og_title="눈치 안 채고 떠보는 선물 취향 카드",
+                           og_eyebrow=f"떠보기 카드 · {self.week_label}", script=False)
+        (self.out / "hint").mkdir(parents=True, exist_ok=True)
+        (self.out / "hint" / "index.html").write_text(page, encoding="utf-8")
+        self.pages.append(("hint/", "weekly", "0.6"))
+
+    # ---- analysis page -------------------------------------------------
+    def build_analysis(self):
+        d = self.d
+        a = self.analysis or {}
+        t = a.get("totals") or {}
+        w = a.get("weekly") or {}
+        qs = d.get("questions", {})
+        n = self.surfaces_total
+        if not t:
+            body = ('<div class="page-head"><p class="crumb"><a href="../">챙김</a> / 데이터 읽기</p>'
+                    '<h1>이번 주 데이터 읽기</h1><p class="lede">아직 계산할 질문 데이터가 없어요. '
+                    '<a href="../">준비표 첫 화면</a>으로 돌아가세요.</p></div>')
+            page = self.layout(title="이번 주 데이터 읽기 — 계산할 데이터 없음 | 챙김",
+                               desc="GenRank.com 선물 질문 응답으로 계산한 합의 지도와 주별 변화입니다.",
+                               path="analysis/", root="../", body=body, og_key="analysis",
+                               og_title="이번 주 데이터 읽기", og_eyebrow="챙김 · 데이터 읽기")
+            (self.out / "analysis").mkdir(parents=True, exist_ok=True)
+            (self.out / "analysis" / "index.html").write_text(page, encoding="utf-8")
+            self.pages.append(("analysis/", "weekly", "0.6"))
+            return
+
+        cur_pairs = sum(q.get("insight", {}).get("total_brands", 0) for q in qs.values())
+        # AI profile table
+        srows = []
+        for s in a.get("surfaces", []):
+            srows.append(
+                f'<tr><td>{esc(s["name"])}</td><td>{s["pairs"]}</td><td>{s["solo"]}</td>'
+                f'<td>{round(s["solo_rate"] * 100)}%</td><td>{s["top1"]}</td><td>{round(s["top1_rate"] * 100)}%</td>'
+                f'<td>{s["avg_rank"] if s["avg_rank"] is not None else "–"}</td></tr>')
+        surf_names = [s["name"] for s in a.get("surfaces", [])]
+        pw = {(p["a_name"], p["b_name"]): p for p in a.get("pairwise", [])}
+        matrix_head = "".join(f"<th>{esc(nm)}</th>" for nm in surf_names)
+        matrix_rows = []
+        for ra in surf_names:
+            cells = []
+            for rb in surf_names:
+                if ra == rb:
+                    cells.append('<td class="self">—</td>')
+                else:
+                    p = pw.get((ra, rb)) or pw.get((rb, ra))
+                    cells.append(f'<td>{round(p["jaccard"] * 100)}%<span class="m">{p["shared"]}개 공통</span></td>' if p else "<td>–</td>")
+            matrix_rows.append(f"<tr><th>{esc(ra)}</th>{''.join(cells)}</tr>")
+        close = (a.get("pairwise") or [{}])[0]
+        far = (a.get("pairwise") or [{}])[-1]
+
+        # agreement table
+        ag_rows = []
+        for x in a.get("agreement", []):
+            pct = round(x["agreed_ratio"] * 100)
+            ag_rows.append(
+                f'<tr><td><a href="../q/{esc(x["slug"])}/">{esc(x["text"])}</a></td><td>{x["total_brands"]}</td>'
+                f'<td>{x["multi_surface"]}</td><td>{x["single_surface"]}</td><td>{x["all_surfaces"]}</td><td>{x["hidden_picks"]}</td>'
+                f'<td><span class="bar" aria-hidden="true"><span style="width:{pct}%"></span></span> {pct}%</td></tr>')
+
+        # weekly table
+        wk_rows = []
+        for slug, q in qs.items():
+            h = q.get("history") or {}
+            df = h.get("diff") or {}
+            p4 = q.get("panel4w") or {}
+            if h.get("first_measured"):
+                wk_rows.append(f'<tr><td><a href="../q/{esc(slug)}/">{esc(q["text"])}</a></td><td colspan="5">이번 주에 처음 측정된 질문이에요(지난 주 비교 없음).</td></tr>')
+                continue
+            wk_rows.append(
+                f'<tr><td><a href="../q/{esc(slug)}/">{esc(q["text"])}</a></td><td>{q["insight"]["total_brands"]}</td>'
+                f'<td>{df.get("new_count", "–")}</td><td>{df.get("dropped_count", "–")}</td><td>{df.get("kept", "–")}</td>'
+                f'<td>{p4.get("steady_entities", "–")}</td></tr>')
+
+        # series for top 3 questions by change
+        series_blocks = []
+        for slug, q in qs.items():
+            h = q.get("history") or {}
+            if not h.get("series") or len(h["series"]) < 2:
+                continue
+            rows = []
+            for i, s in enumerate(h["series"]):
+                tag = "이번 주" if i == 0 else f"{s['week_start']}"
+                top = ", ".join(f"{x['name']}({x['surface_count']}곳)" for x in s["top"][:3])
+                rows.append(f'<tr><td>{esc(tag)}</td><td>{s["week_start"]}</td><td>{s["total_brands"]}</td>'
+                            f'<td>{s["multi_surface"]}</td><td>{s["single_surface"]}</td><td>{top}</td></tr>')
+            series_blocks.append((slug, q, "".join(rows)))
+        series_blocks.sort(key=lambda b: (-(b[1]["history"]["diff"] or {}).get("new_count", 0), b[1]["text"]))
+        series_html = ""
+        for slug, q, rows in series_blocks[:6]:
+            series_html += (f'<h3>{esc(q["text"])} <a class="m" href="../q/{esc(slug)}/">질문 페이지</a></h3>'
+                            f'<div class="table-scroll"><table class="data-table"><thead><tr><th>구분</th><th>주 시작</th><th>이름</th>'
+                            f'<th>둘 이상 함께</th><th>단독</th><th>상위 3</th></tr></thead><tbody>{rows}</tbody></table></div>')
+
+        mq = a.get("multi_question_names") or []
+        mq_html = "".join(f'<li><b>{esc(x["name"])}</b> <span class="m">서로 다른 {x["questions"]}개 질문에서 불렸어요</span></li>' for x in mq[:10])
+        new_q = w.get("new_questions") or []
+        new_q_links = ", ".join(f'<a href="../q/{esc(s)}/">{esc(qs[s]["text"])}</a>' for s in new_q if s in qs)
+
+        body = f"""
+<div class="page-head">
+  <p class="crumb"><a href="../">챙김</a> / 이번 주 데이터 읽기</p>
+  <p class="eyebrow">GenRank.com 선물 질문 {len(qs)}개 교차 분석 · <span class="week">{esc(self.week_label)} · {esc(self.edition_short)} 에디션</span></p>
+  <h1>AI 6곳은 얼마나 같이 고르고,<br>한 주 사이 무엇이 바뀌었나</h1>
+  <p class="lede">질문 하나의 순위표가 아니라, {len(qs)}개 질문과 {1 + len(w.get('weeks') or [])}개 측정 주를 가로질러 계산한 사실입니다. 모든 표는 GenRank.com API v2 응답만으로 만들었고, 측정 주와 원문 링크를 함께 답니다. 이 숫자들이 준비표의 ‘안전빵·히든픽’ 두 갈래와 ‘떠보기 카드’의 근거예요.</p>
+</div>
+
+<dl class="kv">
+  <dt>AI 서비스</dt><dd>{n}곳</dd>
+  <dt>선물 질문</dt><dd>{len(qs)}개</dd>
+  <dt>AI가 부른 이름</dt><dd>{t.get('unique_names', 0):,}개 (질문×이름 쌍 {cur_pairs:,}개)</dd>
+  <dt>{n}곳 모두가 부른 이름</dt><dd>{t.get('all_surfaces', 0)}개</dd>
+  <dt>과반(4곳 이상)이 부른 이름</dt><dd>{t.get('majority', 0)}개</dd>
+  <dt>단 한 곳만 부른 이름</dt><dd>{t.get('single_surface', 0):,}개 ({self._pct(t.get('single_surface', 0), t.get('unique_names', 0))})</dd>
+  <dt>지난 주 대비 새 이름 / 빠진 이름</dt><dd>{w.get('new_total', 0):,}개 / {w.get('dropped_total', 0):,}개 (지난 주 {esc(w.get('prev_week', '–'))})</dd>
+  <dt>4주 내내 이름을 부른 스테디셀러</dt><dd>{w.get('steady_4w', 0):,}개</dd>
+</dl>
+
+<h2 class="section" id="surfaces">AI 6곳 성향표 — 누가 혼자만의 이름을 부르나</h2>
+<p class="sub">‘부른 이름’은 그 AI가 어느 질문에서든 이름을 말한 (질문×이름) 쌍의 수예요. ‘단독 픽’은 그중 AI {n}곳 가운데 그 AI만 부른 이름, ‘1순위 픽’은 답변에서 1순위로 꼽은 이름의 비율입니다.</p>
+<div class="table-scroll"><table class="data-table">
+  <thead><tr><th>AI</th><th>부른 이름(쌍)</th><th>단독 픽</th><th>단독 비율</th><th>1순위 픽</th><th>1순위 비율</th><th>평균 순위</th></tr></thead>
+  <tbody>{''.join(srows)}</tbody>
+</table></div>
+<h3>두 AI가 같은 이름을 부른 비율 (자카드 유사도)</h3>
+<p class="sub">두 AI가 부른 (질문×이름) 쌍의 합집합 가운데 공통 이름의 비율이에요. 100%에 가까울수록 같은 이름을 함께 부르고, 0%에 가까울수록 서로 다른 이름만 부릅니다.</p>
+<div class="table-scroll"><table class="data-table matrix">
+  <thead><tr><th>AI</th>{matrix_head}</tr></thead>
+  <tbody>{''.join(matrix_rows)}</tbody>
+</table></div>
+<p class="note">가장 가까운 짝: <b>{esc(close.get('a_name', ''))}×{esc(close.get('b_name', ''))} {round((close.get('jaccard') or 0) * 100)}%</b>(공통 {close.get('shared', 0)}개) · 가장 먼 짝: <b>{esc(far.get('a_name', ''))}×{esc(far.get('b_name', ''))} {round((far.get('jaccard') or 0) * 100)}%</b>(공통 {far.get('shared', 0)}개). 그래서 챙김은 ‘많이 함께 부른 이름(안전빵)’과 ‘한 곳만의 1순위(히든픽)’를 나눠 보여 줍니다.</p>
+
+<h2 class="section" id="agreement">질문별 합의도 — 가장 합의가 큰 질문부터</h2>
+<p class="sub">합의도 = 그 질문의 이름 가운데 둘 이상의 AI가 함께 부른 이름의 비율. ‘6곳 모두’는 AI {n}곳이 똑같이 부른 이름, ‘히든픽’은 단 한 AI만 부르면서 그 AI가 1순위로 꼽은 이름이에요.</p>
+<div class="table-scroll"><table class="data-table">
+  <thead><tr><th>질문</th><th>이름</th><th>둘 이상 함께</th><th>단독</th><th>{n}곳 모두</th><th>히든픽</th><th>합의도</th></tr></thead>
+  <tbody>{''.join(ag_rows)}</tbody>
+</table></div>
+
+<h2 class="section" id="weekly">지난 주와 이번 주 — AI가 새로 갈아탄 선물</h2>
+<p class="sub">이번 주({esc(self.week_start.isoformat())}) 결과와 이전 완료 주({esc(', '.join(w.get('weeks') or []))}) 결과를 같은 질문의 이름 id로 맞댔어요. {w.get('questions_changed', 0)}개 질문에서 이름이 바뀌었고, 이번 주 {cur_pairs:,}개 이름 중 {w.get('new_total', 0):,}개({self._pct(w.get('new_total', 0), cur_pairs)})가 지난 주에는 없던 이름입니다.{(' 이번 주에 처음 측정된 질문: ' + new_q_links + '.') if new_q_links else ''}</p>
+<div class="table-scroll"><table class="data-table">
+  <thead><tr><th>질문</th><th>이번 주 이름</th><th>새 이름</th><th>빠진 이름</th><th>지난 주에도 있던 이름</th><th>4주 연속 스테디셀러</th></tr></thead>
+  <tbody>{''.join(wk_rows)}</tbody>
+</table></div>
+<p class="note">‘4주 연속 스테디셀러’는 GenRank.com 응답에 함께 오는 4주 패널(cells_4w, {esc((next(iter(qs.values())).get('panel4w') or {}).get('from_week', ''))}~{esc((next(iter(qs.values())).get('panel4w') or {}).get('to_week', ''))})에서 한 AI 이상이 4주 내내 그 이름을 부른 경우를 셌어요.</p>
+
+<h3>질문별 4주 흐름 (많이 바뀐 질문 6개)</h3>
+{series_html or '<p class="notice">주별 흐름을 계산할 이전 주 응답이 아직 없어요.</p>'}
+
+<h3>질문을 가로질러 반복해 불린 이름</h3>
+<p class="sub">{t.get('names_in_multiple_questions', 0)}개 이름은 서로 다른 질문에서도 불렸어요.</p>
+<ul class="plain">{mq_html or '<li>여러 질문에서 불린 이름이 없어요.</li>'}</ul>
+
+<p class="plan-foot">출처: GenRank.com · 측정 주 {esc(self.week_label)} ({esc(self.edition)} 에디션, 방법론 {esc(d.get('methodology_version') or '')}). 사용 경로: GET /questions/{{slug}}/results?language=ko&amp;week=… (이번 주·이전 주), GET /models, GET /runs. AI 추천은 품질 순위가 아니며 GenRank.com의 보증이 아닙니다.</p>
+<p><a class="btn btn-accent" href="../">이 데이터로 준비표 만들기</a></p>
+"""
+        page = self.layout(title=f"AI 6곳 합의 지도와 주별 변화 — 이번 주 데이터 읽기 ({self.week_label}) | 챙김",
+                           desc=f"GenRank.com 선물 질문 {len(qs)}개를 가로질러 계산한 AI {n}곳 성향표·자카드·질문별 합의도, 지난 주 대비 새 이름 {w.get('new_total', 0)}개와 빠진 이름 {w.get('dropped_total', 0)}개.",
+                           path="analysis/", root="../", body=body, og_key="analysis",
+                           og_title=f"AI 6곳 합의 지도와 주별 변화 · {self.week_label}",
+                           og_eyebrow=f"챙김 · 데이터 읽기 · {self.week_label}")
+        (self.out / "analysis").mkdir(parents=True, exist_ok=True)
+        (self.out / "analysis" / "index.html").write_text(page, encoding="utf-8")
+        self.pages.append(("analysis/", "weekly", "0.6"))
 
     # ---- robots / sitemap ---------------------------------------------
     def build_meta_files(self):
@@ -743,6 +1293,8 @@ class Builder:
             self.build_category(key, c)
         for slug, b in self.d.get("brands", {}).items():
             self.build_brand(slug, b)
+        self.build_hint()
+        self.build_analysis()
         self.build_how()
         self.build_404()
         self.build_meta_files()
@@ -774,6 +1326,33 @@ class Builder:
         return len(self.pages)
 
 
+def detect_fallback_notice(dataset, today, status_path=None, max_age_days=9):
+    """Visible notice when the last weekly sync failed or the dataset has gone stale."""
+    status_path = Path(status_path) if status_path else (ROOT / "data" / "sync_status.json")
+    gen = dataset.get("generated_at") or ""
+    gen_day = gen[:10]
+    if status_path.exists():
+        try:
+            st = json.loads(status_path.read_text(encoding="utf-8"))
+        except Exception:
+            st = {}
+        if st.get("ok") is False:
+            failed = (st.get("failed_at") or "")[:10]
+            msg = (st.get("message") or "").strip()
+            return (f"마지막 동기화({failed or '최근'})가 실패해 마지막 성공 데이터({gen_day or '이전'})로 보여 드려요. "
+                    + (f"사유: {msg[:120]}. " if msg else "")
+                    + "새 측정을 받으면 자동으로 다시 빌드됩니다.")
+    if gen and gen != "fixture" and len(gen_day) == 10:
+        try:
+            age = (today - dt.date.fromisoformat(gen_day)).days
+        except ValueError:
+            age = 0
+        if age > max_age_days:
+            return (f"마지막 동기화가 {age}일 전({gen_day})이라 새 측정을 받지 못한 상태예요. "
+                    "지난 성공 데이터로 화면을 보여 드리며, 매주 월요일 06:00 KST에 다시 시도합니다.")
+    return ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default=None, help="dataset.json (default: data/dataset.json, else fixture)")
@@ -789,6 +1368,10 @@ def main():
         print(f"[build] data/dataset.json 없음 → fixture 사용 ({data_path.relative_to(ROOT)})", file=sys.stderr)
     dataset = json.loads(data_path.read_text(encoding="utf-8"))
     today = parse_iso(args.today) if args.today else dt.date.today()
+    if not dataset.get("fallback_notice") and not dataset.get("is_fixture"):
+        notice = detect_fallback_notice(dataset, today)
+        if notice:
+            dataset["fallback_notice"] = notice
     b = Builder(dataset, Path(args.out), today, site_url=args.site_url, repo_url=args.repo_url)
     n = b.build()
     print(f"[build] {n} pages → {args.out}  (fixture={b.is_fixture}, week={b.week_label})")

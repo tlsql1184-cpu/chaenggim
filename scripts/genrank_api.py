@@ -51,6 +51,9 @@ class GenRankClient:
         self.requests_made = 0
         self._last_call = 0.0
         self.limits = {}
+        # When set (GENRANK_CACHE_ONLY=1), cached responses are used without any network call.
+        # A missing cache entry raises GenRankError instead of hitting the API.
+        self.cache_only = os.environ.get("GENRANK_CACHE_ONLY", "").strip() in ("1", "true", "yes")
 
     # ---- network -------------------------------------------------------
     def _wait_turn(self):
@@ -103,8 +106,10 @@ class GenRankClient:
                 cached = json.loads(cache_file.read_text(encoding="utf-8"))
             except Exception:
                 cached = None
-        if cached is not None and not refresh:
+        if cached is not None and (not refresh or self.cache_only):
             return cached["data"]
+        if self.cache_only:
+            raise GenRankError(f"cache_only mode: no cached response for {path}")
 
         attempt = 0
         while True:

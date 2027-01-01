@@ -9,3 +9,6 @@ __pycache__/
 .DS_Store
 .pytest_cache/
 tmp/
+
+# 로컬 동기화 상태 표시(빌드 시에만 사용)
+data/sync_status.json

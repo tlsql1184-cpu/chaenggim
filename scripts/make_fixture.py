@@ -156,32 +156,71 @@ DOMAINS = [("blog.example.com", "포털"), ("shop.example.com", "쇼핑몰"), ("
            ("cafe.example.net", "커뮤니티"), ("guide.example.kr", "그 외")]
 
 
-def raw_question(spec, rnd):
+def raw_question(spec, rnd, week=WEEK, answers=None, with_cells=True, gone=()):
+    answers = spec["answers"] if answers is None else answers
     responses = []
+    named_ids = set()
     for i, sid in enumerate(SURFACE_IDS):
-        names = spec["answers"][i]
+        names = answers[i]
         if not names:
             status = "failed" if i == 5 else "empty"
             responses.append({"model_id": sid, "status": status, "entities": [], "citations": []})
             continue
         entities = [{"id": BRAND_IDS[s], "slug": s, "name": BRANDS[s][0], "rank": r + 1, "role": "answer"}
                     for r, s in enumerate(names)]
+        named_ids.update(e["id"] for e in entities)
         cites = []
         for k in range(rnd.randint(1, 3)):
             dom, typ = DOMAINS[rnd.randrange(len(DOMAINS))]
             cites.append({"url": f"https://{dom}/{spec['slug']}/{k}", "domain": dom, "type": typ,
                           "title": f"샘플 인용 {k + 1}"})
         responses.append({"model_id": sid, "status": "ok", "entities": entities, "citations": cites})
-    return {
+    out = {
         "question": {"id": "fixture-q-" + spec["slug"], "slug": spec["slug"], "text": spec["text"],
                      "status": "active", "intent": spec["intent"], "topic": "선물",
                      "categories": spec["categories"]},
-        "week_start": WEEK,
+        "week_start": week,
         "methodology_version": METHOD,
         "models": [{"model_id": s["model_id"], "name": s["name"], "provider": s["provider"],
                     "weight": s["weight"]} for s in SURFACES],
         "responses": responses,
     }
+    if with_cells:
+        # A 4-week panel shaped like GenRank's cells_4w: top names were called every week,
+        # later names only once, and a few older names are gone this week.
+        cells = []
+        seen = []
+        for r in responses:
+            for e in r.get("entities", []):
+                if e["id"] not in seen:
+                    seen.append(e["id"])
+        for idx, eid in enumerate(seen):
+            mentions = 4 if idx < 2 else 1
+            for r in responses:
+                if any(e["id"] == eid for e in r.get("entities", [])):
+                    cells.append({"entity_id": eid, "model_id": r["model_id"], "trials": 4,
+                                  "mentions": mentions, "mean_rank": 3.0, "cited": None})
+        for g in gone:
+            cells.append({"entity_id": BRAND_IDS[g], "model_id": SURFACE_IDS[0], "trials": 4,
+                          "mentions": 1, "mean_rank": 6.0, "cited": None})
+        out["cells_4w"] = {"from_week": "2026-12-06", "to_week": WEEK, "cells": cells}
+        out["entities"] = [{"id": BRAND_IDS[s], "slug": s, "name": BRANDS[s][0]} for s in BRANDS]
+    return out
+
+
+def prev_answers(spec, shift):
+    """A plausible older week: some names missing, one older name swapped in."""
+    all_slugs = list(BRANDS)
+    out = []
+    for i, names in enumerate(spec["answers"]):
+        cur = list(names)
+        if len(cur) > 1:
+            cur = cur[:-1]
+        if i == 0 and cur:
+            alt = all_slugs[(all_slugs.index(spec["answers"][0][0]) + 7 + shift) % len(all_slugs)]
+            cur = [alt] + cur[1:]
+        out.append(cur)
+    return out
 
 
 CATEGORIES = [
@@ -199,9 +238,19 @@ CATEGORIES = [
 def main():
     rnd = random.Random(20270101)
     questions = {}
+    history_by_slug = {}
     for spec in QUESTIONS:
-        q = asm.build_question(raw_question(spec, rnd), is_fixture=True)
+        all_ids = [BRAND_IDS[s] for s in BRANDS]
+        cur_ids = {BRAND_IDS[s] for ans in spec["answers"] for s in ans}
+        gone = [all_slugs for all_slugs in BRANDS if BRAND_IDS[all_slugs] not in cur_ids][:1]
+        q = asm.build_question(raw_question(spec, rnd, gone=gone), is_fixture=True)
         questions[q["slug"]] = q
+        older = []
+        for shift, w in ((1, "2026-12-20"), (2, "2026-12-13")):
+            pq = asm.build_question(raw_question(spec, rnd, week=w, answers=prev_answers(spec, shift),
+                                                 with_cells=False), is_fixture=True)
+            older.append(asm.summarize_week(pq))
+        history_by_slug[q["slug"]] = older
 
     categories = {}
     for key, name, total, order in CATEGORIES:
@@ -233,7 +282,9 @@ def main():
         b["category_ranks"].sort(key=lambda c: c["rank"])
 
     cfg = json.loads((ROOT / "config" / "sources.json").read_text(encoding="utf-8"))
-    dataset = asm.assemble(WEEK, METHOD, SURFACES, questions, categories, brands, cfg["relations"], is_fixture=True)
+    dataset = asm.assemble(WEEK, METHOD, SURFACES, questions, categories, brands, cfg["relations"], is_fixture=True,
+                           history_by_slug=history_by_slug, history_weeks=["2026-12-20", "2026-12-13"],
+                           questions_per_relation=1)
     dataset["generated_at"] = "fixture"
     out = ROOT / "data" / "fixture" / "dataset.json"
     out.parent.mkdir(parents=True, exist_ok=True)

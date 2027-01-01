@@ -32,12 +32,22 @@ def load_config():
     return json.loads(CONFIG.read_text(encoding="utf-8"))
 
 
+def _rel(p):
+    try:
+        return str(Path(p).relative_to(ROOT))
+    except ValueError:
+        return str(p)
+
+
 def now_utc():
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 
 def discover(client, cfg, max_category_questions=10):
     """Find gift categories and questions. Returns probe dict (also saved)."""
+    runs = client.get("/runs", {"language": "ko", "scope": "national", "weeks": 8})
+    completed = sorted((r.get("week_start") for r in runs.get("runs", [])
+                        if r.get("status") == "completed" and r.get("week_start")), reverse=True)
     run = client.latest_completed_week()
     week = run["week_start"]
     models = client.models()
@@ -91,6 +101,7 @@ def discover(client, cfg, max_category_questions=10):
         "generated_at": now_utc(),
         "week_start": week,
         "week_run": run,
+        "completed_weeks": completed,
         "methodology_version": (run.get("methodology_version") or ""),
         "surfaces": surfaces,
         "categories_checked": checked,
@@ -100,6 +111,26 @@ def discover(client, cfg, max_category_questions=10):
     PROBE.parent.mkdir(parents=True, exist_ok=True)
     PROBE.write_text(json.dumps(probe, ensure_ascii=False, indent=1), encoding="utf-8")
     return probe
+
+
+def completed_weeks(client, probe):
+    """Completed week starts known to the probe, or read from /runs once when an old probe lacks them."""
+    weeks = probe.get("completed_weeks")
+    if weeks:
+        return sorted(weeks, reverse=True)
+    try:
+        runs = client.get("/runs", {"language": "ko", "scope": "national", "weeks": 8})
+    except GenRankError as e:
+        print(f"[sync] /runs unavailable for history weeks: {e}", file=sys.stderr)
+        return [probe["week_start"]]
+    weeks = sorted({r.get("week_start") for r in runs.get("runs", [])
+                    if r.get("status") == "completed" and r.get("week_start")}, reverse=True)
+    probe["completed_weeks"] = weeks
+    try:
+        PROBE.write_text(json.dumps(probe, ensure_ascii=False, indent=1), encoding="utf-8")
+    except OSError:
+        pass
+    return weeks
 
 
 def cmd_probe(args):
@@ -113,7 +144,7 @@ def cmd_probe(args):
     for q in probe["questions"][:40]:
         print(f"  - [{q['category_name']}] {q['text']}  ({q['slug']})")
     print(f"requests used: {client.requests_made}  limits: {client.limits}")
-    print(f"saved: {PROBE.relative_to(ROOT)}")
+    print(f"saved: {_rel(PROBE)}")
 
 
 def pick_questions(probe, cfg):
@@ -135,7 +166,7 @@ def cmd_sync(args):
     client = GenRankClient(cache_dir=str(CACHE), min_interval=args.interval, max_requests=args.max_requests)
     if not getattr(args, "discover", False) and PROBE.exists():
         probe = json.loads(PROBE.read_text(encoding="utf-8"))
-        print(f"[sync] reusing probe {PROBE.relative_to(ROOT)} generated {probe.get('generated_at')} (pass --discover to search again)")
+        print(f"[sync] reusing probe {_rel(PROBE)} generated {probe.get('generated_at')} (pass --discover to search again)")
     else:
         probe = discover(client, cfg, max_category_questions=args.category_questions)
     week = args.week or probe["week_start"]
@@ -164,6 +195,23 @@ def cmd_sync(args):
 
     if not questions:
         raise SystemExit("질문 결과에 브랜드가 하나도 없습니다. probe 결과를 확인하세요.")
+
+    # 1-b) previous completed weeks for the same questions (week-over-week + multi-week series)
+    hist_weeks = completed_weeks(client, probe)
+    hist_weeks = [w for w in hist_weeks if w < week][:int(cfg.get("history_weeks", 3))]
+    history_by_slug = {}
+    for w in hist_weeks:
+        for slug in questions:
+            try:
+                raw = client.question_results(slug, week=w)
+            except GenRankError as e:
+                print(f"[sync] history {w} {slug} failed: {e}", file=sys.stderr)
+                continue
+            hist = asm.build_question(raw)
+            if not hist["tally"] or hist.get("week_start") != w:
+                continue
+            history_by_slug.setdefault(slug, []).append(asm.summarize_week(hist))
+    print(f"[sync] history weeks {hist_weeks}: {sum(len(v) for v in history_by_slug.values())} question-weeks loaded")
 
     # 2) top brands across the picked questions -> entity overview (website, categories)
     score = {}
@@ -232,16 +280,33 @@ def cmd_sync(args):
         brands=brands,
         relations_cfg=cfg["relations"],
         is_fixture=False,
+        history_by_slug=history_by_slug,
+        history_weeks=hist_weeks,
+        questions_per_relation=int(cfg.get("questions_per_relation", 3)),
     )
     dataset["generated_at"] = now_utc()
     dataset["edition_date"] = None  # filled by the site builder from week_start
     DATASET.parent.mkdir(parents=True, exist_ok=True)
     DATASET.write_text(json.dumps(dataset, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"[sync] wrote {DATASET.relative_to(ROOT)}: questions={len(questions)} brands={len(brands)} "
+    print(f"[sync] wrote {_rel(DATASET)}: questions={len(questions)} brands={len(brands)} "
           f"categories={len(categories)} answers={dataset['stats']['answers_ok']}/{dataset['stats']['answers_total']}")
     for r in dataset["relations"]:
         print(f"   relation {r['key']:<9} -> {r['question_slugs'] or ('(fallback ' + str(r['fallback']) + ')')}")
     print(f"[sync] requests this run: {client.requests_made}  limits: {client.limits}")
+
+
+STATUS = ROOT / "data" / "sync_status.json"
+
+
+def write_status(ok, message=""):
+    """Remember how the last sync ended so the site builder can show a visible fallback notice."""
+    try:
+        STATUS.parent.mkdir(parents=True, exist_ok=True)
+        STATUS.write_text(json.dumps({"ok": bool(ok), "failed_at": now_utc() if not ok else None,
+                                      "ok_at": now_utc() if ok else None, "message": (message or "")[:300]},
+                                     ensure_ascii=False), encoding="utf-8")
+    except OSError:
+        pass
 
 
 def main():
@@ -264,7 +329,15 @@ def main():
     try:
         args.func(args)
     except GenRankError as e:
+        write_status(False, f"GenRank API error: {e}")
         raise SystemExit(f"GenRank API error: {e}")
+    except SystemExit as e:
+        write_status(False, str(e.code))
+        raise
+    except Exception as e:  # noqa: BLE001 - record any failure so the site shows the fallback banner
+        write_status(False, f"{type(e).__name__}: {e}")
+        raise
+    write_status(True)
 
 
 if __name__ == "__main__":

@@ -26,9 +26,12 @@
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
+<noscript><div class="state-banner warn"><div class="wrap">자바스크립트를 켜면 날짜·관계에 맞춘 준비표와 떠보기 카드가 동작합니다. 지금도 이 화면의 이번 주 질문·후보·근거는 그대로 읽을 수 있어요.</div></div></noscript>
+<div class="state-banner" id="net-banner" role="status" hidden><div class="wrap">인터넷 연결이 끊겼어요. 이 화면은 이미 내려받은 데이터로 계속 계산되니 준비표·카드·캘린더 파일은 그대로 쓸 수 있어요.</div></div>
+<div class="state-banner" id="store-banner" role="status" hidden><div class="wrap">이 브라우저에서는 저장(localStorage)이 막혀 있어요. 체크·고른 후보는 이번 화면에서만 유지되고, 새로고침하면 사라집니다. 준비표 주소를 복사해 두면 다시 열 수 있어요.</div></div>
 <header class="top"><div class="wrap">
   <a class="wordmark" href="../../"><span class="seal" aria-hidden="true">챙</span>챙김</a>
-  <nav aria-label="안내"><a href="../../how/">계산 원칙</a><a href="../../#thisweek">이번 주 질문</a><a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a></nav>
+  <nav aria-label="안내"><a href="../../how/">계산 원칙</a><a href="../../analysis/">합의 지도</a><a href="../../#thisweek">질문</a><a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a></nav>
 </div></header>
 <main id="main" class="wrap">
 
@@ -44,57 +47,85 @@
   <p class="note">출처: GenRank.com · 2026-53주 측정 · 질문 유형: 추천</p>
 </div>
 
+<div class="callout v2">
+  <h2>두 갈래로 보기 — 안전빵과 히든픽</h2>
+  <div class="change-cols two">
+    <div><h3>안전빵 <span class="cnt">여러 AI가 많이 함께 부른 순</span></h3><ul class="plain"><li><b><a href="../../b/팔선-서울-신라호텔-중식당/">팔선 (서울 신라호텔 중식당)</a></b> <span class="m">AI 6곳 중 3곳 · 답변 3개 · 평균 4.0위</span></li><li><b><a href="../../b/다온재-한옥스튜디오/">다온재 한옥스튜디오</a></b> <span class="m">AI 6곳 중 1곳 · 답변 1개 · 평균 1.0위</span></li><li><b><a href="../../b/여의도-메리어트-파크-카페/">여의도 메리어트 &#x27;파크 카페&#x27;</a></b> <span class="m">AI 6곳 중 1곳 · 답변 1개 · 평균 1.0위</span></li></ul></div>
+    <div><h3>히든픽 <span class="cnt">한 곳만의 1순위</span></h3><p class="note">단 한 AI만 부르고, 그 AI가 1순위로 꼽은 이름이에요.</p><ul class="plain"><li><b><a href="../../b/다온재-한옥스튜디오/">다온재 한옥스튜디오</a></b> <span class="m">AI 6곳 중 1곳 · 그 AI의 1순위 · 답변 1개</span></li><li><b><a href="../../b/여의도-메리어트-파크-카페/">여의도 메리어트 &#x27;파크 카페&#x27;</a></b> <span class="m">AI 6곳 중 1곳 · 그 AI의 1순위 · 답변 1개</span></li><li><b>조선호텔</b> <span class="m">AI 6곳 중 1곳 · 그 AI의 1순위 · 답변 1개</span></li></ul></div>
+  </div>
+  <p class="note">출처: GenRank.com · 2026-53주 측정 · <a href="../../analysis/">24개 질문 전체 합의 지도</a></p>
+</div>
+
+<div class="callout v2">
+  <h2>지난 주와 비교 — 2026-12-20 → 2026-12-27</h2>
+  <p>이 질문의 이번 주 이름 <b>24개</b> 가운데 <b>19개</b>가 지난 주에는 없던 이름이고, <b>19개</b>가 이번 주에 빠졌어요. 지난 주에도 있던 이름은 5개입니다.</p>
+  <div class="change-cols two">
+    <div><h3>이번 주 새로 등장</h3><ul class="plain"><li><b>팔선 (서울 신라호텔 중식당)</b> <span class="m">AI 3곳</span></li><li><b>다온재 한옥스튜디오</b> <span class="m">AI 1곳</span></li><li><b>여의도 메리어트 &#x27;파크 카페&#x27;</b> <span class="m">AI 1곳</span></li><li><b>조선호텔</b> <span class="m">AI 1곳</span></li><li><b>서울 신라호텔</b> <span class="m">AI 1곳</span></li><li><b>도림 (롯데호텔 서울 중식당)</b> <span class="m">AI 1곳</span></li></ul></div>
+    <div><h3>이번 주 빠진 이름</h3><ul class="plain"><li><b>미담헌</b> <span class="m">AI 1곳</span></li><li><b>용수산 태평로점</b> <span class="m">AI 1곳</span></li><li><b>소피텔 앰배서더 서울 호텔 &amp; 서비스드 레지던스</b> <span class="m">AI 1곳</span></li><li><b>애슐리 (패밀리 레스토랑)</b> <span class="m">AI 1곳</span></li><li><b>그랜드 워커힐 서울 및 워커힐 호텔앤리조트</b> <span class="m">AI 1곳</span></li><li><b>쏘플 파티룸</b> <span class="m">AI 1곳</span></li></ul></div>
+    <div><h3>함께 부르는 곳이 늘어남</h3><ul class="plain"><li>함께 부르는 곳이 늘어난 이름이 없어요.</li></ul></div>
+    <div><h3>함께 부르는 곳이 줄어듦</h3><ul class="plain"><li>함께 부르는 곳이 줄어든 이름이 없어요.</li></ul></div>
+  </div>
+  <p class="note">출처: GenRank.com · 2026-53주 측정 · 지난 주는 이전 완료 주(2026-12-20) GET /questions/events-banquet-best-general/results?week=… 응답과 이름 id로 맞댔습니다.</p>
+</div>
+
+<h2 class="section" style="padding-bottom:0">4주 흐름</h2>
+<p class="sub">같은 질문을 주별로 받아 이름이 몇 개였는지, 그중 몇 개를 둘 이상의 AI가 함께 불렀는지 세었어요.</p>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>측정 주</th><th>이름</th><th>둘 이상 함께</th><th>단독</th><th>6곳 모두</th><th>상위 3</th></tr></thead><tbody><tr><td>이번 주</td><td>24</td><td>1</td><td>23</td><td>0</td><td>팔선 (서울 신라호텔 중식당)(3곳), 다온재 한옥스튜디오(1곳), 여의도 메리어트 &#x27;파크 카페&#x27;(1곳)</td></tr><tr><td>2026-12-20</td><td>24</td><td>0</td><td>24</td><td>0</td><td>미담헌(1곳), 용수산 태평로점(1곳), 포시즌스 호텔 서울(1곳)</td></tr><tr><td>2026-12-13</td><td>28</td><td>1</td><td>27</td><td>0</td><td>다온재(2곳), 조선 팰리스(1곳), 북촌 한옥마을(1곳)</td></tr><tr><td>2026-12-06</td><td>34</td><td>0</td><td>34</td><td>0</td><td>노보텔 앰베서더 서울 용산(1곳), 서울(1곳), 수담한정식(1곳)</td></tr></tbody></table></div>
+
+<h2 class="section" style="padding-bottom:0">AI 6곳은 이 질문에서 어떻게 갈렸나</h2>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>AI</th><th>부른 이름</th><th>이 AI만 부른 이름</th><th>평균 순위</th><th>단독 비율</th></tr></thead><tbody><tr><td>Claude Haiku 5.5</td><td>5</td><td>4</td><td>3.0</td><td>80%</td></tr><tr><td>Gemini 3.5 Flash-Lite</td><td>14</td><td>13</td><td>7.5</td><td>93%</td></tr><tr><td>GPT-6 Luna</td><td>0</td><td>0</td><td>–</td><td>0%</td></tr><tr><td>Google AI Overviews</td><td>7</td><td>6</td><td>4.0</td><td>86%</td></tr><tr><td>Naver AI Tab</td><td>0</td><td>0</td><td>–</td><td>0%</td></tr><tr><td>Naver AI Briefing</td><td>0</td><td>0</td><td>–</td><td>0%</td></tr></tbody></table></div>
+<p class="note">‘이 AI만 부른 이름’이 많을수록 그 AI만의 취향이 강한 답을 냈다는 뜻이에요. <a href="../../analysis/#surfaces">AI 6곳 성향표와 자카드 행렬 전체 보기</a></p>
 <h2 class="section" style="padding-bottom:0">AI 6곳이 부른 이름</h2>
 <p class="sub">‘AI 6곳 중 N곳’은 이 질문의 답변 6개에서 그 이름을 말한 AI 서비스 수예요.</p>
 <ol class="rank-list"><li class="rank-row"><span class="r">1</span><a class="nm" href="../../b/팔선-서울-신라호텔-중식당/">팔선 (서울 신라호텔 중식당)</a>
 <span class="sc">AI 6곳 중 3곳</span>
-<p class="det">답변 3개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 4.0위·가장 앞선 순위 2위예요. <a href="https://www.genrank.com/ko-kr/e/팔선-서울-신라호텔-중식당" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">2</span><a class="nm" href="../../b/다온재-한옥스튜디오/">다온재 한옥스튜디오</a>
+<p class="det">답변 3개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 4.0위·가장 앞선 순위 2위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/팔선-서울-신라호텔-중식당" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">2</span><a class="nm" href="../../b/다온재-한옥스튜디오/">다온재 한옥스튜디오</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 1.0위·가장 앞선 순위 1위예요. <a href="https://www.genrank.com/ko-kr/e/다온재-한옥스튜디오" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">3</span><a class="nm" href="../../b/여의도-메리어트-파크-카페/">여의도 메리어트 &#x27;파크 카페&#x27;</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 1.0위·가장 앞선 순위 1위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/다온재-한옥스튜디오" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">3</span><a class="nm" href="../../b/여의도-메리어트-파크-카페/">여의도 메리어트 &#x27;파크 카페&#x27;</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 1.0위·가장 앞선 순위 1위예요. <a href="https://www.genrank.com/ko-kr/e/여의도-메리어트-파크-카페" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">4</span><span class="nm">조선호텔</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 1.0위·가장 앞선 순위 1위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/여의도-메리어트-파크-카페" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">4</span><span class="nm">조선호텔</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 1.0위·가장 앞선 순위 1위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">5</span><a class="nm" href="../../b/메이필드호텔-봉래헌/">메이필드호텔 &#x27;봉래헌&#x27;</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 1.0위·가장 앞선 순위 1위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">5</span><a class="nm" href="../../b/메이필드호텔-봉래헌/">메이필드호텔 &#x27;봉래헌&#x27;</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 2.0위·가장 앞선 순위 2위예요. <a href="https://www.genrank.com/ko-kr/e/메이필드호텔-봉래헌" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">6</span><a class="nm" href="../../b/서울-신라호텔/">서울 신라호텔</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 2.0위·가장 앞선 순위 2위예요.  <a href="https://www.genrank.com/ko-kr/e/메이필드호텔-봉래헌" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">6</span><a class="nm" href="../../b/서울-신라호텔/">서울 신라호텔</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 2.0위·가장 앞선 순위 2위예요. <a href="https://www.genrank.com/ko-kr/e/서울-신라호텔" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">7</span><a class="nm" href="../../b/도림-롯데호텔-서울-중식당/">도림 (롯데호텔 서울 중식당)</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 2.0위·가장 앞선 순위 2위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/서울-신라호텔" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">7</span><a class="nm" href="../../b/도림-롯데호텔-서울-중식당/">도림 (롯데호텔 서울 중식당)</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 3.0위·가장 앞선 순위 3위예요. <a href="https://www.genrank.com/ko-kr/e/도림-롯데호텔-서울-중식당" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">8</span><span class="nm">석파랑</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 3.0위·가장 앞선 순위 3위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/도림-롯데호텔-서울-중식당" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">8</span><span class="nm">석파랑</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 3.0위·가장 앞선 순위 3위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">9</span><a class="nm" href="../../b/포시즌스-호텔-서울/">포시즌스 호텔 서울</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 3.0위·가장 앞선 순위 3위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">9</span><a class="nm" href="../../b/포시즌스-호텔-서울/">포시즌스 호텔 서울</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 3.0위·가장 앞선 순위 3위예요. <a href="https://www.genrank.com/ko-kr/e/포시즌스-호텔-서울" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">10</span><span class="nm">르꼬숑</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 3.0위·가장 앞선 순위 3위예요.  <a href="https://www.genrank.com/ko-kr/e/포시즌스-호텔-서울" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">10</span><span class="nm">르꼬숑</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 4.0위·가장 앞선 순위 4위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">11</span><a class="nm" href="../../b/수담한정식/">수담한정식</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 4.0위·가장 앞선 순위 4위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">11</span><a class="nm" href="../../b/수담한정식/">수담한정식</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 4.0위·가장 앞선 순위 4위예요. <a href="https://www.genrank.com/ko-kr/e/수담한정식" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">12</span><span class="nm">모도우 삼성점</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 4.0위·가장 앞선 순위 4위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/수담한정식" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">12</span><span class="nm">모도우 삼성점</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 5.0위·가장 앞선 순위 5위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">13</span><span class="nm">북촌 한옥마을</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 5.0위·가장 앞선 순위 5위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">13</span><span class="nm">북촌 한옥마을</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 5.0위·가장 앞선 순위 5위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">14</span><a class="nm" href="../../b/서울-웨스틴-조선호텔-중식당-홍연/">서울 웨스틴 조선호텔 중식당 홍연</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 5.0위·가장 앞선 순위 5위예요.  <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">14</span><a class="nm" href="../../b/서울-웨스틴-조선호텔-중식당-홍연/">서울 웨스틴 조선호텔 중식당 홍연</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 5.0위·가장 앞선 순위 5위예요. <a href="https://www.genrank.com/ko-kr/e/서울-웨스틴-조선호텔-중식당-홍연" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">15</span><span class="nm">나인트리 프리미어</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 5.0위·가장 앞선 순위 5위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/서울-웨스틴-조선호텔-중식당-홍연" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">15</span><span class="nm">나인트리 프리미어</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 6.0위·가장 앞선 순위 6위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">16</span><span class="nm">메리어트</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 6.0위·가장 앞선 순위 6위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">16</span><span class="nm">메리어트</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 7.0위·가장 앞선 순위 7위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">17</span><a class="nm" href="../../b/신라호텔-더-파크뷰/">신라호텔 – 더 파크뷰</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 7.0위·가장 앞선 순위 7위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">17</span><a class="nm" href="../../b/신라호텔-더-파크뷰/">신라호텔 – 더 파크뷰</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 7.0위·가장 앞선 순위 7위예요. <a href="https://www.genrank.com/ko-kr/e/신라호텔-더-파크뷰" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">18</span><a class="nm" href="../../b/삼원가든/">삼원가든</a>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 7.0위·가장 앞선 순위 7위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/e/신라호텔-더-파크뷰" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">18</span><a class="nm" href="../../b/삼원가든/">삼원가든</a>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 8.0위·가장 앞선 순위 8위예요. <a href="https://www.genrank.com/ko-kr/e/삼원가든" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">19</span><span class="nm">경복궁 (한정식·숯불구이 restaurant chain)</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 8.0위·가장 앞선 순위 8위예요.  <a href="https://www.genrank.com/ko-kr/e/삼원가든" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">19</span><span class="nm">경복궁 (한정식·숯불구이 restaurant chain)</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 9.0위·가장 앞선 순위 9위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">20</span><span class="nm">한우리</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 9.0위·가장 앞선 순위 9위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">20</span><span class="nm">한우리</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 10.0위·가장 앞선 순위 10위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">21</span><span class="nm">북촌 다온재</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 10.0위·가장 앞선 순위 10위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">21</span><span class="nm">북촌 다온재</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 11.0위·가장 앞선 순위 11위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">22</span><span class="nm">운현궁 양관</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 11.0위·가장 앞선 순위 11위예요.  <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">22</span><span class="nm">운현궁 양관</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 12.0위·가장 앞선 순위 12위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">23</span><span class="nm">세빛섬 &#x27;채빛 퀴진&#x27;</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 12.0위·가장 앞선 순위 12위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">23</span><span class="nm">세빛섬 &#x27;채빛 퀴진&#x27;</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 13.0위·가장 앞선 순위 13위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">24</span><span class="nm">라쿠치나</span>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 13.0위·가장 앞선 순위 13위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li><li class="rank-row"><span class="r">24</span><span class="nm">라쿠치나</span>
 <span class="sc">AI 6곳 중 1곳</span>
-<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 14.0위·가장 앞선 순위 14위예요. <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li></ol>
+<p class="det">답변 1개에서 이름이 나왔고, 나온 답변에서의 평균 순위는 14.0위·가장 앞선 순위 14위예요. <span class="badge new">이번 주 새로</span> <a href="https://www.genrank.com/ko-kr/q/events-banquet-best-general" rel="noopener">GenRank.com에서 이 브랜드 보기</a></p></li></ol>
 
 <h2 class="section" style="padding-bottom:0">어느 AI가 무엇을 말했나</h2>
 <ul class="surfaces"><li><span class="sn">Claude Haiku 5.5</span><span class="sv">1위 여의도 메리어트 &#x27;파크 카페&#x27;, 2위 팔선 (서울 신라호텔 중식당), 3위 도림 (롯데호텔 서울 중식당), 4위 르꼬숑, 5위 북촌 한옥마을</span></li><li><span class="sn">Gemini 3.5 Flash-Lite</span><span class="sv">1위 조선호텔, 2위 서울 신라호텔, 3위 포시즌스 호텔 서울, 4위 팔선 (서울 신라호텔 중식당), 5위 서울 웨스틴 조선호텔 중식당 홍연, 6위 나인트리 프리미어, 7위 메리어트, 8위 삼원가든</span></li><li><span class="sn">GPT-6 Luna</span><span class="sv off">이름 없음 — 이번 주에는 이름이 나오지 않았어요.</span></li><li><span class="sn">Google AI Overviews</span><span class="sv">1위 다온재 한옥스튜디오, 2위 메이필드호텔 &#x27;봉래헌&#x27;, 3위 석파랑, 4위 수담한정식, 5위 모도우 삼성점, 6위 팔선 (서울 신라호텔 중식당), 7위 신라호텔 – 더 파크뷰</span></li><li><span class="sn">Naver AI Tab</span><span class="sv off">이름 없음 — 이번 주에는 이름이 나오지 않았어요.</span></li><li><span class="sn">Naver AI Briefing</span><span class="sv off">이름 없음 — 이번 주에는 이름이 나오지 않았어요.</span></li></ul>
@@ -115,7 +146,7 @@
   <p class="src">출처: GenRank.com · 측정 주 2026-53주 (2026년 12월 27일 (일) 에디션, 방법론 7.3)</p>
   <p>GenRank.com Data 이용약관(3조)에 따라 순위·수치를 인용하고 요약합니다. AI 추천은 품질의 순위가 아니며, 브랜드에 대한 GenRank.com의 보증이 아닙니다.</p>
   <p>화면의 수치는 GenRank.com API v2 응답을 집계한 것입니다. 저장소: https://github.com/tlsql1184-cpu/chaenggim</p>
-  <nav aria-label="바닥글"><a href="../../">준비표 만들기</a><a href="../../how/">계산 원칙과 출처</a><a href="https://www.genrank.com/api/v2" rel="noopener">GenRank API 문서</a><a href="https://www.genrank.com/terms#data-license" rel="noopener">데이터 이용약관</a></nav>
+  <nav aria-label="바닥글"><a href="../../">준비표 만들기</a><a href="../../how/">계산 원칙과 출처</a><a href="../../analysis/">이번 주 데이터 읽기</a><a href="https://www.genrank.com/api/v2" rel="noopener">GenRank API 문서</a><a href="https://www.genrank.com/terms#data-license" rel="noopener">데이터 이용약관</a></nav>
 </div></footer>
 
 </body>

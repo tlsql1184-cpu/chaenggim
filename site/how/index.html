@@ -26,9 +26,12 @@
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
+<noscript><div class="state-banner warn"><div class="wrap">자바스크립트를 켜면 날짜·관계에 맞춘 준비표와 떠보기 카드가 동작합니다. 지금도 이 화면의 이번 주 질문·후보·근거는 그대로 읽을 수 있어요.</div></div></noscript>
+<div class="state-banner" id="net-banner" role="status" hidden><div class="wrap">인터넷 연결이 끊겼어요. 이 화면은 이미 내려받은 데이터로 계속 계산되니 준비표·카드·캘린더 파일은 그대로 쓸 수 있어요.</div></div>
+<div class="state-banner" id="store-banner" role="status" hidden><div class="wrap">이 브라우저에서는 저장(localStorage)이 막혀 있어요. 체크·고른 후보는 이번 화면에서만 유지되고, 새로고침하면 사라집니다. 준비표 주소를 복사해 두면 다시 열 수 있어요.</div></div>
 <header class="top"><div class="wrap">
   <a class="wordmark" href="../"><span class="seal" aria-hidden="true">챙</span>챙김</a>
-  <nav aria-label="안내"><a href="../how/">계산 원칙</a><a href="../#thisweek">이번 주 질문</a><a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a></nav>
+  <nav aria-label="안내"><a href="../how/">계산 원칙</a><a href="../analysis/">합의 지도</a><a href="../#thisweek">질문</a><a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a></nav>
 </div></header>
 <main id="main" class="wrap">
 
@@ -60,6 +63,19 @@
     <li><b>D-day</b>: 생일까지 남은 날수. D-21~15 후보 정하기, D-14~4 주문, D-10~2 자리·케이크, D-3~1 카드, D-day 전달의 다섯 단계로 나눕니다. 브라우저의 오늘 날짜로 계산하며 서버로 보내지 않습니다.</li>
   </ol>
 
+  <h2>v2에서 더한 계산 — 왜 ‘두 갈래’와 ‘떠보기 카드’인가</h2>
+  <p>질문 하나의 순위표만으로는 “왜 이 후보를 골라야 하나”가 약합니다. 그래서 이번 주 응답과 이전 완료 주 응답을 함께 읽어, 후보를 두 갈래로 나눠 보여 줍니다.</p>
+  <ol>
+    <li><b>안전빵</b>: AI 6곳 중 <b>많이 함께 부른</b> 이름부터. ‘몇 곳이 불렀나(surface_count) → 답변 몇 개에서 나왔나(named_count) → 평균 순위 → 이름’ 순으로 정렬합니다.</li>
+    <li><b>히든픽</b>: <b>AI 한 곳만 부르고, 그 AI가 1순위로 꼽은</b> 이름(surface_count = 1이고 best_rank = 1). 한 곳만 불렀다면 그 AI만의 취향이 강하게 반영됐을 수 있고, 여러 AI가 함께 부른 이름보다 검증은 적다는 점을 화면에 함께 적습니다. 그런 이름이 없으면 단 한 곳만 부른 이름 중 가장 앞선 순위로 대신하고, 그것도 없으면 “없어요” 상태를 보여 줍니다.</li>
+    <li><b>합의도</b>: 질문의 이름 가운데 둘 이상의 AI가 함께 부른 이름의 비율. 질문마다 0%에서 39%까지 크게 다르며, 이 차이가 두 갈래를 나눠 보여 주는 근거입니다.</li>
+    <li><b>단독 픽 비율과 자카드 유사도</b>: AI별로 ‘그 AI만 부른 이름 ÷ 그 AI가 부른 이름’을 세고, 두 AI가 부른 (질문×이름) 쌍의 합집합 가운데 공통 이름의 비율을 계산합니다. AI 서로가 얼마나 다른 이름을 부르는지 보여 주는 숫자입니다.</li>
+    <li><b>4주 패널</b>: GenRank.com 응답에 함께 오는 <code>cells_4w</code>(2026-12-06~2026-12-27)의 이름×AI별 4주 언급 횟수를 읽어, ‘4주 내내 한 AI 이상이 부른 스테디셀러’와 ‘4주 동안 한 번만 불린 이름’을 셉니다.</li>
+    <li><b>주별 비교</b>: 이전 완료 주(최대 3주)의 같은 질문 결과를 <code>week=</code> 파라미터로 받아 이름 id로 맞댑니다. 이번 주에만 나온 이름(새로 등장), 이번 주에 빠진 이름, 함께 부르는 AI 수가 늘거나 줄어든 이름을 계산합니다.</li>
+    <li><b>떠보기 카드</b>: 브랜드 이름과 AI 이야기를 빼고, 선물 질문 24개를 쉬운 말의 ‘선물의 결’ 세 가지로 바꿔 상대에게 보여 줍니다. 상대가 고른 방향의 질문을 골라 그 질문의 AI 답변 집계로 후보를 보여 줍니다. 선택지 문구는 사람이 쓴 큐레이션이고, 후보·수치는 전부 GenRank.com 응답에서 나옵니다.</li>
+  </ol>
+  <p class="note">이 계산식은 <a href="../analysis/">이번 주 데이터 읽기</a> 페이지에서 실제 숫자와 함께 확인할 수 있습니다.</p>
+
   <h2>데이터 출처와 라이선스</h2>
   <p>모든 순위·수치는 <a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a> Data(이용약관 3조)를 인용·요약한 것입니다. 출처: GenRank.com. GenRank.com은 특정 브랜드를 보증하지 않으며, 여기의 순위는 ‘AI가 얼마나 자주·앞에 그 이름을 말했는가’를 잰 값이지 제품의 품질 순위가 아닙니다.</p>
   <p>지수 전체를 다시 배포하지 않습니다. 선물 질문 24개와 그 질문이 속한 카테고리 8개, 그리고 그 답변에 나온 이름만 다룹니다.</p>
@@ -68,11 +84,12 @@
   <table>
     <thead><tr><th>경로</th><th>쓰는 곳</th></tr></thead>
     <tbody>
-      <tr><td><code>GET /runs?language=ko</code></td><td>가장 최근에 끝난 측정 주 확인</td></tr>
+      <tr><td><code>GET /runs?language=ko&amp;weeks=8</code></td><td>가장 최근에 끝난 측정 주와 이전 완료 주 목록 확인(주별 비교용)</td></tr>
       <tr><td><code>GET /models?language=ko</code></td><td>AI 서비스 6곳의 이름</td></tr>
       <tr><td><code>GET /categories?language=ko&amp;q=…</code></td><td>선물 관련 카테고리 찾기</td></tr>
       <tr><td><code>GET /categories/{key}/questions?language=ko</code></td><td>질문 목록과 질문 원문</td></tr>
-      <tr><td><code>GET /questions/{slug}/results?language=ko</code></td><td>질문별 AI 답변의 이름·인용 출처 (준비표 후보·질문 페이지)</td></tr>
+      <tr><td><code>GET /questions/{slug}/results?language=ko</code></td><td>질문별 AI 답변의 이름·인용 출처·4주 패널(cells_4w) (준비표 후보·질문 페이지)</td></tr>
+      <tr><td><code>GET /questions/{slug}/results?language=ko&amp;week={YYYY-MM-DD}</code></td><td>이전 완료 주의 같은 질문 결과 (지난 주 비교·4주 흐름)</td></tr>
       <tr><td><code>GET /entities/{id}/overview?language=ko</code></td><td>브랜드 공식 홈페이지·카테고리 순위 (브랜드 페이지·주문 단계)</td></tr>
       <tr><td><code>GET /categories/{key}/rankings?language=ko</code></td><td>카테고리 상위 10개와 점수 (카테고리 페이지)</td></tr>
     </tbody>
@@ -83,7 +100,18 @@
   <p class="note"><code>jewelry-pieces-make-gifts-ko</code>, <code>pens-writing-instruments-make-gifts-ko</code>, <code>events-florists-transactional-bouquet</code>, <code>events-banquet-best-general</code>, <code>food-tea-best-gift-set</code>, <code>events-florists-best-bouquet</code>, <code>dining-best-omakase</code>, <code>events-best-general-3</code>, <code>food-makgeolli-best-general-4</code>, <code>health-best-general-4</code>, <code>food-wine-best-wine-gift</code>, <code>beauty-best-general-4</code></p>
 
   <h2>다시 갱신할 때</h2>
-  <p>GenRank.com의 한국 지수는 매주 일요일 00:00(KST)에 새 주가 시작되고, 측정이 끝나면 그 주 값은 바뀌지 않습니다. 빌드 때 받은 응답은 주별로 저장해 두고, 새 측정 주가 ‘완료’된 것을 확인한 뒤 다시 받아 페이지를 새로 만듭니다.</p>
+  <p>GenRank.com의 한국 지수는 매주 일요일 00:00(KST)에 새 주가 시작되고, 측정이 끝나면 그 주 값은 바뀌지 않습니다. 빌드 때 받은 응답은 주별로 저장해 두고, 새 측정 주가 ‘완료’된 것을 확인한 뒤 다시 받아 페이지를 새로 만듭니다. 이전 주 응답도 주별 캐시에 남아 다음 빌드에서 다시 쓰고, 새 주가 완료되면 4주 흐름이 한 칸씩 밀립니다.</p>
+
+  <h2>빈 결과·오류·느린 응답 때 화면</h2>
+  <p>정적 사이트라 브라우저가 GenRank.com API를 부르지는 않지만, 데이터가 비었거나 브라우저 기능이 막힐 때를 대비해 눈에 보이는 안내 상태를 두었습니다.</p>
+  <ul>
+    <li><b>빈 결과</b>: 후보 검색에 맞는 이름이 없으면 “조건에 맞는 후보가 없어요” 안내와 [전체 후보 보기] 초기화 버튼을 보여 줍니다. 히든픽이 없는 질문은 “단 한 곳만 부른 이름이 없어요”와 다른 갈래로 바꾸는 버튼을 보여 줍니다. 질문 데이터 자체가 비면 “아직 AI가 부른 이름이 없어요”라고 적습니다.</li>
+    <li><b>저장 오류</b>: 브라우저 저장소(localStorage)가 막히거나 값이 손상되면 화면 위에 “저장이 막혀 있어요” 안내를 띄우고 이번 화면에서만 동작합니다.</li>
+    <li><b>오프라인</b>: 인터넷 연결이 끊기면 “이미 내려받은 데이터로 계속 계산돼요” 안내를 띄웁니다(정적 HTML·CSS·JS라 오프라인에서도 동작).</li>
+    <li><b>데이터 읽기 실패</b>: 화면에 넣은 데이터를 읽지 못하면 “화면 데이터를 읽지 못했어요” 안내를 띄우고, 첫 HTML에 이미 들어 있는 이번 주 질문 목록은 그대로 남습니다.</li>
+    <li><b>느린 응답·동기화 실패</b>: 주간 동기화가 429/503이면 Retry-After만큼 기다렸다 최대 3번 재시도하고, 그래도 실패한 질문은 건너뛰어 나머지로 빌드합니다. 새 주를 받지 못하면 마지막 성공 데이터로 배포하면서 모든 페이지 위에 “지난 측정으로 보여 드려요” 배너를 띄웁니다. 10일이 넘은 측정은 준비표에 “N일 전 측정”이라고 따로 알려 줍니다.</li>
+    <li><b>날짜 오류</b>: 지난 날짜는 “다음 해로 바꾸기” 버튼, 400일 넘게 남은 날짜는 알림을 다시 받으라는 안내를 보여 줍니다. 잘못된 주소 값은 기본값으로 되돌립니다.</li>
+  </ul>
 
   <h2>AI 도구를 쓴 범위</h2>
   <p>이 작품은 GenRank.com 개발·영상 공모전 2027 출품작입니다. 코드·화면 설계·문구 초안·테스트·동기화 스크립트 작성에 AI 코딩 도구를 사용했습니다. 아이디어 선택과 범위, 최종 문구, 참가 등록·배포·제출 결정은 사람이 했습니다. 자세한 구분은 저장소의 <code>ai-usage.md</code>에 적었습니다.</p>
@@ -103,7 +131,7 @@
   <p class="src">출처: GenRank.com · 측정 주 2026-53주 (2026년 12월 27일 (일) 에디션, 방법론 7.3)</p>
   <p>GenRank.com Data 이용약관(3조)에 따라 순위·수치를 인용하고 요약합니다. AI 추천은 품질의 순위가 아니며, 브랜드에 대한 GenRank.com의 보증이 아닙니다.</p>
   <p>화면의 수치는 GenRank.com API v2 응답을 집계한 것입니다. 저장소: https://github.com/tlsql1184-cpu/chaenggim</p>
-  <nav aria-label="바닥글"><a href="../">준비표 만들기</a><a href="../how/">계산 원칙과 출처</a><a href="https://www.genrank.com/api/v2" rel="noopener">GenRank API 문서</a><a href="https://www.genrank.com/terms#data-license" rel="noopener">데이터 이용약관</a></nav>
+  <nav aria-label="바닥글"><a href="../">준비표 만들기</a><a href="../how/">계산 원칙과 출처</a><a href="../analysis/">이번 주 데이터 읽기</a><a href="https://www.genrank.com/api/v2" rel="noopener">GenRank API 문서</a><a href="https://www.genrank.com/terms#data-license" rel="noopener">데이터 이용약관</a></nav>
 </div></footer>
 
 </body>

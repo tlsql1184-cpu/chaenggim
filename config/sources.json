@@ -1,38 +1,186 @@
 {
   "index": "ko",
   "notes": "선물·생신·기념일 질문만 다룬다. 지수 전체를 재배포하지 않는다 (GenRank 이용약관 3조).",
-  "category_queries": ["선물", "생일", "기념일", "꽃다발", "꽃집", "케이크", "홍삼", "건강기능식품", "화장품", "향수", "시계", "가방", "문구", "장난감", "상품권", "와인", "커피", "디저트", "답례품", "선물세트", "집들이", "명절", "주얼리", "인형", "캐릭터"],
-  "question_keywords": ["선물", "생신", "생일", "기념일", "환갑", "칠순", "어버이날", "결혼기념일", "돌잔치", "축하", "집들이", "답례품", "프러포즈", "청첩장", "우정", "졸업", "입학", "명절", "설날", "추석", "크리스마스", "밸런타인", "빼빼로", "화이트데이", "장미", "꽃다발"],
+  "category_queries": [
+    "선물",
+    "생일",
+    "기념일",
+    "꽃다발",
+    "꽃집",
+    "케이크",
+    "홍삼",
+    "건강기능식품",
+    "화장품",
+    "향수",
+    "시계",
+    "가방",
+    "문구",
+    "장난감",
+    "상품권",
+    "와인",
+    "커피",
+    "디저트",
+    "답례품",
+    "선물세트",
+    "집들이",
+    "명절",
+    "주얼리",
+    "인형",
+    "캐릭터"
+  ],
+  "question_keywords": [
+    "선물",
+    "생신",
+    "생일",
+    "기념일",
+    "환갑",
+    "칠순",
+    "어버이날",
+    "결혼기념일",
+    "돌잔치",
+    "축하",
+    "집들이",
+    "답례품",
+    "프러포즈",
+    "청첩장",
+    "우정",
+    "졸업",
+    "입학",
+    "명절",
+    "설날",
+    "추석",
+    "크리스마스",
+    "밸런타인",
+    "빼빼로",
+    "화이트데이",
+    "장미",
+    "꽃다발"
+  ],
   "relations": {
     "parents": {
       "label": "부모님",
       "call": "어머니",
-      "keywords": ["부모님", "어머니", "아버지", "엄마", "아빠", "어버이", "환갑", "칠순", "장인", "장모", "생신"]
+      "keywords": [
+        "부모님",
+        "어머니",
+        "아버지",
+        "엄마",
+        "아빠",
+        "어버이",
+        "환갑",
+        "칠순",
+        "장인",
+        "장모",
+        "생신"
+      ],
+      "preferred": [
+        "food-wine-best-wine-gift",
+        "health-best-general-4",
+        "beauty-best-general-4",
+        "food-tea-best-gift-set",
+        "food-makgeolli-best-general-4",
+        "events-banquet-best-general-3"
+      ]
     },
     "partner": {
       "label": "배우자·연인",
       "call": "여보",
-      "keywords": ["남편", "아내", "남자친구", "여자친구", "배우자", "연인", "결혼기념일", "커플", "프러포즈", "부부"]
+      "keywords": [
+        "남편",
+        "아내",
+        "남자친구",
+        "여자친구",
+        "배우자",
+        "연인",
+        "결혼기념일",
+        "커플",
+        "프러포즈",
+        "부부"
+      ],
+      "preferred": [
+        "jewelry-pieces-make-gifts-ko",
+        "fashion-accessories-best-scarf-2",
+        "beauty-best-general-4",
+        "dining-best-omakase",
+        "events-florists-best-bouquet",
+        "events-best-general-4"
+      ]
     },
     "friend": {
       "label": "친구",
       "call": "친구",
-      "keywords": ["친구", "동창", "절친", "우정", "베프"]
+      "keywords": [
+        "친구",
+        "동창",
+        "절친",
+        "우정",
+        "베프"
+      ],
+      "preferred": [
+        "beauty-bath-best-hand-cream",
+        "pens-writing-instruments-make-gifts-ko",
+        "electronics-best-general",
+        "food-tea-best-gift-set",
+        "baby-dolls-transactional-character-figure",
+        "home-decor-transactional-objet-vase"
+      ]
     },
     "child": {
       "label": "아이",
       "call": "우리 아이",
-      "keywords": ["아이", "자녀", "아들", "딸", "아기", "돌잔치", "어린이", "유아", "첫돌"]
+      "keywords": [
+        "아이",
+        "자녀",
+        "아들",
+        "딸",
+        "아기",
+        "돌잔치",
+        "어린이",
+        "유아",
+        "첫돌"
+      ],
+      "preferred": [
+        "baby-toys-best-general-2",
+        "baby-clothing-best-baby-gift",
+        "baby-dolls-transactional-character-figure",
+        "events-banquet-best-general-2",
+        "events-banquet-best-general",
+        "events-best-general-3"
+      ]
     },
     "colleague": {
       "label": "동료·선생님",
       "call": "선생님",
-      "keywords": ["동료", "직장", "선배", "후배", "선생님", "스승", "감사"]
+      "keywords": [
+        "동료",
+        "직장",
+        "선배",
+        "후배",
+        "선생님",
+        "스승",
+        "감사"
+      ],
+      "preferred": [
+        "beauty-bath-best-hand-cream",
+        "food-tea-best-gift-set",
+        "pens-writing-instruments-make-gifts-ko",
+        "home-bedding-transactional-towel",
+        "food-makgeolli-best-general-4",
+        "food-wine-best-wine-gift"
+      ]
     },
     "any": {
       "label": "누구에게나",
       "call": "소중한 사람",
-      "keywords": []
+      "keywords": [],
+      "preferred": [
+        "home-decor-transactional-objet-vase",
+        "home-bedding-transactional-towel",
+        "wedding-favor-cookies",
+        "beauty-bath-best-hand-cream",
+        "food-tea-best-gift-set",
+        "events-florists-transactional-bouquet"
+      ]
     }
   },
   "max_questions": 24,
@@ -40,5 +188,40 @@
   "max_entities": 80,
   "entities_per_question": 3,
   "entity_questions_shown": 6,
-  "probe_category_queries_limit": 25
+  "probe_category_queries_limit": 25,
+  "questions_per_relation": 3,
+  "history_weeks": 3,
+  "blind_choices": {
+    "jewelry-pieces-make-gifts-ko": "몸에 하나 얹으면 반짝이는, 오래 간직할 것",
+    "pens-writing-instruments-make-gifts-ko": "매일 손에 쥐고 글씨를 남기는 것",
+    "events-florists-transactional-bouquet": "문 앞에 살며시 놓고 오기 좋은 꽃 한 다발",
+    "events-banquet-best-general": "가족끼리 소박하게 둘러앉을 자리",
+    "food-tea-best-gift-set": "향긋한 김 서린 차 한 잔을 천천히 음미할 것",
+    "events-florists-best-bouquet": "기념일에 들고 가기 좋은, 정성껏 포장한 꽃 한 다발",
+    "dining-best-omakase": "그날 하루, 맛있는 한 끼를 함께할 자리",
+    "events-best-general-3": "잔칫상을 넉넉하게 받을 자리",
+    "food-makgeolli-best-general-4": "한 잔 술기운에 담은 정겨운 한 병",
+    "health-best-general-4": "몸을 먼저 챙겨 드리는 건강한 선물",
+    "food-wine-best-wine-gift": "분위기 있게 한 잔 곁들일 와인 한 병",
+    "beauty-best-general-4": "거울 앞에서 화사해지는 뷰티 선물",
+    "baby-dolls-transactional-character-figure": "책상에 세워 두고 볼 캐릭터 피규어",
+    "fashion-accessories-best-scarf-2": "목에 두르면 결이 살아나는 스카프",
+    "electronics-best-general": "생활을 편리하게 돕는 작은 전자기기",
+    "beauty-bath-best-hand-cream": "손끝이 건조할 때마다 꺼내 쓰는 핸드크림",
+    "baby-clothing-best-baby-gift": "아기에게 입혀 주는 포근한 옷",
+    "baby-toys-best-general-2": "한참 가지고 놀 어린이용 장난감",
+    "home-bedding-transactional-towel": "매일 쓰는 포근한 수건 한 세트",
+    "home-decor-transactional-objet-vase": "집 안 분위기를 바꿔 줄 인테리어 소품",
+    "events-banquet-best-general-3": "칠순 잔치를 정성껏 모실 자리",
+    "events-best-general-4": "잊지 못할 이벤트를 도와줄 곳",
+    "events-banquet-best-general-2": "호텔에서 여는 돌잔치 자리",
+    "wedding-favor-cookies": "결혼식 하객들에게 돌릴 달콤한 쿠키",
+    "fixture-parents-gift": "부모님께 드리기 좋은 든든한 선물",
+    "fixture-mother-birthday": "어머니 생신에 어울리는 다정한 선물",
+    "fixture-anniversary-gift": "기념일에 어울리는 오래 남을 선물",
+    "fixture-friend-birthday": "친구 생일을 웃게 할 선물",
+    "fixture-child-birthday": "아이를 신나게 할 선물",
+    "fixture-teacher-gift": "선생님께 드릴 감사 선물",
+    "fixture-popular-gift": "요즘 많이 찾는 선물"
+  }
 }

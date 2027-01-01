@@ -1,5 +1,5 @@
 {
- "schema": 1,
+ "schema": 2,
  "is_fixture": true,
  "index": "ko",
  "week_start": "2026-12-27",
@@ -380,14 +380,6 @@
      "mean_rank": 1.2,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
-       1,
-       1,
-       1,
-       1,
-       1,
-       2
-      ],
       "fixture/naver-tab": [
        1,
        1,
@@ -397,6 +389,30 @@
        2
       ],
       "fixture/naver-briefing": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/google-aio": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/claude": [
        1,
        1,
        1,
@@ -411,24 +427,14 @@
        1,
        1,
        2
-      ],
-      "fixture/gpt": [
-       1,
-       1,
-       1,
-       1,
-       1,
-       2
-      ],
-      "fixture/claude": [
-       1,
-       1,
-       1,
-       1,
-       1,
-       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 24,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 5
     },
     {
      "id": "fixture-id-02",
@@ -439,18 +445,6 @@
      "mean_rank": 2.0,
      "best_rank": 1,
      "by_surface": {
-      "fixture/naver-briefing": [
-       1,
-       2,
-       2,
-       3
-      ],
-      "fixture/gpt": [
-       1,
-       2,
-       2,
-       3
-      ],
       "fixture/claude": [
        1,
        2,
@@ -462,8 +456,26 @@
        2,
        2,
        3
+      ],
+      "fixture/naver-briefing": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       2,
+       3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 4,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-13",
@@ -479,17 +491,23 @@
        2,
        3
       ],
-      "fixture/gpt": [
-       2,
-       2,
-       3
-      ],
       "fixture/google-aio": [
        2,
        2,
        3
+      ],
+      "fixture/gpt": [
+       2,
+       2,
+       3
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 12,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 3
     },
     {
      "id": "fixture-id-04",
@@ -508,7 +526,13 @@
        2,
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 2,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 1
     },
     {
      "id": "fixture-id-01",
@@ -527,7 +551,12 @@
        3,
        4
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 2,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": true
     },
     {
      "id": "fixture-id-05",
@@ -541,7 +570,12 @@
       "fixture/naver-briefing": [
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 1,
+     "is_steady": false,
+     "is_new_4w": true,
+     "is_new_week": true
     }
    ],
    "cited_domains": [
@@ -573,9 +607,200 @@
     "surfaces_total": 6,
     "all_surfaces": 1,
     "majority": 2,
-    "single_surface": 1
+    "single_surface": 1,
+    "multi_surface": 5,
+    "hidden_picks": 0
    },
-   "genrank_url": "https://www.genrank.com/ko-kr"
+   "panel4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
+    "trials": 4,
+    "entities": 7,
+    "steady_entities": 2,
+    "once_entities": 2,
+    "gone_entities": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr",
+   "history": {
+    "weeks": [
+     "2026-12-27",
+     "2026-12-20",
+     "2026-12-13"
+    ],
+    "series": [
+     {
+      "week_start": "2026-12-27",
+      "total_brands": 6,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 1,
+      "majority": 2,
+      "multi_surface": 5,
+      "single_surface": 1,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 6,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 2.0
+       },
+       {
+        "slug": "fixture-cheongsol-hangwa",
+        "name": "청솔한과",
+        "surface_count": 3,
+        "best_rank": 2,
+        "mean_rank": 2.3
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-20",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 3,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-cheongsol-hangwa",
+        "name": "청솔한과",
+        "surface_count": 3,
+        "best_rank": 2,
+        "mean_rank": 2.3
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-13",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 3,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-cheongsol-hangwa",
+        "name": "청솔한과",
+        "surface_count": 3,
+        "best_rank": 2,
+        "mean_rank": 2.3
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       }
+      ]
+     }
+    ],
+    "prev_week": "2026-12-20",
+    "diff": {
+     "prev_week": "2026-12-20",
+     "new_count": 2,
+     "dropped_count": 1,
+     "new": [
+      {
+       "slug": "fixture-dadam-bojagi",
+       "name": "다담보자기",
+       "surface_count": 2,
+       "named_count": 2,
+       "best_rank": 3,
+       "mean_rank": 3.5,
+       "id": "fixture-id-01"
+      },
+      {
+       "slug": "fixture-gaon-gallery",
+       "name": "가온갤러리",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 3,
+       "mean_rank": 3.0,
+       "id": "fixture-id-05"
+      }
+     ],
+     "dropped": [
+      {
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 1,
+       "mean_rank": 1.0,
+       "id": "fixture-id-08"
+      }
+     ],
+     "up": [
+      {
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "surface_count": 4,
+       "named_count": 4,
+       "best_rank": 1,
+       "mean_rank": 2.0,
+       "id": "fixture-id-02",
+       "prev_surface_count": 2
+      },
+      {
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "surface_count": 2,
+       "named_count": 2,
+       "best_rank": 2,
+       "mean_rank": 2.5,
+       "id": "fixture-id-04",
+       "prev_surface_count": 1
+      },
+      {
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "surface_count": 6,
+       "named_count": 6,
+       "best_rank": 1,
+       "mean_rank": 1.2,
+       "id": "fixture-id-00",
+       "prev_surface_count": 5
+      }
+     ],
+     "down": [],
+     "kept": 4
+    },
+    "first_measured": false
+   }
   },
   "fixture-mother-birthday": {
    "slug": "fixture-mother-birthday",
@@ -624,10 +849,16 @@
        "url": "https://guide.example.kr/fixture-mother-birthday/0"
       },
       {
-       "domain": "blog.example.com",
-       "type": "포털",
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
        "title": "샘플 인용 2",
-       "url": "https://blog.example.com/fixture-mother-birthday/1"
+       "url": "https://shop.example.com/fixture-mother-birthday/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-mother-birthday/2"
       }
      ]
     },
@@ -658,16 +889,10 @@
      ],
      "citations": [
       {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
+       "domain": "news.example.org",
+       "type": "언론",
        "title": "샘플 인용 1",
-       "url": "https://shop.example.com/fixture-mother-birthday/0"
-      },
-      {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
-       "title": "샘플 인용 2",
-       "url": "https://cafe.example.net/fixture-mother-birthday/1"
+       "url": "https://news.example.org/fixture-mother-birthday/0"
       }
      ]
     },
@@ -702,18 +927,6 @@
        "type": "쇼핑몰",
        "title": "샘플 인용 1",
        "url": "https://shop.example.com/fixture-mother-birthday/0"
-      },
-      {
-       "domain": "blog.example.com",
-       "type": "포털",
-       "title": "샘플 인용 2",
-       "url": "https://blog.example.com/fixture-mother-birthday/1"
-      },
-      {
-       "domain": "blog.example.com",
-       "type": "포털",
-       "title": "샘플 인용 3",
-       "url": "https://blog.example.com/fixture-mother-birthday/2"
       }
      ]
     },
@@ -744,22 +957,16 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
-       "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-mother-birthday/0"
-      },
-      {
-       "domain": "news.example.org",
-       "type": "언론",
-       "title": "샘플 인용 2",
-       "url": "https://news.example.org/fixture-mother-birthday/1"
-      },
-      {
        "domain": "shop.example.com",
        "type": "쇼핑몰",
-       "title": "샘플 인용 3",
-       "url": "https://shop.example.com/fixture-mother-birthday/2"
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-mother-birthday/0"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-mother-birthday/1"
       }
      ]
     },
@@ -790,6 +997,11 @@
      "mean_rank": 1.3,
      "best_rank": 1,
      "by_surface": {
+      "fixture/claude": [
+       1,
+       1,
+       2
+      ],
       "fixture/naver-briefing": [
        1,
        1,
@@ -799,13 +1011,14 @@
        1,
        1,
        2
-      ],
-      "fixture/claude": [
-       1,
-       1,
-       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 12,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 3
     },
     {
      "id": "fixture-id-02",
@@ -821,17 +1034,23 @@
        2,
        3
       ],
-      "fixture/gpt": [
-       1,
-       2,
-       3
-      ],
       "fixture/naver-briefing": [
        1,
        2,
        3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 3,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-06",
@@ -842,6 +1061,11 @@
      "mean_rank": 2.0,
      "best_rank": 1,
      "by_surface": {
+      "fixture/claude": [
+       1,
+       2,
+       3
+      ],
       "fixture/gemini": [
        1,
        2,
@@ -851,13 +1075,14 @@
        1,
        2,
        3
-      ],
-      "fixture/claude": [
-       1,
-       2,
-       3
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 12,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 1
     },
     {
      "id": "fixture-id-01",
@@ -871,7 +1096,13 @@
       "fixture/claude": [
        2
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 1,
+     "is_steady": false,
+     "is_new_4w": true,
+     "is_new_week": false,
+     "prev_surface_count": 1
     },
     {
      "id": "fixture-id-05",
@@ -885,7 +1116,12 @@
       "fixture/naver-briefing": [
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 1,
+     "is_steady": false,
+     "is_new_4w": true,
+     "is_new_week": true
     },
     {
      "id": "fixture-id-04",
@@ -899,7 +1135,12 @@
       "fixture/gemini": [
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 1,
+     "is_steady": false,
+     "is_new_4w": true,
+     "is_new_week": true
     }
    ],
    "cited_domains": [
@@ -909,19 +1150,9 @@
      "type": "쇼핑몰"
     },
     {
-     "domain": "blog.example.com",
-     "answers": 2,
-     "type": "포털"
-    },
-    {
      "domain": "guide.example.kr",
      "answers": 2,
      "type": "그 외"
-    },
-    {
-     "domain": "cafe.example.net",
-     "answers": 1,
-     "type": "커뮤니티"
     },
     {
      "domain": "news.example.org",
@@ -936,9 +1167,190 @@
     "surfaces_total": 6,
     "all_surfaces": 0,
     "majority": 0,
-    "single_surface": 3
+    "single_surface": 3,
+    "multi_surface": 3,
+    "hidden_picks": 0
    },
-   "genrank_url": "https://www.genrank.com/ko-kr"
+   "panel4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
+    "trials": 4,
+    "entities": 7,
+    "steady_entities": 2,
+    "once_entities": 4,
+    "gone_entities": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr",
+   "history": {
+    "weeks": [
+     "2026-12-27",
+     "2026-12-20",
+     "2026-12-13"
+    ],
+    "series": [
+     {
+      "week_start": "2026-12-27",
+      "total_brands": 6,
+      "answers_ok": 4,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 0,
+      "multi_surface": 3,
+      "single_surface": 3,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 2.0
+       },
+       {
+        "slug": "fixture-onsaemiro-flower",
+        "name": "온새미로꽃집",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 2.0
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-20",
+      "total_brands": 5,
+      "answers_ok": 4,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 0,
+      "multi_surface": 2,
+      "single_surface": 3,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-nalgae-bookshop",
+        "name": "날개책방",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-13",
+      "total_brands": 5,
+      "answers_ok": 4,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 0,
+      "multi_surface": 2,
+      "single_surface": 3,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-ongi-sleep",
+        "name": "온기수면",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     }
+    ],
+    "prev_week": "2026-12-20",
+    "diff": {
+     "prev_week": "2026-12-20",
+     "new_count": 2,
+     "dropped_count": 1,
+     "new": [
+      {
+       "slug": "fixture-gaon-gallery",
+       "name": "가온갤러리",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 3,
+       "mean_rank": 3.0,
+       "id": "fixture-id-05"
+      },
+      {
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 3,
+       "mean_rank": 3.0,
+       "id": "fixture-id-04"
+      }
+     ],
+     "dropped": [
+      {
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 1,
+       "mean_rank": 1.0,
+       "id": "fixture-id-14"
+      }
+     ],
+     "up": [
+      {
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 1,
+       "mean_rank": 2.0,
+       "id": "fixture-id-06",
+       "prev_surface_count": 1
+      },
+      {
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 1,
+       "mean_rank": 2.0,
+       "id": "fixture-id-02",
+       "prev_surface_count": 2
+      }
+     ],
+     "down": [],
+     "kept": 4
+    },
+    "first_measured": false
+   }
   },
   "fixture-anniversary-gift": {
    "slug": "fixture-anniversary-gift",
@@ -981,10 +1393,22 @@
      ],
      "citations": [
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 1",
-       "url": "https://cafe.example.net/fixture-anniversary-gift/0"
+       "url": "https://blog.example.com/fixture-anniversary-gift/0"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 2",
+       "url": "https://shop.example.com/fixture-anniversary-gift/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-anniversary-gift/2"
       }
      ]
     },
@@ -1015,22 +1439,16 @@
      ],
      "citations": [
       {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-anniversary-gift/0"
+      },
+      {
        "domain": "cafe.example.net",
        "type": "커뮤니티",
-       "title": "샘플 인용 1",
-       "url": "https://cafe.example.net/fixture-anniversary-gift/0"
-      },
-      {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
        "title": "샘플 인용 2",
-       "url": "https://shop.example.com/fixture-anniversary-gift/1"
-      },
-      {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
-       "title": "샘플 인용 3",
-       "url": "https://shop.example.com/fixture-anniversary-gift/2"
+       "url": "https://cafe.example.net/fixture-anniversary-gift/1"
       }
      ]
     },
@@ -1061,16 +1479,16 @@
      ],
      "citations": [
       {
-       "domain": "blog.example.com",
-       "type": "포털",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://blog.example.com/fixture-anniversary-gift/0"
+       "url": "https://cafe.example.net/fixture-anniversary-gift/0"
       },
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "news.example.org",
+       "type": "언론",
        "title": "샘플 인용 2",
-       "url": "https://guide.example.kr/fixture-anniversary-gift/1"
+       "url": "https://news.example.org/fixture-anniversary-gift/1"
       }
      ]
     },
@@ -1101,10 +1519,10 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-anniversary-gift/0"
+       "url": "https://cafe.example.net/fixture-anniversary-gift/0"
       },
       {
        "domain": "news.example.org",
@@ -1113,10 +1531,10 @@
        "url": "https://news.example.org/fixture-anniversary-gift/1"
       },
       {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 3",
-       "url": "https://shop.example.com/fixture-anniversary-gift/2"
+       "url": "https://blog.example.com/fixture-anniversary-gift/2"
       }
      ]
     },
@@ -1141,22 +1559,22 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-anniversary-gift/0"
+       "url": "https://blog.example.com/fixture-anniversary-gift/0"
       },
       {
-       "domain": "news.example.org",
-       "type": "언론",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 2",
-       "url": "https://news.example.org/fixture-anniversary-gift/1"
+       "url": "https://blog.example.com/fixture-anniversary-gift/1"
       },
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 3",
-       "url": "https://guide.example.kr/fixture-anniversary-gift/2"
+       "url": "https://blog.example.com/fixture-anniversary-gift/2"
       }
      ]
     },
@@ -1181,10 +1599,10 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-anniversary-gift/0"
+       "url": "https://cafe.example.net/fixture-anniversary-gift/0"
       }
      ]
     }
@@ -1199,14 +1617,6 @@
      "mean_rank": 1.3,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
-       1,
-       1,
-       1,
-       1,
-       2,
-       2
-      ],
       "fixture/naver-tab": [
        1,
        1,
@@ -1223,7 +1633,7 @@
        2,
        2
       ],
-      "fixture/gemini": [
+      "fixture/google-aio": [
        1,
        1,
        1,
@@ -1246,8 +1656,22 @@
        1,
        2,
        2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 24,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 4
     },
     {
      "id": "fixture-id-09",
@@ -1264,6 +1688,12 @@
        2,
        3
       ],
+      "fixture/naver-briefing": [
+       1,
+       2,
+       2,
+       3
+      ],
       "fixture/google-aio": [
        1,
        2,
@@ -1275,14 +1705,14 @@
        2,
        2,
        3
-      ],
-      "fixture/naver-briefing": [
-       1,
-       2,
-       2,
-       3
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 16,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-08",
@@ -1293,11 +1723,6 @@
      "mean_rank": 2.0,
      "best_rank": 1,
      "by_surface": {
-      "fixture/gpt": [
-       1,
-       2,
-       3
-      ],
       "fixture/claude": [
        1,
        2,
@@ -1307,8 +1732,19 @@
        1,
        2,
        3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 3,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-02",
@@ -1327,7 +1763,13 @@
        2,
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 2,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 1
     },
     {
      "id": "fixture-id-06",
@@ -1341,18 +1783,23 @@
       "fixture/gemini": [
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 1,
+     "is_steady": false,
+     "is_new_4w": true,
+     "is_new_week": true
     }
    ],
    "cited_domains": [
     {
-     "domain": "guide.example.kr",
+     "domain": "blog.example.com",
      "answers": 4,
-     "type": "그 외"
+     "type": "포털"
     },
     {
      "domain": "cafe.example.net",
-     "answers": 2,
+     "answers": 4,
      "type": "커뮤니티"
     },
     {
@@ -1361,14 +1808,14 @@
      "type": "언론"
     },
     {
-     "domain": "shop.example.com",
-     "answers": 2,
-     "type": "쇼핑몰"
+     "domain": "guide.example.kr",
+     "answers": 1,
+     "type": "그 외"
     },
     {
-     "domain": "blog.example.com",
+     "domain": "shop.example.com",
      "answers": 1,
-     "type": "포털"
+     "type": "쇼핑몰"
     }
    ],
    "answers_total": 6,
@@ -1378,9 +1825,201 @@
     "surfaces_total": 6,
     "all_surfaces": 1,
     "majority": 2,
-    "single_surface": 1
+    "single_surface": 1,
+    "multi_surface": 4,
+    "hidden_picks": 0
    },
-   "genrank_url": "https://www.genrank.com/ko-kr"
+   "panel4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
+    "trials": 4,
+    "entities": 6,
+    "steady_entities": 2,
+    "once_entities": 2,
+    "gone_entities": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr",
+   "history": {
+    "weeks": [
+     "2026-12-27",
+     "2026-12-20",
+     "2026-12-13"
+    ],
+    "series": [
+     {
+      "week_start": "2026-12-27",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 1,
+      "majority": 2,
+      "multi_surface": 4,
+      "single_surface": 1,
+      "top": [
+       {
+        "slug": "fixture-goldentime-watch",
+        "name": "골든타임워치",
+        "surface_count": 6,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-chambit-wine",
+        "name": "참빛와인",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 2.0
+       },
+       {
+        "slug": "fixture-bamgoyang-candle",
+        "name": "밤고양이양초",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 2.0
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-20",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 3,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-goldentime-watch",
+        "name": "골든타임워치",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-bamgoyang-candle",
+        "name": "밤고양이양초",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-chambit-wine",
+        "name": "참빛와인",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-13",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 3,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-goldentime-watch",
+        "name": "골든타임워치",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-bamgoyang-candle",
+        "name": "밤고양이양초",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-chambit-wine",
+        "name": "참빛와인",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       }
+      ]
+     }
+    ],
+    "prev_week": "2026-12-20",
+    "diff": {
+     "prev_week": "2026-12-20",
+     "new_count": 1,
+     "dropped_count": 1,
+     "new": [
+      {
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 3,
+       "mean_rank": 3.0,
+       "id": "fixture-id-06"
+      }
+     ],
+     "dropped": [
+      {
+       "slug": "fixture-ongi-sleep",
+       "name": "온기수면",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 1,
+       "mean_rank": 1.0,
+       "id": "fixture-id-15"
+      }
+     ],
+     "up": [
+      {
+       "slug": "fixture-goldentime-watch",
+       "name": "골든타임워치",
+       "surface_count": 6,
+       "named_count": 6,
+       "best_rank": 1,
+       "mean_rank": 1.3,
+       "id": "fixture-id-07",
+       "prev_surface_count": 4
+      },
+      {
+       "slug": "fixture-chambit-wine",
+       "name": "참빛와인",
+       "surface_count": 4,
+       "named_count": 4,
+       "best_rank": 1,
+       "mean_rank": 2.0,
+       "id": "fixture-id-09",
+       "prev_surface_count": 2
+      },
+      {
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "surface_count": 2,
+       "named_count": 2,
+       "best_rank": 2,
+       "mean_rank": 2.5,
+       "id": "fixture-id-02",
+       "prev_surface_count": 1
+      },
+      {
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 1,
+       "mean_rank": 2.0,
+       "id": "fixture-id-08",
+       "prev_surface_count": 2
+      }
+     ],
+     "down": [],
+     "kept": 4
+    },
+    "first_measured": false
+   }
   },
   "fixture-friend-birthday": {
    "slug": "fixture-friend-birthday",
@@ -1423,16 +2062,10 @@
      ],
      "citations": [
       {
-       "domain": "blog.example.com",
-       "type": "포털",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://blog.example.com/fixture-friend-birthday/0"
-      },
-      {
-       "domain": "news.example.org",
-       "type": "언론",
-       "title": "샘플 인용 2",
-       "url": "https://news.example.org/fixture-friend-birthday/1"
+       "url": "https://cafe.example.net/fixture-friend-birthday/0"
       }
      ]
     },
@@ -1463,10 +2096,10 @@
      ],
      "citations": [
       {
-       "domain": "news.example.org",
-       "type": "언론",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://news.example.org/fixture-friend-birthday/0"
+       "url": "https://cafe.example.net/fixture-friend-birthday/0"
       },
       {
        "domain": "guide.example.kr",
@@ -1503,22 +2136,16 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-friend-birthday/0"
-      },
-      {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
-       "title": "샘플 인용 2",
-       "url": "https://shop.example.com/fixture-friend-birthday/1"
+       "url": "https://blog.example.com/fixture-friend-birthday/0"
       },
       {
        "domain": "guide.example.kr",
        "type": "그 외",
-       "title": "샘플 인용 3",
-       "url": "https://guide.example.kr/fixture-friend-birthday/2"
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-friend-birthday/1"
       }
      ]
     },
@@ -1543,10 +2170,16 @@
      ],
      "citations": [
       {
-       "domain": "news.example.org",
-       "type": "언론",
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
        "title": "샘플 인용 1",
-       "url": "https://news.example.org/fixture-friend-birthday/0"
+       "url": "https://shop.example.com/fixture-friend-birthday/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-friend-birthday/1"
       }
      ]
     },
@@ -1577,10 +2210,10 @@
      ],
      "citations": [
       {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 1",
-       "url": "https://shop.example.com/fixture-friend-birthday/0"
+       "url": "https://blog.example.com/fixture-friend-birthday/0"
       }
      ]
     },
@@ -1617,10 +2250,10 @@
        "url": "https://shop.example.com/fixture-friend-birthday/0"
       },
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 2",
-       "url": "https://guide.example.kr/fixture-friend-birthday/1"
+       "url": "https://cafe.example.net/fixture-friend-birthday/1"
       }
      ]
     }
@@ -1635,14 +2268,6 @@
      "mean_rank": 1.3,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
-       1,
-       1,
-       1,
-       1,
-       2,
-       2
-      ],
       "fixture/naver-tab": [
        1,
        1,
@@ -1659,7 +2284,7 @@
        2,
        2
       ],
-      "fixture/gemini": [
+      "fixture/google-aio": [
        1,
        1,
        1,
@@ -1682,8 +2307,22 @@
        1,
        2,
        2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 24,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 5
     },
     {
      "id": "fixture-id-03",
@@ -1700,6 +2339,12 @@
        2,
        2
       ],
+      "fixture/naver-briefing": [
+       1,
+       2,
+       2,
+       2
+      ],
       "fixture/google-aio": [
        1,
        2,
@@ -1711,14 +2356,14 @@
        2,
        2,
        2
-      ],
-      "fixture/naver-briefing": [
-       1,
-       2,
-       2,
-       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 16,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 3
     },
     {
      "id": "fixture-id-02",
@@ -1729,11 +2374,6 @@
      "mean_rank": 2.3,
      "best_rank": 1,
      "by_surface": {
-      "fixture/gpt": [
-       1,
-       3,
-       3
-      ],
       "fixture/claude": [
        1,
        3,
@@ -1743,8 +2383,19 @@
        1,
        3,
        3
+      ],
+      "fixture/gpt": [
+       1,
+       3,
+       3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 3,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 1
     },
     {
      "id": "fixture-id-12",
@@ -1763,7 +2414,13 @@
        2,
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 2,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 1
     },
     {
      "id": "fixture-id-14",
@@ -1782,29 +2439,34 @@
        3,
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 2,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": true
     }
    ],
    "cited_domains": [
     {
-     "domain": "guide.example.kr",
-     "answers": 3,
-     "type": "그 외"
-    },
-    {
-     "domain": "news.example.org",
-     "answers": 3,
-     "type": "언론"
-    },
-    {
-     "domain": "shop.example.com",
-     "answers": 3,
-     "type": "쇼핑몰"
+     "domain": "cafe.example.net",
+     "answers": 4,
+     "type": "커뮤니티"
     },
     {
      "domain": "blog.example.com",
-     "answers": 1,
+     "answers": 2,
      "type": "포털"
+    },
+    {
+     "domain": "guide.example.kr",
+     "answers": 2,
+     "type": "그 외"
+    },
+    {
+     "domain": "shop.example.com",
+     "answers": 2,
+     "type": "쇼핑몰"
     }
    ],
    "answers_total": 6,
@@ -1814,9 +2476,201 @@
     "surfaces_total": 6,
     "all_surfaces": 1,
     "majority": 2,
-    "single_surface": 0
+    "single_surface": 0,
+    "multi_surface": 5,
+    "hidden_picks": 0
    },
-   "genrank_url": "https://www.genrank.com/ko-kr"
+   "panel4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
+    "trials": 4,
+    "entities": 6,
+    "steady_entities": 2,
+    "once_entities": 1,
+    "gone_entities": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr",
+   "history": {
+    "weeks": [
+     "2026-12-27",
+     "2026-12-20",
+     "2026-12-13"
+    ],
+    "series": [
+     {
+      "week_start": "2026-12-27",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 1,
+      "majority": 2,
+      "multi_surface": 5,
+      "single_surface": 0,
+      "top": [
+       {
+        "slug": "fixture-bamgoyang-candle",
+        "name": "밤고양이양초",
+        "surface_count": 6,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-maeum-postcard",
+        "name": "마음엽서",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 1.8
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 2.3
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-20",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 2,
+      "single_surface": 3,
+      "top": [
+       {
+        "slug": "fixture-bamgoyang-candle",
+        "name": "밤고양이양초",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.4
+       },
+       {
+        "slug": "fixture-maeum-postcard",
+        "name": "마음엽서",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.7
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-13",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 2,
+      "single_surface": 3,
+      "top": [
+       {
+        "slug": "fixture-bamgoyang-candle",
+        "name": "밤고양이양초",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.4
+       },
+       {
+        "slug": "fixture-maeum-postcard",
+        "name": "마음엽서",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.7
+       },
+       {
+        "slug": "fixture-dadam-bojagi",
+        "name": "다담보자기",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     }
+    ],
+    "prev_week": "2026-12-20",
+    "diff": {
+     "prev_week": "2026-12-20",
+     "new_count": 1,
+     "dropped_count": 1,
+     "new": [
+      {
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "surface_count": 2,
+       "named_count": 2,
+       "best_rank": 3,
+       "mean_rank": 3.0,
+       "id": "fixture-id-14"
+      }
+     ],
+     "dropped": [
+      {
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 1,
+       "mean_rank": 1.0,
+       "id": "fixture-id-00"
+      }
+     ],
+     "up": [
+      {
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 1,
+       "mean_rank": 2.3,
+       "id": "fixture-id-02",
+       "prev_surface_count": 1
+      },
+      {
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "surface_count": 4,
+       "named_count": 4,
+       "best_rank": 1,
+       "mean_rank": 1.8,
+       "id": "fixture-id-03",
+       "prev_surface_count": 3
+      },
+      {
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "surface_count": 6,
+       "named_count": 6,
+       "best_rank": 1,
+       "mean_rank": 1.3,
+       "id": "fixture-id-08",
+       "prev_surface_count": 5
+      },
+      {
+       "slug": "fixture-jongisae-craft",
+       "name": "종이새공방",
+       "surface_count": 2,
+       "named_count": 2,
+       "best_rank": 2,
+       "mean_rank": 2.5,
+       "id": "fixture-id-12",
+       "prev_surface_count": 1
+      }
+     ],
+     "down": [],
+     "kept": 4
+    },
+    "first_measured": false
+   }
   },
   "fixture-child-birthday": {
    "slug": "fixture-child-birthday",
@@ -1859,22 +2713,10 @@
      ],
      "citations": [
       {
-       "domain": "news.example.org",
-       "type": "언론",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://news.example.org/fixture-child-birthday/0"
-      },
-      {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
-       "title": "샘플 인용 2",
-       "url": "https://shop.example.com/fixture-child-birthday/1"
-      },
-      {
-       "domain": "news.example.org",
-       "type": "언론",
-       "title": "샘플 인용 3",
-       "url": "https://news.example.org/fixture-child-birthday/2"
+       "url": "https://cafe.example.net/fixture-child-birthday/0"
       }
      ]
     },
@@ -1905,22 +2747,16 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "news.example.org",
+       "type": "언론",
        "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-child-birthday/0"
-      },
-      {
-       "domain": "blog.example.com",
-       "type": "포털",
-       "title": "샘플 인용 2",
-       "url": "https://blog.example.com/fixture-child-birthday/1"
+       "url": "https://news.example.org/fixture-child-birthday/0"
       },
       {
        "domain": "guide.example.kr",
        "type": "그 외",
-       "title": "샘플 인용 3",
-       "url": "https://guide.example.kr/fixture-child-birthday/2"
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-child-birthday/1"
       }
      ]
     },
@@ -1945,10 +2781,16 @@
      ],
      "citations": [
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
        "title": "샘플 인용 1",
-       "url": "https://cafe.example.net/fixture-child-birthday/0"
+       "url": "https://shop.example.com/fixture-child-birthday/0"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-child-birthday/1"
       }
      ]
     },
@@ -1979,10 +2821,16 @@
      ],
      "citations": [
       {
-       "domain": "blog.example.com",
-       "type": "포털",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://blog.example.com/fixture-child-birthday/0"
+       "url": "https://cafe.example.net/fixture-child-birthday/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-child-birthday/1"
       }
      ]
     },
@@ -2007,22 +2855,10 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-child-birthday/0"
-      },
-      {
-       "domain": "guide.example.kr",
-       "type": "그 외",
-       "title": "샘플 인용 2",
-       "url": "https://guide.example.kr/fixture-child-birthday/1"
-      },
-      {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
-       "title": "샘플 인용 3",
-       "url": "https://shop.example.com/fixture-child-birthday/2"
+       "url": "https://blog.example.com/fixture-child-birthday/0"
       }
      ]
     },
@@ -2047,10 +2883,10 @@
      ],
      "citations": [
       {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
+       "domain": "guide.example.kr",
+       "type": "그 외",
        "title": "샘플 인용 1",
-       "url": "https://shop.example.com/fixture-child-birthday/0"
+       "url": "https://guide.example.kr/fixture-child-birthday/0"
       }
      ]
     }
@@ -2065,14 +2901,6 @@
      "mean_rank": 1.2,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
-       1,
-       1,
-       1,
-       1,
-       1,
-       2
-      ],
       "fixture/naver-tab": [
        1,
        1,
@@ -2089,7 +2917,7 @@
        1,
        2
       ],
-      "fixture/gemini": [
+      "fixture/google-aio": [
        1,
        1,
        1,
@@ -2112,8 +2940,22 @@
        1,
        1,
        2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 24,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 5
     },
     {
      "id": "fixture-id-14",
@@ -2124,7 +2966,7 @@
      "mean_rank": 2.0,
      "best_rank": 1,
      "by_surface": {
-      "fixture/naver-briefing": [
+      "fixture/claude": [
        1,
        2,
        2,
@@ -2136,19 +2978,25 @@
        2,
        3
       ],
-      "fixture/gpt": [
+      "fixture/naver-briefing": [
        1,
        2,
        2,
        3
       ],
-      "fixture/claude": [
+      "fixture/gpt": [
        1,
        2,
        2,
        3
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 16,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-10",
@@ -2159,6 +3007,11 @@
      "mean_rank": 2.3,
      "best_rank": 2,
      "by_surface": {
+      "fixture/naver-tab": [
+       2,
+       2,
+       3
+      ],
       "fixture/gemini": [
        2,
        2,
@@ -2168,13 +3021,13 @@
        2,
        2,
        3
-      ],
-      "fixture/naver-tab": [
-       2,
-       2,
-       3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 3,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": true
     },
     {
      "id": "fixture-id-12",
@@ -2193,34 +3046,40 @@
        2,
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 2,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 1
     }
    ],
    "cited_domains": [
     {
-     "domain": "shop.example.com",
-     "answers": 3,
-     "type": "쇼핑몰"
-    },
-    {
-     "domain": "blog.example.com",
-     "answers": 2,
-     "type": "포털"
-    },
-    {
      "domain": "guide.example.kr",
-     "answers": 2,
+     "answers": 3,
      "type": "그 외"
     },
     {
      "domain": "cafe.example.net",
-     "answers": 1,
+     "answers": 2,
      "type": "커뮤니티"
+    },
+    {
+     "domain": "blog.example.com",
+     "answers": 1,
+     "type": "포털"
     },
     {
      "domain": "news.example.org",
      "answers": 1,
      "type": "언론"
+    },
+    {
+     "domain": "shop.example.com",
+     "answers": 1,
+     "type": "쇼핑몰"
     }
    ],
    "answers_total": 6,
@@ -2230,9 +3089,191 @@
     "surfaces_total": 6,
     "all_surfaces": 1,
     "majority": 2,
-    "single_surface": 0
+    "single_surface": 0,
+    "multi_surface": 4,
+    "hidden_picks": 0
    },
-   "genrank_url": "https://www.genrank.com/ko-kr"
+   "panel4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
+    "trials": 4,
+    "entities": 5,
+    "steady_entities": 2,
+    "once_entities": 1,
+    "gone_entities": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr",
+   "history": {
+    "weeks": [
+     "2026-12-27",
+     "2026-12-20",
+     "2026-12-13"
+    ],
+    "series": [
+     {
+      "week_start": "2026-12-27",
+      "total_brands": 4,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 1,
+      "majority": 2,
+      "multi_surface": 4,
+      "single_surface": 0,
+      "top": [
+       {
+        "slug": "fixture-aisom-play",
+        "name": "아이손놀이",
+        "surface_count": 6,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-nalgae-bookshop",
+        "name": "날개책방",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 2.0
+       },
+       {
+        "slug": "fixture-byeolhaneul-scope",
+        "name": "별하늘천체망원경",
+        "surface_count": 3,
+        "best_rank": 2,
+        "mean_rank": 2.3
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-20",
+      "total_brands": 4,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 2,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-aisom-play",
+        "name": "아이손놀이",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-nalgae-bookshop",
+        "name": "날개책방",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-maeum-postcard",
+        "name": "마음엽서",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-13",
+      "total_brands": 4,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 2,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-aisom-play",
+        "name": "아이손놀이",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.2
+       },
+       {
+        "slug": "fixture-nalgae-bookshop",
+        "name": "날개책방",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-solsup-therapy",
+        "name": "솔숲테라피",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     }
+    ],
+    "prev_week": "2026-12-20",
+    "diff": {
+     "prev_week": "2026-12-20",
+     "new_count": 1,
+     "dropped_count": 1,
+     "new": [
+      {
+       "slug": "fixture-byeolhaneul-scope",
+       "name": "별하늘천체망원경",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 2,
+       "mean_rank": 2.3,
+       "id": "fixture-id-10"
+      }
+     ],
+     "dropped": [
+      {
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 1,
+       "mean_rank": 1.0,
+       "id": "fixture-id-03"
+      }
+     ],
+     "up": [
+      {
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "surface_count": 4,
+       "named_count": 4,
+       "best_rank": 1,
+       "mean_rank": 2.0,
+       "id": "fixture-id-14",
+       "prev_surface_count": 2
+      },
+      {
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "surface_count": 6,
+       "named_count": 6,
+       "best_rank": 1,
+       "mean_rank": 1.2,
+       "id": "fixture-id-11",
+       "prev_surface_count": 5
+      },
+      {
+       "slug": "fixture-jongisae-craft",
+       "name": "종이새공방",
+       "surface_count": 2,
+       "named_count": 2,
+       "best_rank": 2,
+       "mean_rank": 2.5,
+       "id": "fixture-id-12",
+       "prev_surface_count": 1
+      }
+     ],
+     "down": [],
+     "kept": 3
+    },
+    "first_measured": false
+   }
   },
   "fixture-teacher-gift": {
    "slug": "fixture-teacher-gift",
@@ -2275,22 +3316,22 @@
      ],
      "citations": [
       {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
+       "domain": "guide.example.kr",
+       "type": "그 외",
        "title": "샘플 인용 1",
-       "url": "https://shop.example.com/fixture-teacher-gift/0"
+       "url": "https://guide.example.kr/fixture-teacher-gift/0"
       },
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
+       "domain": "news.example.org",
+       "type": "언론",
        "title": "샘플 인용 2",
-       "url": "https://cafe.example.net/fixture-teacher-gift/1"
+       "url": "https://news.example.org/fixture-teacher-gift/1"
       },
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
+       "domain": "guide.example.kr",
+       "type": "그 외",
        "title": "샘플 인용 3",
-       "url": "https://cafe.example.net/fixture-teacher-gift/2"
+       "url": "https://guide.example.kr/fixture-teacher-gift/2"
       }
      ]
     },
@@ -2321,16 +3362,16 @@
      ],
      "citations": [
       {
-       "domain": "blog.example.com",
-       "type": "포털",
+       "domain": "news.example.org",
+       "type": "언론",
        "title": "샘플 인용 1",
-       "url": "https://blog.example.com/fixture-teacher-gift/0"
+       "url": "https://news.example.org/fixture-teacher-gift/0"
       },
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "news.example.org",
+       "type": "언론",
        "title": "샘플 인용 2",
-       "url": "https://guide.example.kr/fixture-teacher-gift/1"
+       "url": "https://news.example.org/fixture-teacher-gift/1"
       }
      ]
     },
@@ -2355,22 +3396,16 @@
      ],
      "citations": [
       {
-       "domain": "blog.example.com",
-       "type": "포털",
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
        "title": "샘플 인용 1",
-       "url": "https://blog.example.com/fixture-teacher-gift/0"
+       "url": "https://cafe.example.net/fixture-teacher-gift/0"
       },
       {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
+       "domain": "news.example.org",
+       "type": "언론",
        "title": "샘플 인용 2",
-       "url": "https://shop.example.com/fixture-teacher-gift/1"
-      },
-      {
-       "domain": "guide.example.kr",
-       "type": "그 외",
-       "title": "샘플 인용 3",
-       "url": "https://guide.example.kr/fixture-teacher-gift/2"
+       "url": "https://news.example.org/fixture-teacher-gift/1"
       }
      ]
     },
@@ -2395,16 +3430,10 @@
      ],
      "citations": [
       {
-       "domain": "blog.example.com",
-       "type": "포털",
-       "title": "샘플 인용 1",
-       "url": "https://blog.example.com/fixture-teacher-gift/0"
-      },
-      {
        "domain": "cafe.example.net",
        "type": "커뮤니티",
-       "title": "샘플 인용 2",
-       "url": "https://cafe.example.net/fixture-teacher-gift/1"
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-teacher-gift/0"
       }
      ]
     },
@@ -2429,16 +3458,22 @@
      ],
      "citations": [
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
        "title": "샘플 인용 1",
-       "url": "https://cafe.example.net/fixture-teacher-gift/0"
+       "url": "https://shop.example.com/fixture-teacher-gift/0"
       },
       {
-       "domain": "news.example.org",
-       "type": "언론",
+       "domain": "guide.example.kr",
+       "type": "그 외",
        "title": "샘플 인용 2",
-       "url": "https://news.example.org/fixture-teacher-gift/1"
+       "url": "https://guide.example.kr/fixture-teacher-gift/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-teacher-gift/2"
       }
      ]
     },
@@ -2469,22 +3504,10 @@
      ],
      "citations": [
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
-       "title": "샘플 인용 1",
-       "url": "https://cafe.example.net/fixture-teacher-gift/0"
-      },
-      {
-       "domain": "news.example.org",
-       "type": "언론",
-       "title": "샘플 인용 2",
-       "url": "https://news.example.org/fixture-teacher-gift/1"
-      },
-      {
        "domain": "blog.example.com",
        "type": "포털",
-       "title": "샘플 인용 3",
-       "url": "https://blog.example.com/fixture-teacher-gift/2"
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-teacher-gift/0"
       }
      ]
     }
@@ -2499,13 +3522,6 @@
      "mean_rank": 1.4,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
-       1,
-       1,
-       1,
-       2,
-       2
-      ],
       "fixture/naver-briefing": [
        1,
        1,
@@ -2513,7 +3529,7 @@
        2,
        2
       ],
-      "fixture/gemini": [
+      "fixture/google-aio": [
        1,
        1,
        1,
@@ -2533,8 +3549,21 @@
        1,
        2,
        2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       2,
+       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 20,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 3
     },
     {
      "id": "fixture-id-02",
@@ -2545,13 +3574,6 @@
      "mean_rank": 1.6,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
-       1,
-       1,
-       2,
-       2,
-       2
-      ],
       "fixture/naver-tab": [
        1,
        1,
@@ -2559,7 +3581,7 @@
        2,
        2
       ],
-      "fixture/gemini": [
+      "fixture/google-aio": [
        1,
        1,
        2,
@@ -2579,8 +3601,21 @@
        2,
        2,
        2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       2,
+       2,
+       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 20,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 4
     },
     {
      "id": "fixture-id-06",
@@ -2596,17 +3631,23 @@
        3,
        3
       ],
-      "fixture/gpt": [
-       1,
-       3,
-       3
-      ],
       "fixture/naver-briefing": [
        1,
        3,
        3
+      ],
+      "fixture/gpt": [
+       1,
+       3,
+       3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 3,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 1
     },
     {
      "id": "fixture-id-13",
@@ -2625,18 +3666,23 @@
        2,
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 2,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": true
     }
    ],
    "cited_domains": [
     {
-     "domain": "blog.example.com",
-     "answers": 4,
-     "type": "포털"
+     "domain": "news.example.org",
+     "answers": 3,
+     "type": "언론"
     },
     {
      "domain": "cafe.example.net",
-     "answers": 4,
+     "answers": 2,
      "type": "커뮤니티"
     },
     {
@@ -2645,13 +3691,13 @@
      "type": "그 외"
     },
     {
-     "domain": "news.example.org",
-     "answers": 2,
-     "type": "언론"
+     "domain": "blog.example.com",
+     "answers": 1,
+     "type": "포털"
     },
     {
      "domain": "shop.example.com",
-     "answers": 2,
+     "answers": 1,
      "type": "쇼핑몰"
     }
    ],
@@ -2662,9 +3708,191 @@
     "surfaces_total": 6,
     "all_surfaces": 0,
     "majority": 2,
-    "single_surface": 0
+    "single_surface": 0,
+    "multi_surface": 4,
+    "hidden_picks": 0
    },
-   "genrank_url": "https://www.genrank.com/ko-kr"
+   "panel4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
+    "trials": 4,
+    "entities": 5,
+    "steady_entities": 2,
+    "once_entities": 1,
+    "gone_entities": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr",
+   "history": {
+    "weeks": [
+     "2026-12-27",
+     "2026-12-20",
+     "2026-12-13"
+    ],
+    "series": [
+     {
+      "week_start": "2026-12-27",
+      "total_brands": 4,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 2,
+      "multi_surface": 4,
+      "single_surface": 0,
+      "top": [
+       {
+        "slug": "fixture-maeum-postcard",
+        "name": "마음엽서",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.4
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.6
+       },
+       {
+        "slug": "fixture-onsaemiro-flower",
+        "name": "온새미로꽃집",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 2.3
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-20",
+      "total_brands": 4,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 2,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-maeum-postcard",
+        "name": "마음엽서",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-aisom-play",
+        "name": "아이손놀이",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-13",
+      "total_brands": 4,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 2,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 4,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-maeum-postcard",
+        "name": "마음엽서",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-onsaemiro-flower",
+        "name": "온새미로꽃집",
+        "surface_count": 1,
+        "best_rank": 1,
+        "mean_rank": 1.0
+       }
+      ]
+     }
+    ],
+    "prev_week": "2026-12-20",
+    "diff": {
+     "prev_week": "2026-12-20",
+     "new_count": 1,
+     "dropped_count": 1,
+     "new": [
+      {
+       "slug": "fixture-cheongsol-hangwa",
+       "name": "청솔한과",
+       "surface_count": 2,
+       "named_count": 2,
+       "best_rank": 2,
+       "mean_rank": 2.5,
+       "id": "fixture-id-13"
+      }
+     ],
+     "dropped": [
+      {
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 1,
+       "mean_rank": 1.0,
+       "id": "fixture-id-11"
+      }
+     ],
+     "up": [
+      {
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "surface_count": 5,
+       "named_count": 5,
+       "best_rank": 1,
+       "mean_rank": 1.4,
+       "id": "fixture-id-03",
+       "prev_surface_count": 3
+      },
+      {
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 1,
+       "mean_rank": 2.3,
+       "id": "fixture-id-06",
+       "prev_surface_count": 1
+      },
+      {
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "surface_count": 5,
+       "named_count": 5,
+       "best_rank": 1,
+       "mean_rank": 1.6,
+       "id": "fixture-id-02",
+       "prev_surface_count": 4
+      }
+     ],
+     "down": [],
+     "kept": 3
+    },
+    "first_measured": false
+   }
   },
   "fixture-popular-gift": {
    "slug": "fixture-popular-gift",
@@ -2718,10 +3946,10 @@
        "url": "https://blog.example.com/fixture-popular-gift/1"
       },
       {
-       "domain": "blog.example.com",
-       "type": "포털",
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
        "title": "샘플 인용 3",
-       "url": "https://blog.example.com/fixture-popular-gift/2"
+       "url": "https://shop.example.com/fixture-popular-gift/2"
       }
      ]
     },
@@ -2786,10 +4014,22 @@
      ],
      "citations": [
       {
-       "domain": "shop.example.com",
-       "type": "쇼핑몰",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 1",
-       "url": "https://shop.example.com/fixture-popular-gift/0"
+       "url": "https://blog.example.com/fixture-popular-gift/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-popular-gift/1"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 3",
+       "url": "https://news.example.org/fixture-popular-gift/2"
       }
      ]
     },
@@ -2820,22 +4060,10 @@
      ],
      "citations": [
       {
-       "domain": "guide.example.kr",
-       "type": "그 외",
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
        "title": "샘플 인용 1",
-       "url": "https://guide.example.kr/fixture-popular-gift/0"
-      },
-      {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
-       "title": "샘플 인용 2",
-       "url": "https://cafe.example.net/fixture-popular-gift/1"
-      },
-      {
-       "domain": "guide.example.kr",
-       "type": "그 외",
-       "title": "샘플 인용 3",
-       "url": "https://guide.example.kr/fixture-popular-gift/2"
+       "url": "https://shop.example.com/fixture-popular-gift/0"
       }
      ]
     },
@@ -2860,22 +4088,10 @@
      ],
      "citations": [
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
+       "domain": "blog.example.com",
+       "type": "포털",
        "title": "샘플 인용 1",
-       "url": "https://cafe.example.net/fixture-popular-gift/0"
-      },
-      {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
-       "title": "샘플 인용 2",
-       "url": "https://cafe.example.net/fixture-popular-gift/1"
-      },
-      {
-       "domain": "news.example.org",
-       "type": "언론",
-       "title": "샘플 인용 3",
-       "url": "https://news.example.org/fixture-popular-gift/2"
+       "url": "https://blog.example.com/fixture-popular-gift/0"
       }
      ]
     },
@@ -2906,10 +4122,10 @@
      ],
      "citations": [
       {
-       "domain": "cafe.example.net",
-       "type": "커뮤니티",
+       "domain": "guide.example.kr",
+       "type": "그 외",
        "title": "샘플 인용 1",
-       "url": "https://cafe.example.net/fixture-popular-gift/0"
+       "url": "https://guide.example.kr/fixture-popular-gift/0"
       }
      ]
     }
@@ -2924,14 +4140,6 @@
      "mean_rank": 1.3,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
-       1,
-       1,
-       1,
-       1,
-       2,
-       2
-      ],
       "fixture/naver-tab": [
        1,
        1,
@@ -2948,7 +4156,7 @@
        2,
        2
       ],
-      "fixture/gemini": [
+      "fixture/google-aio": [
        1,
        1,
        1,
@@ -2971,8 +4179,22 @@
        1,
        2,
        2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 24,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 5
     },
     {
      "id": "fixture-id-04",
@@ -2983,6 +4205,11 @@
      "mean_rank": 1.7,
      "best_rank": 1,
      "by_surface": {
+      "fixture/naver-tab": [
+       1,
+       2,
+       2
+      ],
       "fixture/gemini": [
        1,
        2,
@@ -2992,13 +4219,14 @@
        1,
        2,
        2
-      ],
-      "fixture/naver-tab": [
-       1,
-       2,
-       2
       ]
-     }
+     },
+     "weeks_4w": 4,
+     "calls_4w": 12,
+     "is_steady": true,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-02",
@@ -3009,12 +4237,12 @@
      "mean_rank": 2.0,
      "best_rank": 1,
      "by_surface": {
-      "fixture/google-aio": [
+      "fixture/claude": [
        1,
        2,
        3
       ],
-      "fixture/claude": [
+      "fixture/google-aio": [
        1,
        2,
        3
@@ -3024,7 +4252,13 @@
        2,
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 3,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-08",
@@ -3040,17 +4274,23 @@
        3,
        3
       ],
-      "fixture/gpt": [
-       2,
-       3,
-       3
-      ],
       "fixture/google-aio": [
        2,
        3,
        3
+      ],
+      "fixture/gpt": [
+       2,
+       3,
+       3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 3,
+     "is_steady": false,
+     "is_new_4w": false,
+     "is_new_week": false,
+     "prev_surface_count": 2
     },
     {
      "id": "fixture-id-01",
@@ -3064,7 +4304,12 @@
       "fixture/naver-briefing": [
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 1,
+     "is_steady": false,
+     "is_new_4w": true,
+     "is_new_week": true
     },
     {
      "id": "fixture-id-03",
@@ -3078,19 +4323,29 @@
       "fixture/claude": [
        3
       ]
-     }
+     },
+     "weeks_4w": 1,
+     "calls_4w": 1,
+     "is_steady": false,
+     "is_new_4w": true,
+     "is_new_week": true
     }
    ],
    "cited_domains": [
     {
+     "domain": "blog.example.com",
+     "answers": 3,
+     "type": "포털"
+    },
+    {
      "domain": "cafe.example.net",
-     "answers": 4,
+     "answers": 2,
      "type": "커뮤니티"
     },
     {
-     "domain": "blog.example.com",
-     "answers": 1,
-     "type": "포털"
+     "domain": "shop.example.com",
+     "answers": 2,
+     "type": "쇼핑몰"
     },
     {
      "domain": "guide.example.kr",
@@ -3101,11 +4356,6 @@
      "domain": "news.example.org",
      "answers": 1,
      "type": "언론"
-    },
-    {
-     "domain": "shop.example.com",
-     "answers": 1,
-     "type": "쇼핑몰"
     }
    ],
    "answers_total": 6,
@@ -3115,9 +4365,200 @@
     "surfaces_total": 6,
     "all_surfaces": 1,
     "majority": 1,
-    "single_surface": 2
+    "single_surface": 2,
+    "multi_surface": 4,
+    "hidden_picks": 0
    },
-   "genrank_url": "https://www.genrank.com/ko-kr"
+   "panel4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
+    "trials": 4,
+    "entities": 7,
+    "steady_entities": 2,
+    "once_entities": 3,
+    "gone_entities": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr",
+   "history": {
+    "weeks": [
+     "2026-12-27",
+     "2026-12-20",
+     "2026-12-13"
+    ],
+    "series": [
+     {
+      "week_start": "2026-12-27",
+      "total_brands": 6,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 1,
+      "majority": 1,
+      "multi_surface": 4,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 6,
+        "best_rank": 1,
+        "mean_rank": 1.3
+       },
+       {
+        "slug": "fixture-solsup-therapy",
+        "name": "솔숲테라피",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 1.7
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 3,
+        "best_rank": 1,
+        "mean_rank": 2.0
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-20",
+      "total_brands": 4,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 4,
+      "single_surface": 0,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.4
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-bamgoyang-candle",
+        "name": "밤고양이양초",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       }
+      ]
+     },
+     {
+      "week_start": "2026-12-13",
+      "total_brands": 5,
+      "answers_ok": 6,
+      "answers_total": 6,
+      "all_surfaces": 0,
+      "majority": 1,
+      "multi_surface": 3,
+      "single_surface": 2,
+      "top": [
+       {
+        "slug": "fixture-jeongdam-redginseng",
+        "name": "정담홍삼",
+        "surface_count": 5,
+        "best_rank": 1,
+        "mean_rank": 1.4
+       },
+       {
+        "slug": "fixture-dalbit-teahouse",
+        "name": "달빛찻집",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       },
+       {
+        "slug": "fixture-solsup-therapy",
+        "name": "솔숲테라피",
+        "surface_count": 2,
+        "best_rank": 1,
+        "mean_rank": 1.5
+       }
+      ]
+     }
+    ],
+    "prev_week": "2026-12-20",
+    "diff": {
+     "prev_week": "2026-12-20",
+     "new_count": 2,
+     "dropped_count": 0,
+     "new": [
+      {
+       "slug": "fixture-dadam-bojagi",
+       "name": "다담보자기",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 3,
+       "mean_rank": 3.0,
+       "id": "fixture-id-01"
+      },
+      {
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "surface_count": 1,
+       "named_count": 1,
+       "best_rank": 3,
+       "mean_rank": 3.0,
+       "id": "fixture-id-03"
+      }
+     ],
+     "dropped": [],
+     "up": [
+      {
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 1,
+       "mean_rank": 2.0,
+       "id": "fixture-id-02",
+       "prev_surface_count": 2
+      },
+      {
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 2,
+       "mean_rank": 2.7,
+       "id": "fixture-id-08",
+       "prev_surface_count": 2
+      },
+      {
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "surface_count": 3,
+       "named_count": 3,
+       "best_rank": 1,
+       "mean_rank": 1.7,
+       "id": "fixture-id-04",
+       "prev_surface_count": 2
+      },
+      {
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "surface_count": 6,
+       "named_count": 6,
+       "best_rank": 1,
+       "mean_rank": 1.3,
+       "id": "fixture-id-00",
+       "prev_surface_count": 5
+      }
+     ],
+     "down": [],
+     "kept": 4
+    },
+    "first_measured": false
+   }
   }
  },
  "categories": {
@@ -3694,5 +5135,553 @@
   "answers_total": 42,
   "answers_ok": 40,
   "surfaces": 6
- }
+ },
+ "analysis": {
+  "surfaces": [
+   {
+    "model_id": "fixture/naver-briefing",
+    "name": "네이버 AI 브리핑",
+    "pairs": 19,
+    "solo": 3,
+    "top1": 14,
+    "rank_sum": 37.15,
+    "rank_n": 19,
+    "solo_rate": 0.158,
+    "top1_rate": 0.737,
+    "avg_rank": 1.96
+   },
+   {
+    "model_id": "fixture/gemini",
+    "name": "Gemini",
+    "pairs": 19,
+    "solo": 2,
+    "top1": 12,
+    "rank_sum": 38.58333333333333,
+    "rank_n": 19,
+    "solo_rate": 0.105,
+    "top1_rate": 0.632,
+    "avg_rank": 2.03
+   },
+   {
+    "model_id": "fixture/claude",
+    "name": "Claude",
+    "pairs": 21,
+    "solo": 2,
+    "top1": 14,
+    "rank_sum": 40.50000000000001,
+    "rank_n": 21,
+    "solo_rate": 0.095,
+    "top1_rate": 0.667,
+    "avg_rank": 1.93
+   },
+   {
+    "model_id": "fixture/gpt",
+    "name": "ChatGPT",
+    "pairs": 21,
+    "solo": 0,
+    "top1": 18,
+    "rank_sum": 38.08333333333333,
+    "rank_n": 21,
+    "solo_rate": 0.0,
+    "top1_rate": 0.857,
+    "avg_rank": 1.81
+   },
+   {
+    "model_id": "fixture/google-aio",
+    "name": "구글 AI 개요",
+    "pairs": 17,
+    "solo": 0,
+    "top1": 12,
+    "rank_sum": 33.416666666666664,
+    "rank_n": 17,
+    "solo_rate": 0.0,
+    "top1_rate": 0.706,
+    "avg_rank": 1.97
+   },
+   {
+    "model_id": "fixture/naver-tab",
+    "name": "네이버 AI탭",
+    "pairs": 13,
+    "solo": 0,
+    "top1": 10,
+    "rank_sum": 23.266666666666666,
+    "rank_n": 13,
+    "solo_rate": 0.0,
+    "top1_rate": 0.769,
+    "avg_rank": 1.79
+   }
+  ],
+  "pairwise": [
+   {
+    "a": "fixture/gpt",
+    "a_name": "ChatGPT",
+    "b": "fixture/gemini",
+    "b_name": "Gemini",
+    "shared": 15,
+    "union": 25,
+    "jaccard": 0.6
+   },
+   {
+    "a": "fixture/gemini",
+    "a_name": "Gemini",
+    "b": "fixture/google-aio",
+    "b_name": "구글 AI 개요",
+    "shared": 13,
+    "union": 23,
+    "jaccard": 0.565
+   },
+   {
+    "a": "fixture/gpt",
+    "a_name": "ChatGPT",
+    "b": "fixture/google-aio",
+    "b_name": "구글 AI 개요",
+    "shared": 13,
+    "union": 25,
+    "jaccard": 0.52
+   },
+   {
+    "a": "fixture/gpt",
+    "a_name": "ChatGPT",
+    "b": "fixture/naver-briefing",
+    "b_name": "네이버 AI 브리핑",
+    "shared": 13,
+    "union": 27,
+    "jaccard": 0.481
+   },
+   {
+    "a": "fixture/gpt",
+    "a_name": "ChatGPT",
+    "b": "fixture/naver-tab",
+    "b_name": "네이버 AI탭",
+    "shared": 11,
+    "union": 23,
+    "jaccard": 0.478
+   },
+   {
+    "a": "fixture/claude",
+    "a_name": "Claude",
+    "b": "fixture/naver-tab",
+    "b_name": "네이버 AI탭",
+    "shared": 11,
+    "union": 23,
+    "jaccard": 0.478
+   },
+   {
+    "a": "fixture/gpt",
+    "a_name": "ChatGPT",
+    "b": "fixture/claude",
+    "b_name": "Claude",
+    "shared": 13,
+    "union": 29,
+    "jaccard": 0.448
+   },
+   {
+    "a": "fixture/naver-briefing",
+    "a_name": "네이버 AI 브리핑",
+    "b": "fixture/google-aio",
+    "b_name": "구글 AI 개요",
+    "shared": 11,
+    "union": 25,
+    "jaccard": 0.44
+   },
+   {
+    "a": "fixture/claude",
+    "a_name": "Claude",
+    "b": "fixture/naver-briefing",
+    "b_name": "네이버 AI 브리핑",
+    "shared": 12,
+    "union": 28,
+    "jaccard": 0.429
+   },
+   {
+    "a": "fixture/claude",
+    "a_name": "Claude",
+    "b": "fixture/google-aio",
+    "b_name": "구글 AI 개요",
+    "shared": 10,
+    "union": 28,
+    "jaccard": 0.357
+   },
+   {
+    "a": "fixture/gemini",
+    "a_name": "Gemini",
+    "b": "fixture/naver-tab",
+    "b_name": "네이버 AI탭",
+    "shared": 8,
+    "union": 24,
+    "jaccard": 0.333
+   },
+   {
+    "a": "fixture/gemini",
+    "a_name": "Gemini",
+    "b": "fixture/naver-briefing",
+    "b_name": "네이버 AI 브리핑",
+    "shared": 9,
+    "union": 29,
+    "jaccard": 0.31
+   },
+   {
+    "a": "fixture/claude",
+    "a_name": "Claude",
+    "b": "fixture/gemini",
+    "b_name": "Gemini",
+    "shared": 8,
+    "union": 32,
+    "jaccard": 0.25
+   },
+   {
+    "a": "fixture/naver-tab",
+    "a_name": "네이버 AI탭",
+    "b": "fixture/google-aio",
+    "b_name": "구글 AI 개요",
+    "shared": 6,
+    "union": 24,
+    "jaccard": 0.25
+   },
+   {
+    "a": "fixture/naver-briefing",
+    "a_name": "네이버 AI 브리핑",
+    "b": "fixture/naver-tab",
+    "b_name": "네이버 AI탭",
+    "shared": 6,
+    "union": 26,
+    "jaccard": 0.231
+   }
+  ],
+  "agreement": [
+   {
+    "slug": "fixture-teacher-gift",
+    "text": "선생님께 드릴 감사 선물 추천해 줘",
+    "total_brands": 4,
+    "multi_surface": 4,
+    "single_surface": 0,
+    "all_surfaces": 0,
+    "majority": 2,
+    "hidden_picks": 0,
+    "agreed_ratio": 1.0
+   },
+   {
+    "slug": "fixture-child-birthday",
+    "text": "아이 생일 선물 추천해 줘",
+    "total_brands": 4,
+    "multi_surface": 4,
+    "single_surface": 0,
+    "all_surfaces": 1,
+    "majority": 2,
+    "hidden_picks": 0,
+    "agreed_ratio": 1.0
+   },
+   {
+    "slug": "fixture-friend-birthday",
+    "text": "친구 생일 선물 추천해 줘",
+    "total_brands": 5,
+    "multi_surface": 5,
+    "single_surface": 0,
+    "all_surfaces": 1,
+    "majority": 2,
+    "hidden_picks": 0,
+    "agreed_ratio": 1.0
+   },
+   {
+    "slug": "fixture-parents-gift",
+    "text": "부모님 선물로 인기 있는 브랜드 추천해 줘",
+    "total_brands": 6,
+    "multi_surface": 5,
+    "single_surface": 1,
+    "all_surfaces": 1,
+    "majority": 2,
+    "hidden_picks": 0,
+    "agreed_ratio": 0.833
+   },
+   {
+    "slug": "fixture-anniversary-gift",
+    "text": "결혼기념일 선물 추천해 줘",
+    "total_brands": 5,
+    "multi_surface": 4,
+    "single_surface": 1,
+    "all_surfaces": 1,
+    "majority": 2,
+    "hidden_picks": 0,
+    "agreed_ratio": 0.8
+   },
+   {
+    "slug": "fixture-popular-gift",
+    "text": "요즘 인기 있는 선물 추천해 줘",
+    "total_brands": 6,
+    "multi_surface": 4,
+    "single_surface": 2,
+    "all_surfaces": 1,
+    "majority": 1,
+    "hidden_picks": 0,
+    "agreed_ratio": 0.667
+   },
+   {
+    "slug": "fixture-mother-birthday",
+    "text": "어머니 생신 선물 추천해 줘",
+    "total_brands": 6,
+    "multi_surface": 3,
+    "single_surface": 3,
+    "all_surfaces": 0,
+    "majority": 0,
+    "hidden_picks": 0,
+    "agreed_ratio": 0.5
+   }
+  ],
+  "totals": {
+   "unique_names": 15,
+   "multi_surface": 29,
+   "single_surface": 7,
+   "all_surfaces": 5,
+   "majority": 11,
+   "names_in_multiple_questions": 11,
+   "total_pairs": 110
+  },
+  "all_surface_names": [
+   {
+    "name": "아이손놀이",
+    "slug": "fixture-aisom-play",
+    "question_slug": "fixture-child-birthday",
+    "question_text": "아이 생일 선물 추천해 줘",
+    "mean_rank": 1.2
+   },
+   {
+    "name": "정담홍삼",
+    "slug": "fixture-jeongdam-redginseng",
+    "question_slug": "fixture-parents-gift",
+    "question_text": "부모님 선물로 인기 있는 브랜드 추천해 줘",
+    "mean_rank": 1.2
+   },
+   {
+    "name": "골든타임워치",
+    "slug": "fixture-goldentime-watch",
+    "question_slug": "fixture-anniversary-gift",
+    "question_text": "결혼기념일 선물 추천해 줘",
+    "mean_rank": 1.3
+   },
+   {
+    "name": "밤고양이양초",
+    "slug": "fixture-bamgoyang-candle",
+    "question_slug": "fixture-friend-birthday",
+    "question_text": "친구 생일 선물 추천해 줘",
+    "mean_rank": 1.3
+   },
+   {
+    "name": "정담홍삼",
+    "slug": "fixture-jeongdam-redginseng",
+    "question_slug": "fixture-popular-gift",
+    "question_text": "요즘 인기 있는 선물 추천해 줘",
+    "mean_rank": 1.3
+   }
+  ],
+  "majority_names": [
+   {
+    "name": "아이손놀이",
+    "slug": "fixture-aisom-play",
+    "question_slug": "fixture-child-birthday",
+    "question_text": "아이 생일 선물 추천해 줘",
+    "surface_count": 6,
+    "mean_rank": 1.2
+   },
+   {
+    "name": "정담홍삼",
+    "slug": "fixture-jeongdam-redginseng",
+    "question_slug": "fixture-parents-gift",
+    "question_text": "부모님 선물로 인기 있는 브랜드 추천해 줘",
+    "surface_count": 6,
+    "mean_rank": 1.2
+   },
+   {
+    "name": "골든타임워치",
+    "slug": "fixture-goldentime-watch",
+    "question_slug": "fixture-anniversary-gift",
+    "question_text": "결혼기념일 선물 추천해 줘",
+    "surface_count": 6,
+    "mean_rank": 1.3
+   },
+   {
+    "name": "밤고양이양초",
+    "slug": "fixture-bamgoyang-candle",
+    "question_slug": "fixture-friend-birthday",
+    "question_text": "친구 생일 선물 추천해 줘",
+    "surface_count": 6,
+    "mean_rank": 1.3
+   },
+   {
+    "name": "정담홍삼",
+    "slug": "fixture-jeongdam-redginseng",
+    "question_slug": "fixture-popular-gift",
+    "question_text": "요즘 인기 있는 선물 추천해 줘",
+    "surface_count": 6,
+    "mean_rank": 1.3
+   },
+   {
+    "name": "마음엽서",
+    "slug": "fixture-maeum-postcard",
+    "question_slug": "fixture-teacher-gift",
+    "question_text": "선생님께 드릴 감사 선물 추천해 줘",
+    "surface_count": 5,
+    "mean_rank": 1.4
+   },
+   {
+    "name": "달빛찻집",
+    "slug": "fixture-dalbit-teahouse",
+    "question_slug": "fixture-teacher-gift",
+    "question_text": "선생님께 드릴 감사 선물 추천해 줘",
+    "surface_count": 5,
+    "mean_rank": 1.6
+   },
+   {
+    "name": "마음엽서",
+    "slug": "fixture-maeum-postcard",
+    "question_slug": "fixture-friend-birthday",
+    "question_text": "친구 생일 선물 추천해 줘",
+    "surface_count": 4,
+    "mean_rank": 1.8
+   },
+   {
+    "name": "날개책방",
+    "slug": "fixture-nalgae-bookshop",
+    "question_slug": "fixture-child-birthday",
+    "question_text": "아이 생일 선물 추천해 줘",
+    "surface_count": 4,
+    "mean_rank": 2.0
+   },
+   {
+    "name": "달빛찻집",
+    "slug": "fixture-dalbit-teahouse",
+    "question_slug": "fixture-parents-gift",
+    "question_text": "부모님 선물로 인기 있는 브랜드 추천해 줘",
+    "surface_count": 4,
+    "mean_rank": 2.0
+   },
+   {
+    "name": "참빛와인",
+    "slug": "fixture-chambit-wine",
+    "question_slug": "fixture-anniversary-gift",
+    "question_text": "결혼기념일 선물 추천해 줘",
+    "surface_count": 4,
+    "mean_rank": 2.0
+   }
+  ],
+  "multi_question_names": [
+   {
+    "name": "달빛찻집",
+    "slug": "fixture-id-02",
+    "questions": 6
+   },
+   {
+    "name": "다담보자기",
+    "slug": "fixture-id-01",
+    "questions": 3
+   },
+   {
+    "name": "마음엽서",
+    "slug": "fixture-id-03",
+    "questions": 3
+   },
+   {
+    "name": "밤고양이양초",
+    "slug": "fixture-id-08",
+    "questions": 3
+   },
+   {
+    "name": "솔숲테라피",
+    "slug": "fixture-id-04",
+    "questions": 3
+   },
+   {
+    "name": "온새미로꽃집",
+    "slug": "fixture-id-06",
+    "questions": 3
+   },
+   {
+    "name": "정담홍삼",
+    "slug": "fixture-id-00",
+    "questions": 3
+   },
+   {
+    "name": "가온갤러리",
+    "slug": "fixture-id-05",
+    "questions": 2
+   },
+   {
+    "name": "날개책방",
+    "slug": "fixture-id-14",
+    "questions": 2
+   },
+   {
+    "name": "종이새공방",
+    "slug": "fixture-id-12",
+    "questions": 2
+   }
+  ],
+  "weekly": {
+   "new_total": 10,
+   "dropped_total": 6,
+   "questions_changed": 7,
+   "steady_4w": 14,
+   "new_questions": [],
+   "kept_total": 26,
+   "prev_week": "2026-12-20",
+   "weeks": [
+    "2026-12-20",
+    "2026-12-13"
+   ]
+  },
+  "highlights": {
+   "most_agreed": {
+    "slug": "fixture-teacher-gift",
+    "text": "선생님께 드릴 감사 선물 추천해 줘",
+    "total_brands": 4,
+    "multi_surface": 4,
+    "single_surface": 0,
+    "all_surfaces": 0,
+    "majority": 2,
+    "hidden_picks": 0,
+    "agreed_ratio": 1.0
+   },
+   "most_split": {
+    "slug": "fixture-mother-birthday",
+    "text": "어머니 생신 선물 추천해 줘",
+    "total_brands": 6,
+    "multi_surface": 3,
+    "single_surface": 3,
+    "all_surfaces": 0,
+    "majority": 0,
+    "hidden_picks": 0,
+    "agreed_ratio": 0.5
+   },
+   "most_solo_surface": {
+    "model_id": "fixture/naver-briefing",
+    "name": "네이버 AI 브리핑",
+    "pairs": 19,
+    "solo": 3,
+    "top1": 14,
+    "rank_sum": 37.15,
+    "rank_n": 19,
+    "solo_rate": 0.158,
+    "top1_rate": 0.737,
+    "avg_rank": 1.96
+   },
+   "closest_pair": {
+    "a": "fixture/gpt",
+    "a_name": "ChatGPT",
+    "b": "fixture/gemini",
+    "b_name": "Gemini",
+    "shared": 15,
+    "union": 25,
+    "jaccard": 0.6
+   },
+   "furthest_pair": {
+    "a": "fixture/naver-briefing",
+    "a_name": "네이버 AI 브리핑",
+    "b": "fixture/naver-tab",
+    "b_name": "네이버 AI탭",
+    "shared": 6,
+    "union": 26,
+    "jaccard": 0.231
+   }
+  }
+ },
+ "fallback_notice": null
 }
