@@ -1,0 +1,1 @@
+{"path": "/categories", "params": {"language": "ko", "q": "상품권", "limit": 1000}, "fetched_at": "2027-01-01T04:36:38Z", "etag": null, "data": {"meta": {"api_version": "v2", "language": "ko", "scope": "national", "region_id": null, "methodology_version": "7.3", "week_start": null, "measured_at": null, "generated_at": "2027-01-01T04:34:55.527Z"}, "total": 0, "categories": []}}

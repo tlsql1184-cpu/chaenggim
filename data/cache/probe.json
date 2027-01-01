@@ -1,0 +1,1444 @@
+{
+ "generated_at": "2027-01-01T04:38:39Z",
+ "week_start": "2026-12-27",
+ "week_run": {
+  "id": "e8c787a3-21b4-4abf-bd0e-cc07c11897cf",
+  "week_start": "2026-12-27",
+  "scope": "national",
+  "language": "ko",
+  "trigger_type": "scheduled",
+  "status": "completed",
+  "questions_total": 500,
+  "questions_completed": 500,
+  "started_at": "2026-12-27T13:00:13.007095+00:00",
+  "completed_at": "2026-12-27T13:15:17.011899+00:00",
+  "routes": {
+   "batch": 0,
+   "direct": 2500,
+   "openrouter": 500
+  }
+ },
+ "methodology_version": "",
+ "surfaces": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.25
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.23
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.19
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.16
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.09
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.08
+  }
+ ],
+ "categories_checked": [
+  "products",
+  "products-beauty",
+  "products-electronics",
+  "products-health",
+  "services-events",
+  "products-office",
+  "places-dining",
+  "products-food-snacks",
+  "products-baby-clothing",
+  "products-home-bedding",
+  "products-food-coffee",
+  "software-ecommerce-shopping",
+  "products-fashion-accessories",
+  "products-fashion-bags",
+  "products-food-souvenirs",
+  "services-events-catering",
+  "services-events-florists",
+  "products-pets-toys",
+  "products-pets-beds",
+  "products-beauty-bath",
+  "products-fashion-watches",
+  "products-home-tableware",
+  "products-food-wine",
+  "products-baby-dolls",
+  "products-baby-toys",
+  "products-fashion-jewelry",
+  "products-fashion-wallets",
+  "products-food-tea",
+  "places-cafes",
+  "products-fashion-luggage",
+  "products-home-coffee-machines",
+  "products-beauty-fragrance",
+  "products-home-decor",
+  "software-ai-assistants",
+  "products-beauty-body-lotion",
+  "products-health-vitamins",
+  "products-beauty-mens",
+  "products-beauty-derma",
+  "products-beauty-hair-treatments",
+  "products-food-makgeolli",
+  "services-subscription",
+  "products-fashion-backpacks",
+  "services-home-laundry",
+  "products-beauty-skincare",
+  "services-retail-convenience",
+  "software-productivity-todo",
+  "services-retail-variety",
+  "products-home-emergency",
+  "products-baby-school-bags"
+ ],
+ "candidates": [
+  {
+   "key": "products",
+   "name_ko": "제품",
+   "questions": 1290,
+   "brands": 54869,
+   "level": 1,
+   "queries": [
+    "선물"
+   ],
+   "leaders": [
+    "유니클로",
+    "무신사 스탠다드",
+    "다이소"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty",
+   "name_ko": "뷰티 및 퍼스널케어",
+   "questions": 230,
+   "brands": 8760,
+   "level": 2,
+   "queries": [
+    "선물",
+    "화장품"
+   ],
+   "leaders": [
+    "올리브영",
+    "Aestura Atobarrier 365 Cream",
+    "Aestura"
+   ],
+   "matched": [
+    "beauty-bath-best-hand-cream",
+    "beauty-best-general-4"
+   ]
+  },
+  {
+   "key": "products-electronics",
+   "name_ko": "전자기기 및 가젯",
+   "questions": 101,
+   "brands": 5051,
+   "level": 2,
+   "queries": [
+    "선물"
+   ],
+   "leaders": [
+    "Canon EOS R50",
+    "삼성 갤럭시 S26 울트라",
+    "Apple AirPods Pro 3"
+   ],
+   "matched": [
+    "electronics-best-general"
+   ]
+  },
+  {
+   "key": "products-health",
+   "name_ko": "건강 및 웰빙 제품",
+   "questions": 58,
+   "brands": 2608,
+   "level": 2,
+   "queries": [
+    "선물"
+   ],
+   "leaders": [
+    "상쾌환",
+    "Phonak",
+    "Oticon"
+   ],
+   "matched": [
+    "health-best-general-4"
+   ]
+  },
+  {
+   "key": "services-events",
+   "name_ko": "웨딩 및 이벤트 서비스",
+   "questions": 46,
+   "brands": 1743,
+   "level": 2,
+   "queries": [
+    "생일"
+   ],
+   "leaders": [
+    "듀오",
+    "가연",
+    "다이렉트 결혼준비"
+   ],
+   "matched": [
+    "events-best-general-3",
+    "events-florists-best-bouquet",
+    "events-florists-transactional-bouquet",
+    "events-banquet-best-general",
+    "events-banquet-best-general-3",
+    "events-banquet-best-general-2",
+    "events-best-general-4",
+    "wedding-invitation-card-companies"
+   ]
+  },
+  {
+   "key": "products-office",
+   "name_ko": "사무 및 학용품",
+   "questions": 22,
+   "brands": 1324,
+   "level": 2,
+   "queries": [
+    "문구"
+   ],
+   "leaders": [
+    "다이소",
+    "라미 사파리",
+    "미도리 MD 노트"
+   ],
+   "matched": [
+    "pens-writing-instruments-make-gifts-ko"
+   ]
+  },
+  {
+   "key": "places-dining",
+   "name_ko": "식당",
+   "questions": 21,
+   "brands": 1191,
+   "level": 2,
+   "queries": [
+    "기념일"
+   ],
+   "leaders": [
+    "탕화쿵푸마라탕",
+    "스시로",
+    "신라호텔 – 더 파크뷰"
+   ],
+   "matched": [
+    "dining-best-omakase"
+   ]
+  },
+  {
+   "key": "products-food-snacks",
+   "name_ko": "스낵 및 과자",
+   "questions": 11,
+   "brands": 712,
+   "level": 3,
+   "queries": [
+    "커피"
+   ],
+   "leaders": [
+    "빈츠",
+    "새우깡",
+    "Orion Pocachip Original"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-baby-clothing",
+   "name_ko": "유아동 의류",
+   "questions": 11,
+   "brands": 314,
+   "level": 3,
+   "queries": [
+    "선물"
+   ],
+   "leaders": [
+    "탑텐키즈",
+    "아가방",
+    "모이몰른"
+   ],
+   "matched": [
+    "baby-clothing-best-baby-gift",
+    "first-birthday-baby-outfits"
+   ]
+  },
+  {
+   "key": "products-home-bedding",
+   "name_ko": "침구 및 타월",
+   "questions": 11,
+   "brands": 435,
+   "level": 3,
+   "queries": [
+    "선물",
+    "집들이"
+   ],
+   "leaders": [
+    "알레르망",
+    "크라운구스",
+    "헬렌스타인"
+   ],
+   "matched": [
+    "home-bedding-transactional-towel"
+   ]
+  },
+  {
+   "key": "products-food-coffee",
+   "name_ko": "커피",
+   "questions": 11,
+   "brands": 502,
+   "level": 3,
+   "queries": [
+    "커피"
+   ],
+   "leaders": [
+    "스타벅스",
+    "모모스커피",
+    "테라로사"
+   ],
+   "matched": []
+  },
+  {
+   "key": "software-ecommerce-shopping",
+   "name_ko": "쇼핑 앱 및 오픈마켓",
+   "questions": 10,
+   "brands": 222,
+   "level": 3,
+   "queries": [
+    "화장품"
+   ],
+   "leaders": [
+    "쿠팡",
+    "무신사",
+    "알리익스프레스"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-fashion-accessories",
+   "name_ko": "패션 잡화",
+   "questions": 10,
+   "brands": 498,
+   "level": 3,
+   "queries": [
+    "선물"
+   ],
+   "leaders": [
+    "닥스",
+    "Hermès",
+    "무신사 스탠다드"
+   ],
+   "matched": [
+    "fashion-accessories-best-scarf-2"
+   ]
+  },
+  {
+   "key": "products-fashion-bags",
+   "name_ko": "핸드백 및 지갑",
+   "questions": 10,
+   "brands": 585,
+   "level": 3,
+   "queries": [
+    "가방"
+   ],
+   "leaders": [
+    "루이 비통",
+    "셀린느",
+    "프라다"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-food-souvenirs",
+   "name_ko": "선물용 과자 및 택배 주문 먹거리",
+   "questions": 9,
+   "brands": 199,
+   "level": 3,
+   "queries": [
+    "선물",
+    "답례품",
+    "명절"
+   ],
+   "leaders": [
+    "수예당",
+    "성심당",
+    "경기떡집"
+   ],
+   "matched": [
+    "hangwa-holiday-gift-sets",
+    "jeju-souvenir-snacks",
+    "regional-specialty-bread-gifts",
+    "rice-cake-favors-nationwide-delivery",
+    "snack-gift-set-brands",
+    "wedding-favor-cookies",
+    "yanggaeng-wagashi-gifts-elders"
+   ]
+  },
+  {
+   "key": "services-events-catering",
+   "name_ko": "케이터링 업체",
+   "questions": 9,
+   "brands": 270,
+   "level": 3,
+   "queries": [
+    "커피"
+   ],
+   "leaders": [
+    "파티누보",
+    "코코그레이스",
+    "Catering24"
+   ],
+   "matched": []
+  },
+  {
+   "key": "services-events-florists",
+   "name_ko": "꽃집",
+   "questions": 8,
+   "brands": 337,
+   "level": 3,
+   "queries": [
+    "기념일",
+    "꽃다발",
+    "꽃집"
+   ],
+   "leaders": [
+    "꾸까",
+    "플라워119",
+    "꽃집청년들"
+   ],
+   "matched": [
+    "events-florists-best-bouquet",
+    "events-florists-transactional-bouquet"
+   ]
+  },
+  {
+   "key": "products-pets-toys",
+   "name_ko": "반려동물 장난감",
+   "questions": 8,
+   "brands": 446,
+   "level": 3,
+   "queries": [
+    "장난감",
+    "인형"
+   ],
+   "leaders": [
+    "KONG",
+    "버디부 버디볼 프로",
+    "KONG Extreme"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-pets-beds",
+   "name_ko": "반려동물 하우스, 이동장 및 배변용품",
+   "questions": 8,
+   "brands": 544,
+   "level": 3,
+   "queries": [
+    "가방"
+   ],
+   "leaders": [
+    "쿠팡 탐사 실속형 배변패드",
+    "밀리옹",
+    "세이오앙 벤토나이트"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty-bath",
+   "name_ko": "배스 및 바디케어",
+   "questions": 8,
+   "brands": 561,
+   "level": 3,
+   "queries": [
+    "선물"
+   ],
+   "leaders": [
+    "일리윤 세라마이드 아토 로션",
+    "일리윤",
+    "Cetaphil 모이스춰라이징 로션"
+   ],
+   "matched": [
+    "beauty-bath-best-hand-cream"
+   ]
+  },
+  {
+   "key": "products-fashion-watches",
+   "name_ko": "시계",
+   "questions": 8,
+   "brands": 257,
+   "level": 3,
+   "queries": [
+    "시계"
+   ],
+   "leaders": [
+    "세이코",
+    "티쏘",
+    "Longines"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-home-tableware",
+   "name_ko": "식기 및 드링크웨어",
+   "questions": 8,
+   "brands": 483,
+   "level": 3,
+   "queries": [
+    "와인"
+   ],
+   "leaders": [
+    "코렐 (Corelle)",
+    "오덴세",
+    "광주요"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-food-wine",
+   "name_ko": "와인",
+   "questions": 8,
+   "brands": 518,
+   "level": 3,
+   "queries": [
+    "와인"
+   ],
+   "leaders": [
+    "몬테스 알파 카베르네 소비뇽",
+    "까시에로 디아블로 카베르네 소비뇽",
+    "몬테스 클래식 카베르네 소비뇽"
+   ],
+   "matched": [
+    "food-wine-best-wine-gift"
+   ]
+  },
+  {
+   "key": "products-baby-dolls",
+   "name_ko": "인형 및 피규어",
+   "questions": 8,
+   "brands": 856,
+   "level": 3,
+   "queries": [
+    "선물",
+    "인형",
+    "캐릭터"
+   ],
+   "leaders": [
+    "Sanrio characters",
+    "젤리캣",
+    "팝마트"
+   ],
+   "matched": [
+    "baby-dolls-transactional-character-figure"
+   ]
+  },
+  {
+   "key": "products-baby-toys",
+   "name_ko": "장난감",
+   "questions": 8,
+   "brands": 536,
+   "level": 3,
+   "queries": [
+    "선물",
+    "장난감"
+   ],
+   "leaders": [
+    "레고",
+    "스마트베어 튤립 사운드북",
+    "피셔프라이스"
+   ],
+   "matched": [
+    "baby-toys-best-general-2"
+   ]
+  },
+  {
+   "key": "products-fashion-jewelry",
+   "name_ko": "주얼리",
+   "questions": 8,
+   "brands": 442,
+   "level": 3,
+   "queries": [
+    "주얼리"
+   ],
+   "leaders": [
+    "Cartier",
+    "티파니",
+    "Stone Henge"
+   ],
+   "matched": [
+    "jewelry-pieces-make-gifts-ko"
+   ]
+  },
+  {
+   "key": "products-fashion-wallets",
+   "name_ko": "지갑",
+   "questions": 8,
+   "brands": 148,
+   "level": 3,
+   "queries": [
+    "선물"
+   ],
+   "leaders": [
+    "Gucci",
+    "보테가 베네타 (Bottega Veneta)",
+    "루이 비통"
+   ],
+   "matched": [
+    "long-wallets-gifts-mom",
+    "mens-bifold-wallets-gifts"
+   ]
+  },
+  {
+   "key": "products-food-tea",
+   "name_ko": "차(티)",
+   "questions": 8,
+   "brands": 270,
+   "level": 3,
+   "queries": [
+    "선물세트"
+   ],
+   "leaders": [
+    "Osulloc",
+    "Twinings",
+    "TWG"
+   ],
+   "matched": [
+    "food-tea-best-gift-set"
+   ]
+  },
+  {
+   "key": "places-cafes",
+   "name_ko": "카페 및 베이커리",
+   "questions": 8,
+   "brands": 346,
+   "level": 2,
+   "queries": [
+    "커피",
+    "디저트"
+   ],
+   "leaders": [
+    "컴포즈커피",
+    "투썸",
+    "메가커피"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-fashion-luggage",
+   "name_ko": "캐리어 및 여행가방",
+   "questions": 8,
+   "brands": 484,
+   "level": 3,
+   "queries": [
+    "가방"
+   ],
+   "leaders": [
+    "아메리칸투어리스트",
+    "샘소나이트",
+    "리모와"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-home-coffee-machines",
+   "name_ko": "커피머신",
+   "questions": 8,
+   "brands": 402,
+   "level": 3,
+   "queries": [
+    "커피"
+   ],
+   "leaders": [
+    "Breville Bambino Plus",
+    "Breville Barista Express",
+    "드롱기 데디카"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty-fragrance",
+   "name_ko": "향수",
+   "questions": 8,
+   "brands": 592,
+   "level": 3,
+   "queries": [
+    "향수"
+   ],
+   "leaders": [
+    "Byredo Blanche",
+    "조 말론 (Jo Malone) Wood Sage & Sea Salt",
+    "메종 마르지엘라 - 레플리카 레이지 선데이 모닝"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-home-decor",
+   "name_ko": "홈 데코 및 인테리어 소품",
+   "questions": 8,
+   "brands": 534,
+   "level": 3,
+   "queries": [
+    "집들이"
+   ],
+   "leaders": [
+    "헤이",
+    "이케아",
+    "딥티크"
+   ],
+   "matched": [
+    "home-decor-transactional-objet-vase"
+   ]
+  },
+  {
+   "key": "software-ai-assistants",
+   "name_ko": "AI 어시스턴트 및 챗봇",
+   "questions": 7,
+   "brands": 194,
+   "level": 3,
+   "queries": [
+    "캐릭터"
+   ],
+   "leaders": [
+    "ChatGPT",
+    "Claude",
+    "Google Gemini"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty-body-lotion",
+   "name_ko": "바디로션과 핸드크림",
+   "questions": 7,
+   "brands": 158,
+   "level": 3,
+   "queries": [
+    "향수"
+   ],
+   "leaders": [
+    "일리윤 세라마이드 아토 로션",
+    "일리윤",
+    "Cetaphil"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-health-vitamins",
+   "name_ko": "비타민 및 영양제",
+   "questions": 7,
+   "brands": 291,
+   "level": 3,
+   "queries": [
+    "홍삼"
+   ],
+   "leaders": [
+    "정관장 (KGC인삼공사 브랜드)",
+    "고려은단",
+    "센트룸"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty-mens",
+   "name_ko": "남성 화장품",
+   "questions": 6,
+   "brands": 356,
+   "level": 3,
+   "queries": [
+    "화장품"
+   ],
+   "leaders": [
+    "닥터지 레드 블레미쉬 올인원 플루이드",
+    "우르오스",
+    "우르오스 스킨밀크"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty-derma",
+   "name_ko": "더마 및 트러블 케어",
+   "questions": 6,
+   "brands": 330,
+   "level": 3,
+   "queries": [
+    "화장품"
+   ],
+   "leaders": [
+    "라로슈포제 시카플라스트 밤 B5+",
+    "닥터지 레드 블레미쉬 클리어 수딩 크림",
+    "Aestura"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty-hair-treatments",
+   "name_ko": "트리트먼트와 헤어 에센스",
+   "questions": 6,
+   "brands": 141,
+   "level": 3,
+   "queries": [
+    "향수"
+   ],
+   "leaders": [
+    "케라스타즈 마스크 테라피스테",
+    "어노브 실크 오일 에센스",
+    "아도르 퍼퓸 헤어 오일"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-food-makgeolli",
+   "name_ko": "막걸리 및 전통주",
+   "questions": 5,
+   "brands": 252,
+   "level": 3,
+   "queries": [
+    "명절"
+   ],
+   "leaders": [
+    "복순도가 손막걸리",
+    "지평 생막걸리",
+    "느린마을 막걸리"
+   ],
+   "matched": [
+    "food-makgeolli-best-general-4"
+   ]
+  },
+  {
+   "key": "services-subscription",
+   "name_ko": "멤버십 및 구독 박스",
+   "questions": 5,
+   "brands": 151,
+   "level": 2,
+   "queries": [
+    "커피"
+   ],
+   "leaders": [
+    "필리",
+    "네이버 플러스",
+    "쿠팡 와우"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-fashion-backpacks",
+   "name_ko": "백팩",
+   "questions": 5,
+   "brands": 157,
+   "level": 3,
+   "queries": [
+    "가방"
+   ],
+   "leaders": [
+    "노스페이스",
+    "잔스포츠",
+    "나이키"
+   ],
+   "matched": [
+    "school-entrance-gift-backpacks-kids"
+   ]
+  },
+  {
+   "key": "services-home-laundry",
+   "name_ko": "세탁 서비스",
+   "questions": 5,
+   "brands": 109,
+   "level": 3,
+   "queries": [
+    "가방"
+   ],
+   "leaders": [
+    "크린토피아",
+    "런드리고",
+    "세탁특공대"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-beauty-skincare",
+   "name_ko": "스킨케어",
+   "questions": 5,
+   "brands": 267,
+   "level": 3,
+   "queries": [
+    "화장품"
+   ],
+   "leaders": [
+    "Aestura",
+    "토리든",
+    "라운드랩"
+   ],
+   "matched": []
+  },
+  {
+   "key": "services-retail-convenience",
+   "name_ko": "편의점",
+   "questions": 5,
+   "brands": 52,
+   "level": 3,
+   "queries": [
+    "디저트"
+   ],
+   "leaders": [
+    "CU",
+    "GS25",
+    "세븐일레븐"
+   ],
+   "matched": []
+  },
+  {
+   "key": "software-productivity-todo",
+   "name_ko": "할 일 및 일정 관리",
+   "questions": 5,
+   "brands": 89,
+   "level": 3,
+   "queries": [
+    "기념일"
+   ],
+   "leaders": [
+    "구글 캘린더",
+    "TickTick",
+    "Todoist"
+   ],
+   "matched": [
+    "anniversary-countdown-apps"
+   ]
+  },
+  {
+   "key": "services-retail-variety",
+   "name_ko": "100엔숍 및 잡화점",
+   "questions": 4,
+   "brands": 89,
+   "level": 3,
+   "queries": [
+    "문구",
+    "캐릭터"
+   ],
+   "leaders": [
+    "아트박스",
+    "다이소",
+    "모닝글로리"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-home-emergency",
+   "name_ko": "방재용품",
+   "questions": 4,
+   "brands": 56,
+   "level": 3,
+   "queries": [
+    "가방"
+   ],
+   "leaders": [
+    "삼우산기",
+    "한국소방기구제작소",
+    "대동소방"
+   ],
+   "matched": []
+  },
+  {
+   "key": "products-baby-school-bags",
+   "name_ko": "란도셀(초등학생 책가방)",
+   "questions": 0,
+   "brands": 0,
+   "level": 3,
+   "queries": [
+    "가방"
+   ],
+   "leaders": [],
+   "matched": []
+  }
+ ],
+ "questions": [
+  {
+   "slug": "beauty-bath-best-hand-cream",
+   "text": "선물하기 좋은 핸드크림 추천해 줘",
+   "intent": "best",
+   "category": "products-beauty",
+   "category_name": "뷰티 및 퍼스널케어",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "beauty-best-general-4",
+   "text": "부모님 선물용 화장품 브랜드 추천해 줘",
+   "intent": "best",
+   "category": "products-beauty",
+   "category_name": "뷰티 및 퍼스널케어",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "electronics-best-general",
+   "text": "선물하기 좋은 전자기기 추천해 줘",
+   "intent": "best",
+   "category": "products-electronics",
+   "category_name": "전자기기 및 가젯",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "health-best-general-4",
+   "text": "부모님 건강 선물로 인기 많은 제품 추천해 줘",
+   "intent": "best",
+   "category": "products-health",
+   "category_name": "건강 및 웰빙 제품",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-best-general-3",
+   "text": "돌잔치 하기 좋은 연회장 추천해 줘",
+   "intent": "best",
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "돌잔치"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-florists-best-bouquet",
+   "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+   "intent": "best",
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "기념일",
+    "꽃다발"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-florists-transactional-bouquet",
+   "text": "가격 합리적인 꽃다발 배달 서비스 추천해 줘",
+   "intent": "transactional",
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "꽃다발"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-banquet-best-general",
+   "text": "가족끼리 소규모로 돌잔치 하기 좋은 곳 추천해 줘",
+   "intent": "best",
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "돌잔치"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-banquet-best-general-3",
+   "text": "칠순 잔치 하기 좋은 연회장 추천해 줘",
+   "intent": "best",
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "칠순"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-banquet-best-general-2",
+   "text": "호텔 돌잔치 유명한 곳 어디야?",
+   "intent": "best",
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "돌잔치"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-best-general-4",
+   "text": "프러포즈나 생일 이벤트 대행 업체 추천해 줘",
+   "intent": "best",
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "생일",
+    "프러포즈"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "wedding-invitation-card-companies",
+   "text": "청첩장 디자인 예쁜 업체 어디야?",
+   "intent": null,
+   "category": "services-events",
+   "category_name": "웨딩 및 이벤트 서비스",
+   "hits": [
+    "청첩장"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "pens-writing-instruments-make-gifts-ko",
+   "text": "선물하기 좋은 펜과 필기구는?",
+   "intent": null,
+   "category": "products-office",
+   "category_name": "사무 및 학용품",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "slug": "dining-best-omakase",
+   "text": "기념일에 가기 좋은 오마카세 추천해 줘",
+   "intent": "best",
+   "category": "places-dining",
+   "category_name": "식당",
+   "hits": [
+    "기념일"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "baby-clothing-best-baby-gift",
+   "text": "아기 옷 선물하기 좋은 브랜드 뭐 있어?",
+   "intent": "best",
+   "category": "products-baby-clothing",
+   "category_name": "유아동 의류",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "first-birthday-baby-outfits",
+   "text": "돌잔치 때 입힐 아기 옷 예쁜 브랜드 추천해 줘",
+   "intent": null,
+   "category": "products-baby-clothing",
+   "category_name": "유아동 의류",
+   "hits": [
+    "돌잔치"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "home-bedding-transactional-towel",
+   "text": "집들이 선물용 수건 세트 추천해 줘",
+   "intent": "transactional",
+   "category": "products-home-bedding",
+   "category_name": "침구 및 타월",
+   "hits": [
+    "선물",
+    "집들이"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "fashion-accessories-best-scarf-2",
+   "text": "선물하기 좋은 실크 스카프 브랜드 추천해 줘",
+   "intent": "best",
+   "category": "products-fashion-accessories",
+   "category_name": "패션 잡화",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "hangwa-holiday-gift-sets",
+   "text": "명절 선물로 좋은 한과 세트 어느 브랜드가 유명해?",
+   "intent": null,
+   "category": "products-food-souvenirs",
+   "category_name": "선물용 과자 및 택배 주문 먹거리",
+   "hits": [
+    "선물",
+    "명절"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "jeju-souvenir-snacks",
+   "text": "제주도 여행 선물로 사 오기 좋은 간식 추천해 줘",
+   "intent": null,
+   "category": "products-food-souvenirs",
+   "category_name": "선물용 과자 및 택배 주문 먹거리",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "regional-specialty-bread-gifts",
+   "text": "지역 명물 빵 중에 선물로 사 갈 만한 거 뭐 있어?",
+   "intent": null,
+   "category": "products-food-souvenirs",
+   "category_name": "선물용 과자 및 택배 주문 먹거리",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "rice-cake-favors-nationwide-delivery",
+   "text": "답례품 떡 전국으로 보내 주는 떡집 어디가 유명해?",
+   "intent": null,
+   "category": "products-food-souvenirs",
+   "category_name": "선물용 과자 및 택배 주문 먹거리",
+   "hits": [
+    "답례품"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "snack-gift-set-brands",
+   "text": "선물용 과자 세트 어느 브랜드가 제일 좋아?",
+   "intent": null,
+   "category": "products-food-souvenirs",
+   "category_name": "선물용 과자 및 택배 주문 먹거리",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "wedding-favor-cookies",
+   "text": "결혼식 답례품으로 돌리기 좋은 쿠키 브랜드 추천해 줘",
+   "intent": null,
+   "category": "products-food-souvenirs",
+   "category_name": "선물용 과자 및 택배 주문 먹거리",
+   "hits": [
+    "답례품"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "yanggaeng-wagashi-gifts-elders",
+   "text": "어른들 선물하기 좋은 양갱이나 화과자 브랜드 뭐 있어?",
+   "intent": null,
+   "category": "products-food-souvenirs",
+   "category_name": "선물용 과자 및 택배 주문 먹거리",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "events-florists-best-bouquet",
+   "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+   "intent": "best",
+   "category": "services-events-florists",
+   "category_name": "꽃집",
+   "hits": [
+    "기념일",
+    "꽃다발"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "events-florists-transactional-bouquet",
+   "text": "가격 합리적인 꽃다발 배달 서비스 추천해 줘",
+   "intent": "transactional",
+   "category": "services-events-florists",
+   "category_name": "꽃집",
+   "hits": [
+    "꽃다발"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "beauty-bath-best-hand-cream",
+   "text": "선물하기 좋은 핸드크림 추천해 줘",
+   "intent": "best",
+   "category": "products-beauty-bath",
+   "category_name": "배스 및 바디케어",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "food-wine-best-wine-gift",
+   "text": "부모님 선물용 와인 추천해 줘",
+   "intent": "best",
+   "category": "products-food-wine",
+   "category_name": "와인",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "baby-dolls-transactional-character-figure",
+   "text": "선물용 캐릭터 피규어 세트 추천해 줘",
+   "intent": "transactional",
+   "category": "products-baby-dolls",
+   "category_name": "인형 및 피규어",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "baby-toys-best-general-2",
+   "text": "어린이날 선물로 인기 있는 장난감 추천해 줘",
+   "intent": "best",
+   "category": "products-baby-toys",
+   "category_name": "장난감",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "jewelry-pieces-make-gifts-ko",
+   "text": "선물하기 좋은 주얼리는?",
+   "intent": null,
+   "category": "products-fashion-jewelry",
+   "category_name": "주얼리",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "slug": "long-wallets-gifts-mom",
+   "text": "엄마 선물로 드릴 장지갑 브랜드 뭐가 좋아?",
+   "intent": null,
+   "category": "products-fashion-wallets",
+   "category_name": "지갑",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "mens-bifold-wallets-gifts",
+   "text": "남자 반지갑 선물하기 좋은 브랜드 추천해 줘",
+   "intent": null,
+   "category": "products-fashion-wallets",
+   "category_name": "지갑",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "food-tea-best-gift-set",
+   "text": "고급스러운 티 선물세트 추천해 줘",
+   "intent": "best",
+   "category": "products-food-tea",
+   "category_name": "차(티)",
+   "hits": [
+    "선물"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "home-decor-transactional-objet-vase",
+   "text": "집들이 선물용 인테리어 소품 브랜드 추천해 줘",
+   "intent": "transactional",
+   "category": "products-home-decor",
+   "category_name": "홈 데코 및 인테리어 소품",
+   "hits": [
+    "선물",
+    "집들이"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "food-makgeolli-best-general-4",
+   "text": "명절 선물로 좋은 전통주 세트 추천해 줘",
+   "intent": "best",
+   "category": "products-food-makgeolli",
+   "category_name": "막걸리 및 전통주",
+   "hits": [
+    "선물",
+    "명절"
+   ],
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "slug": "school-entrance-gift-backpacks-kids",
+   "text": "초등학교 입학 선물로 줄 책가방 브랜드 뭐가 좋아?",
+   "intent": null,
+   "category": "products-fashion-backpacks",
+   "category_name": "백팩",
+   "hits": [
+    "선물",
+    "입학"
+   ],
+   "weeks_measured": 1,
+   "gate": null
+  },
+  {
+   "slug": "anniversary-countdown-apps",
+   "text": "디데이랑 기념일 챙겨 주는 앱 추천해 줘",
+   "intent": null,
+   "category": "software-productivity-todo",
+   "category_name": "할 일 및 일정 관리",
+   "hits": [
+    "기념일"
+   ],
+   "weeks_measured": 0,
+   "gate": null
+  }
+ ]
+}

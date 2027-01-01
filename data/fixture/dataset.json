@@ -1,0 +1,3698 @@
+{
+ "schema": 1,
+ "is_fixture": true,
+ "index": "ko",
+ "week_start": "2026-12-27",
+ "methodology_version": "v7.3",
+ "generated_at": "fixture",
+ "site": {
+  "name": "GenRank.com",
+  "home": "https://www.genrank.com/ko-kr",
+  "api": "https://www.genrank.com/api/v2",
+  "category": "https://www.genrank.com/ko-kr/c/{key}",
+  "question": "https://www.genrank.com/ko-kr/q/{slug}",
+  "entity": "https://www.genrank.com/ko-kr/e/{slug}",
+  "data_license": "https://www.genrank.com/terms#data-license"
+ },
+ "surfaces": [
+  {
+   "model_id": "fixture/gpt",
+   "name": "ChatGPT",
+   "provider": "OpenAI",
+   "weight": 0.2
+  },
+  {
+   "model_id": "fixture/claude",
+   "name": "Claude",
+   "provider": "Anthropic",
+   "weight": 0.2
+  },
+  {
+   "model_id": "fixture/gemini",
+   "name": "Gemini",
+   "provider": "Google",
+   "weight": 0.2
+  },
+  {
+   "model_id": "fixture/naver-briefing",
+   "name": "네이버 AI 브리핑",
+   "provider": "NAVER",
+   "weight": 0.15
+  },
+  {
+   "model_id": "fixture/naver-tab",
+   "name": "네이버 AI탭",
+   "provider": "NAVER",
+   "weight": 0.15
+  },
+  {
+   "model_id": "fixture/google-aio",
+   "name": "구글 AI 개요",
+   "provider": "Google",
+   "weight": 0.1
+  }
+ ],
+ "relations": [
+  {
+   "key": "parents",
+   "label": "부모님",
+   "call": "어머니",
+   "question_slugs": [
+    "fixture-parents-gift"
+   ],
+   "fallback": null
+  },
+  {
+   "key": "partner",
+   "label": "배우자·연인",
+   "call": "여보",
+   "question_slugs": [
+    "fixture-anniversary-gift"
+   ],
+   "fallback": null
+  },
+  {
+   "key": "friend",
+   "label": "친구",
+   "call": "친구",
+   "question_slugs": [
+    "fixture-friend-birthday"
+   ],
+   "fallback": null
+  },
+  {
+   "key": "child",
+   "label": "아이",
+   "call": "우리 아이",
+   "question_slugs": [
+    "fixture-child-birthday"
+   ],
+   "fallback": null
+  },
+  {
+   "key": "colleague",
+   "label": "동료·선생님",
+   "call": "선생님",
+   "question_slugs": [
+    "fixture-teacher-gift"
+   ],
+   "fallback": null
+  },
+  {
+   "key": "any",
+   "label": "누구에게나",
+   "call": "소중한 사람",
+   "question_slugs": [
+    "fixture-parents-gift"
+   ],
+   "fallback": null
+  }
+ ],
+ "questions": {
+  "fixture-parents-gift": {
+   "slug": "fixture-parents-gift",
+   "text": "부모님 선물로 인기 있는 브랜드 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "intent_label": "추천",
+   "topic": "선물",
+   "categories": [
+    "fixture-gift-sets",
+    "fixture-redginseng"
+   ],
+   "week_start": "2026-12-27",
+   "methodology_version": "v7.3",
+   "surfaces": [
+    {
+     "model_id": "fixture/gpt",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-13",
+       "slug": "fixture-cheongsol-hangwa",
+       "name": "청솔한과",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-parents-gift/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-parents-gift/1"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 3",
+       "url": "https://blog.example.com/fixture-parents-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/claude",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-04",
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 1",
+       "url": "https://news.example.org/fixture-parents-gift/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/gemini",
+     "name": "Gemini",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-13",
+       "slug": "fixture-cheongsol-hangwa",
+       "name": "청솔한과",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-01",
+       "slug": "fixture-dadam-bojagi",
+       "name": "다담보자기",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-parents-gift/0"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 2",
+       "url": "https://news.example.org/fixture-parents-gift/1"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 3",
+       "url": "https://cafe.example.net/fixture-parents-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-05",
+       "slug": "fixture-gaon-gallery",
+       "name": "가온갤러리",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-parents-gift/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-parents-gift/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-tab",
+     "name": "네이버 AI탭",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-parents-gift/0"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 2",
+       "url": "https://shop.example.com/fixture-parents-gift/1"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 3",
+       "url": "https://shop.example.com/fixture-parents-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/google-aio",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-04",
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-13",
+       "slug": "fixture-cheongsol-hangwa",
+       "name": "청솔한과",
+       "rank": 3
+      },
+      {
+       "id": "fixture-id-01",
+       "slug": "fixture-dadam-bojagi",
+       "name": "다담보자기",
+       "rank": 4
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-parents-gift/0"
+      }
+     ]
+    }
+   ],
+   "tally": [
+    {
+     "id": "fixture-id-00",
+     "slug": "fixture-jeongdam-redginseng",
+     "name": "정담홍삼",
+     "surface_count": 6,
+     "named_count": 6,
+     "mean_rank": 1.2,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/naver-tab": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/naver-briefing": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "surface_count": 4,
+     "named_count": 4,
+     "mean_rank": 2.0,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/naver-briefing": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/claude": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/naver-tab": [
+       1,
+       2,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-13",
+     "slug": "fixture-cheongsol-hangwa",
+     "name": "청솔한과",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.3,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/gemini": [
+       2,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       2,
+       2,
+       3
+      ],
+      "fixture/google-aio": [
+       2,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-04",
+     "slug": "fixture-solsup-therapy",
+     "name": "솔숲테라피",
+     "surface_count": 2,
+     "named_count": 2,
+     "mean_rank": 2.5,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/claude": [
+       2,
+       3
+      ],
+      "fixture/google-aio": [
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-01",
+     "slug": "fixture-dadam-bojagi",
+     "name": "다담보자기",
+     "surface_count": 2,
+     "named_count": 2,
+     "mean_rank": 3.5,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/gemini": [
+       3,
+       4
+      ],
+      "fixture/google-aio": [
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-05",
+     "slug": "fixture-gaon-gallery",
+     "name": "가온갤러리",
+     "surface_count": 1,
+     "named_count": 1,
+     "mean_rank": 3.0,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/naver-briefing": [
+       3
+      ]
+     }
+    }
+   ],
+   "cited_domains": [
+    {
+     "domain": "cafe.example.net",
+     "answers": 4,
+     "type": "커뮤니티"
+    },
+    {
+     "domain": "blog.example.com",
+     "answers": 3,
+     "type": "포털"
+    },
+    {
+     "domain": "shop.example.com",
+     "answers": 3,
+     "type": "쇼핑몰"
+    },
+    {
+     "domain": "news.example.org",
+     "answers": 2,
+     "type": "언론"
+    }
+   ],
+   "answers_total": 6,
+   "answers_ok": 6,
+   "insight": {
+    "total_brands": 6,
+    "surfaces_total": 6,
+    "all_surfaces": 1,
+    "majority": 2,
+    "single_surface": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-mother-birthday": {
+   "slug": "fixture-mother-birthday",
+   "text": "어머니 생신 선물 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "intent_label": "추천",
+   "topic": "선물",
+   "categories": [
+    "fixture-gift-sets",
+    "fixture-flower"
+   ],
+   "week_start": "2026-12-27",
+   "methodology_version": "v7.3",
+   "surfaces": [
+    {
+     "model_id": "fixture/gpt",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-06",
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-mother-birthday/0"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 2",
+       "url": "https://blog.example.com/fixture-mother-birthday/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/claude",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-01",
+       "slug": "fixture-dadam-bojagi",
+       "name": "다담보자기",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-06",
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-mother-birthday/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-mother-birthday/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/gemini",
+     "name": "Gemini",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-06",
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-04",
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-mother-birthday/0"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 2",
+       "url": "https://blog.example.com/fixture-mother-birthday/1"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 3",
+       "url": "https://blog.example.com/fixture-mother-birthday/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-05",
+       "slug": "fixture-gaon-gallery",
+       "name": "가온갤러리",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-mother-birthday/0"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 2",
+       "url": "https://news.example.org/fixture-mother-birthday/1"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 3",
+       "url": "https://shop.example.com/fixture-mother-birthday/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-tab",
+     "name": "네이버 AI탭",
+     "provider": "NAVER",
+     "status": "empty",
+     "named": [],
+     "citations": []
+    },
+    {
+     "model_id": "fixture/google-aio",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "status": "failed",
+     "named": [],
+     "citations": []
+    }
+   ],
+   "tally": [
+    {
+     "id": "fixture-id-00",
+     "slug": "fixture-jeongdam-redginseng",
+     "name": "정담홍삼",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 1.3,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/naver-briefing": [
+       1,
+       1,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.0,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/gemini": [
+       1,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       3
+      ],
+      "fixture/naver-briefing": [
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-06",
+     "slug": "fixture-onsaemiro-flower",
+     "name": "온새미로꽃집",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.0,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/gemini": [
+       1,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       3
+      ],
+      "fixture/claude": [
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-01",
+     "slug": "fixture-dadam-bojagi",
+     "name": "다담보자기",
+     "surface_count": 1,
+     "named_count": 1,
+     "mean_rank": 2.0,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/claude": [
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-05",
+     "slug": "fixture-gaon-gallery",
+     "name": "가온갤러리",
+     "surface_count": 1,
+     "named_count": 1,
+     "mean_rank": 3.0,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/naver-briefing": [
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-04",
+     "slug": "fixture-solsup-therapy",
+     "name": "솔숲테라피",
+     "surface_count": 1,
+     "named_count": 1,
+     "mean_rank": 3.0,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/gemini": [
+       3
+      ]
+     }
+    }
+   ],
+   "cited_domains": [
+    {
+     "domain": "shop.example.com",
+     "answers": 3,
+     "type": "쇼핑몰"
+    },
+    {
+     "domain": "blog.example.com",
+     "answers": 2,
+     "type": "포털"
+    },
+    {
+     "domain": "guide.example.kr",
+     "answers": 2,
+     "type": "그 외"
+    },
+    {
+     "domain": "cafe.example.net",
+     "answers": 1,
+     "type": "커뮤니티"
+    },
+    {
+     "domain": "news.example.org",
+     "answers": 1,
+     "type": "언론"
+    }
+   ],
+   "answers_total": 6,
+   "answers_ok": 4,
+   "insight": {
+    "total_brands": 6,
+    "surfaces_total": 6,
+    "all_surfaces": 0,
+    "majority": 0,
+    "single_surface": 3
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-anniversary-gift": {
+   "slug": "fixture-anniversary-gift",
+   "text": "결혼기념일 선물 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "intent_label": "추천",
+   "topic": "선물",
+   "categories": [
+    "fixture-gift-sets",
+    "fixture-jewelry"
+   ],
+   "week_start": "2026-12-27",
+   "methodology_version": "v7.3",
+   "surfaces": [
+    {
+     "model_id": "fixture/gpt",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-07",
+       "slug": "fixture-goldentime-watch",
+       "name": "골든타임워치",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-09",
+       "slug": "fixture-chambit-wine",
+       "name": "참빛와인",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-anniversary-gift/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/claude",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-07",
+       "slug": "fixture-goldentime-watch",
+       "name": "골든타임워치",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-anniversary-gift/0"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 2",
+       "url": "https://shop.example.com/fixture-anniversary-gift/1"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 3",
+       "url": "https://shop.example.com/fixture-anniversary-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/gemini",
+     "name": "Gemini",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-09",
+       "slug": "fixture-chambit-wine",
+       "name": "참빛와인",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-07",
+       "slug": "fixture-goldentime-watch",
+       "name": "골든타임워치",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-06",
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-anniversary-gift/0"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-anniversary-gift/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-07",
+       "slug": "fixture-goldentime-watch",
+       "name": "골든타임워치",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-09",
+       "slug": "fixture-chambit-wine",
+       "name": "참빛와인",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-anniversary-gift/0"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 2",
+       "url": "https://news.example.org/fixture-anniversary-gift/1"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 3",
+       "url": "https://shop.example.com/fixture-anniversary-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-tab",
+     "name": "네이버 AI탭",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-07",
+       "slug": "fixture-goldentime-watch",
+       "name": "골든타임워치",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-anniversary-gift/0"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 2",
+       "url": "https://news.example.org/fixture-anniversary-gift/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-anniversary-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/google-aio",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-07",
+       "slug": "fixture-goldentime-watch",
+       "name": "골든타임워치",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-09",
+       "slug": "fixture-chambit-wine",
+       "name": "참빛와인",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-anniversary-gift/0"
+      }
+     ]
+    }
+   ],
+   "tally": [
+    {
+     "id": "fixture-id-07",
+     "slug": "fixture-goldentime-watch",
+     "name": "골든타임워치",
+     "surface_count": 6,
+     "named_count": 6,
+     "mean_rank": 1.3,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-tab": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-briefing": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-09",
+     "slug": "fixture-chambit-wine",
+     "name": "참빛와인",
+     "surface_count": 4,
+     "named_count": 4,
+     "mean_rank": 2.0,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/gemini": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/google-aio": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/naver-briefing": [
+       1,
+       2,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-08",
+     "slug": "fixture-bamgoyang-candle",
+     "name": "밤고양이양초",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.0,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/gpt": [
+       1,
+       2,
+       3
+      ],
+      "fixture/claude": [
+       1,
+       2,
+       3
+      ],
+      "fixture/naver-tab": [
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "surface_count": 2,
+     "named_count": 2,
+     "mean_rank": 2.5,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/claude": [
+       2,
+       3
+      ],
+      "fixture/naver-briefing": [
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-06",
+     "slug": "fixture-onsaemiro-flower",
+     "name": "온새미로꽃집",
+     "surface_count": 1,
+     "named_count": 1,
+     "mean_rank": 3.0,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/gemini": [
+       3
+      ]
+     }
+    }
+   ],
+   "cited_domains": [
+    {
+     "domain": "guide.example.kr",
+     "answers": 4,
+     "type": "그 외"
+    },
+    {
+     "domain": "cafe.example.net",
+     "answers": 2,
+     "type": "커뮤니티"
+    },
+    {
+     "domain": "news.example.org",
+     "answers": 2,
+     "type": "언론"
+    },
+    {
+     "domain": "shop.example.com",
+     "answers": 2,
+     "type": "쇼핑몰"
+    },
+    {
+     "domain": "blog.example.com",
+     "answers": 1,
+     "type": "포털"
+    }
+   ],
+   "answers_total": 6,
+   "answers_ok": 6,
+   "insight": {
+    "total_brands": 5,
+    "surfaces_total": 6,
+    "all_surfaces": 1,
+    "majority": 2,
+    "single_surface": 1
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-friend-birthday": {
+   "slug": "fixture-friend-birthday",
+   "text": "친구 생일 선물 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "intent_label": "추천",
+   "topic": "선물",
+   "categories": [
+    "fixture-gift-sets",
+    "fixture-candle"
+   ],
+   "week_start": "2026-12-27",
+   "methodology_version": "v7.3",
+   "surfaces": [
+    {
+     "model_id": "fixture/gpt",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-friend-birthday/0"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 2",
+       "url": "https://news.example.org/fixture-friend-birthday/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/claude",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-12",
+       "slug": "fixture-jongisae-craft",
+       "name": "종이새공방",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 1",
+       "url": "https://news.example.org/fixture-friend-birthday/0"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-friend-birthday/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/gemini",
+     "name": "Gemini",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-14",
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-friend-birthday/0"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 2",
+       "url": "https://shop.example.com/fixture-friend-birthday/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-friend-birthday/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 1",
+       "url": "https://news.example.org/fixture-friend-birthday/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-tab",
+     "name": "네이버 AI탭",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-12",
+       "slug": "fixture-jongisae-craft",
+       "name": "종이새공방",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-friend-birthday/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/google-aio",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-14",
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-friend-birthday/0"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-friend-birthday/1"
+      }
+     ]
+    }
+   ],
+   "tally": [
+    {
+     "id": "fixture-id-08",
+     "slug": "fixture-bamgoyang-candle",
+     "name": "밤고양이양초",
+     "surface_count": 6,
+     "named_count": 6,
+     "mean_rank": 1.3,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-tab": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-briefing": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-03",
+     "slug": "fixture-maeum-postcard",
+     "name": "마음엽서",
+     "surface_count": 4,
+     "named_count": 4,
+     "mean_rank": 1.8,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/gemini": [
+       1,
+       2,
+       2,
+       2
+      ],
+      "fixture/google-aio": [
+       1,
+       2,
+       2,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       2,
+       2
+      ],
+      "fixture/naver-briefing": [
+       1,
+       2,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.3,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/gpt": [
+       1,
+       3,
+       3
+      ],
+      "fixture/claude": [
+       1,
+       3,
+       3
+      ],
+      "fixture/naver-tab": [
+       1,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-12",
+     "slug": "fixture-jongisae-craft",
+     "name": "종이새공방",
+     "surface_count": 2,
+     "named_count": 2,
+     "mean_rank": 2.5,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/claude": [
+       2,
+       3
+      ],
+      "fixture/naver-tab": [
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-14",
+     "slug": "fixture-nalgae-bookshop",
+     "name": "날개책방",
+     "surface_count": 2,
+     "named_count": 2,
+     "mean_rank": 3.0,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/gemini": [
+       3,
+       3
+      ],
+      "fixture/google-aio": [
+       3,
+       3
+      ]
+     }
+    }
+   ],
+   "cited_domains": [
+    {
+     "domain": "guide.example.kr",
+     "answers": 3,
+     "type": "그 외"
+    },
+    {
+     "domain": "news.example.org",
+     "answers": 3,
+     "type": "언론"
+    },
+    {
+     "domain": "shop.example.com",
+     "answers": 3,
+     "type": "쇼핑몰"
+    },
+    {
+     "domain": "blog.example.com",
+     "answers": 1,
+     "type": "포털"
+    }
+   ],
+   "answers_total": 6,
+   "answers_ok": 6,
+   "insight": {
+    "total_brands": 5,
+    "surfaces_total": 6,
+    "all_surfaces": 1,
+    "majority": 2,
+    "single_surface": 0
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-child-birthday": {
+   "slug": "fixture-child-birthday",
+   "text": "아이 생일 선물 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "intent_label": "추천",
+   "topic": "선물",
+   "categories": [
+    "fixture-toys",
+    "fixture-gift-sets"
+   ],
+   "week_start": "2026-12-27",
+   "methodology_version": "v7.3",
+   "surfaces": [
+    {
+     "model_id": "fixture/gpt",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-11",
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-14",
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-10",
+       "slug": "fixture-byeolhaneul-scope",
+       "name": "별하늘천체망원경",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 1",
+       "url": "https://news.example.org/fixture-child-birthday/0"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 2",
+       "url": "https://shop.example.com/fixture-child-birthday/1"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 3",
+       "url": "https://news.example.org/fixture-child-birthday/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/claude",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-11",
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-12",
+       "slug": "fixture-jongisae-craft",
+       "name": "종이새공방",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-14",
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-child-birthday/0"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 2",
+       "url": "https://blog.example.com/fixture-child-birthday/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-child-birthday/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/gemini",
+     "name": "Gemini",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-11",
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-10",
+       "slug": "fixture-byeolhaneul-scope",
+       "name": "별하늘천체망원경",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-child-birthday/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-14",
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-11",
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-12",
+       "slug": "fixture-jongisae-craft",
+       "name": "종이새공방",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-child-birthday/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-tab",
+     "name": "네이버 AI탭",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-11",
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-10",
+       "slug": "fixture-byeolhaneul-scope",
+       "name": "별하늘천체망원경",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-child-birthday/0"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-child-birthday/1"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 3",
+       "url": "https://shop.example.com/fixture-child-birthday/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/google-aio",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-11",
+       "slug": "fixture-aisom-play",
+       "name": "아이손놀이",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-14",
+       "slug": "fixture-nalgae-bookshop",
+       "name": "날개책방",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-child-birthday/0"
+      }
+     ]
+    }
+   ],
+   "tally": [
+    {
+     "id": "fixture-id-11",
+     "slug": "fixture-aisom-play",
+     "name": "아이손놀이",
+     "surface_count": 6,
+     "named_count": 6,
+     "mean_rank": 1.2,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/naver-tab": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/naver-briefing": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-14",
+     "slug": "fixture-nalgae-bookshop",
+     "name": "날개책방",
+     "surface_count": 4,
+     "named_count": 4,
+     "mean_rank": 2.0,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/naver-briefing": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/google-aio": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "fixture/claude": [
+       1,
+       2,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-10",
+     "slug": "fixture-byeolhaneul-scope",
+     "name": "별하늘천체망원경",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.3,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/gemini": [
+       2,
+       2,
+       3
+      ],
+      "fixture/gpt": [
+       2,
+       2,
+       3
+      ],
+      "fixture/naver-tab": [
+       2,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-12",
+     "slug": "fixture-jongisae-craft",
+     "name": "종이새공방",
+     "surface_count": 2,
+     "named_count": 2,
+     "mean_rank": 2.5,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/claude": [
+       2,
+       3
+      ],
+      "fixture/naver-briefing": [
+       2,
+       3
+      ]
+     }
+    }
+   ],
+   "cited_domains": [
+    {
+     "domain": "shop.example.com",
+     "answers": 3,
+     "type": "쇼핑몰"
+    },
+    {
+     "domain": "blog.example.com",
+     "answers": 2,
+     "type": "포털"
+    },
+    {
+     "domain": "guide.example.kr",
+     "answers": 2,
+     "type": "그 외"
+    },
+    {
+     "domain": "cafe.example.net",
+     "answers": 1,
+     "type": "커뮤니티"
+    },
+    {
+     "domain": "news.example.org",
+     "answers": 1,
+     "type": "언론"
+    }
+   ],
+   "answers_total": 6,
+   "answers_ok": 6,
+   "insight": {
+    "total_brands": 4,
+    "surfaces_total": 6,
+    "all_surfaces": 1,
+    "majority": 2,
+    "single_surface": 0
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-teacher-gift": {
+   "slug": "fixture-teacher-gift",
+   "text": "선생님께 드릴 감사 선물 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "intent_label": "추천",
+   "topic": "선물",
+   "categories": [
+    "fixture-gift-sets",
+    "fixture-stationery"
+   ],
+   "week_start": "2026-12-27",
+   "methodology_version": "v7.3",
+   "surfaces": [
+    {
+     "model_id": "fixture/gpt",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-06",
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-teacher-gift/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-teacher-gift/1"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 3",
+       "url": "https://cafe.example.net/fixture-teacher-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/claude",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-13",
+       "slug": "fixture-cheongsol-hangwa",
+       "name": "청솔한과",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-teacher-gift/0"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 2",
+       "url": "https://guide.example.kr/fixture-teacher-gift/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/gemini",
+     "name": "Gemini",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-teacher-gift/0"
+      },
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 2",
+       "url": "https://shop.example.com/fixture-teacher-gift/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-teacher-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-06",
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-teacher-gift/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-teacher-gift/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-tab",
+     "name": "네이버 AI탭",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-13",
+       "slug": "fixture-cheongsol-hangwa",
+       "name": "청솔한과",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-teacher-gift/0"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 2",
+       "url": "https://news.example.org/fixture-teacher-gift/1"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/google-aio",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-06",
+       "slug": "fixture-onsaemiro-flower",
+       "name": "온새미로꽃집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-teacher-gift/0"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 2",
+       "url": "https://news.example.org/fixture-teacher-gift/1"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 3",
+       "url": "https://blog.example.com/fixture-teacher-gift/2"
+      }
+     ]
+    }
+   ],
+   "tally": [
+    {
+     "id": "fixture-id-03",
+     "slug": "fixture-maeum-postcard",
+     "name": "마음엽서",
+     "surface_count": 5,
+     "named_count": 5,
+     "mean_rank": 1.4,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-briefing": [
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       1,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "surface_count": 5,
+     "named_count": 5,
+     "mean_rank": 1.6,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       1,
+       2,
+       2,
+       2
+      ],
+      "fixture/naver-tab": [
+       1,
+       1,
+       2,
+       2,
+       2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       2,
+       2,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       2,
+       2,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       2,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-06",
+     "slug": "fixture-onsaemiro-flower",
+     "name": "온새미로꽃집",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.3,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       3,
+       3
+      ],
+      "fixture/gpt": [
+       1,
+       3,
+       3
+      ],
+      "fixture/naver-briefing": [
+       1,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-13",
+     "slug": "fixture-cheongsol-hangwa",
+     "name": "청솔한과",
+     "surface_count": 2,
+     "named_count": 2,
+     "mean_rank": 2.5,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/claude": [
+       2,
+       3
+      ],
+      "fixture/naver-tab": [
+       2,
+       3
+      ]
+     }
+    }
+   ],
+   "cited_domains": [
+    {
+     "domain": "blog.example.com",
+     "answers": 4,
+     "type": "포털"
+    },
+    {
+     "domain": "cafe.example.net",
+     "answers": 4,
+     "type": "커뮤니티"
+    },
+    {
+     "domain": "guide.example.kr",
+     "answers": 2,
+     "type": "그 외"
+    },
+    {
+     "domain": "news.example.org",
+     "answers": 2,
+     "type": "언론"
+    },
+    {
+     "domain": "shop.example.com",
+     "answers": 2,
+     "type": "쇼핑몰"
+    }
+   ],
+   "answers_total": 6,
+   "answers_ok": 6,
+   "insight": {
+    "total_brands": 4,
+    "surfaces_total": 6,
+    "all_surfaces": 0,
+    "majority": 2,
+    "single_surface": 0
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-popular-gift": {
+   "slug": "fixture-popular-gift",
+   "text": "요즘 인기 있는 선물 추천해 줘",
+   "status": "active",
+   "intent": "best",
+   "intent_label": "추천",
+   "topic": "선물",
+   "categories": [
+    "fixture-gift-sets"
+   ],
+   "week_start": "2026-12-27",
+   "methodology_version": "v7.3",
+   "surfaces": [
+    {
+     "model_id": "fixture/gpt",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-04",
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 1",
+       "url": "https://blog.example.com/fixture-popular-gift/0"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 2",
+       "url": "https://blog.example.com/fixture-popular-gift/1"
+      },
+      {
+       "domain": "blog.example.com",
+       "type": "포털",
+       "title": "샘플 인용 3",
+       "url": "https://blog.example.com/fixture-popular-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/claude",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-03",
+       "slug": "fixture-maeum-postcard",
+       "name": "마음엽서",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-popular-gift/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/gemini",
+     "name": "Gemini",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-04",
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "shop.example.com",
+       "type": "쇼핑몰",
+       "title": "샘플 인용 1",
+       "url": "https://shop.example.com/fixture-popular-gift/0"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-01",
+       "slug": "fixture-dadam-bojagi",
+       "name": "다담보자기",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 1",
+       "url": "https://guide.example.kr/fixture-popular-gift/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-popular-gift/1"
+      },
+      {
+       "domain": "guide.example.kr",
+       "type": "그 외",
+       "title": "샘플 인용 3",
+       "url": "https://guide.example.kr/fixture-popular-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/naver-tab",
+     "name": "네이버 AI탭",
+     "provider": "NAVER",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-04",
+       "slug": "fixture-solsup-therapy",
+       "name": "솔숲테라피",
+       "rank": 2
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-popular-gift/0"
+      },
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 2",
+       "url": "https://cafe.example.net/fixture-popular-gift/1"
+      },
+      {
+       "domain": "news.example.org",
+       "type": "언론",
+       "title": "샘플 인용 3",
+       "url": "https://news.example.org/fixture-popular-gift/2"
+      }
+     ]
+    },
+    {
+     "model_id": "fixture/google-aio",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "status": "ok",
+     "named": [
+      {
+       "id": "fixture-id-00",
+       "slug": "fixture-jeongdam-redginseng",
+       "name": "정담홍삼",
+       "rank": 1
+      },
+      {
+       "id": "fixture-id-08",
+       "slug": "fixture-bamgoyang-candle",
+       "name": "밤고양이양초",
+       "rank": 2
+      },
+      {
+       "id": "fixture-id-02",
+       "slug": "fixture-dalbit-teahouse",
+       "name": "달빛찻집",
+       "rank": 3
+      }
+     ],
+     "citations": [
+      {
+       "domain": "cafe.example.net",
+       "type": "커뮤니티",
+       "title": "샘플 인용 1",
+       "url": "https://cafe.example.net/fixture-popular-gift/0"
+      }
+     ]
+    }
+   ],
+   "tally": [
+    {
+     "id": "fixture-id-00",
+     "slug": "fixture-jeongdam-redginseng",
+     "name": "정담홍삼",
+     "surface_count": 6,
+     "named_count": 6,
+     "mean_rank": 1.3,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-tab": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-briefing": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gemini": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "fixture/claude": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-04",
+     "slug": "fixture-solsup-therapy",
+     "name": "솔숲테라피",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 1.7,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/gemini": [
+       1,
+       2,
+       2
+      ],
+      "fixture/gpt": [
+       1,
+       2,
+       2
+      ],
+      "fixture/naver-tab": [
+       1,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.0,
+     "best_rank": 1,
+     "by_surface": {
+      "fixture/google-aio": [
+       1,
+       2,
+       3
+      ],
+      "fixture/claude": [
+       1,
+       2,
+       3
+      ],
+      "fixture/naver-briefing": [
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-08",
+     "slug": "fixture-bamgoyang-candle",
+     "name": "밤고양이양초",
+     "surface_count": 3,
+     "named_count": 3,
+     "mean_rank": 2.7,
+     "best_rank": 2,
+     "by_surface": {
+      "fixture/gemini": [
+       2,
+       3,
+       3
+      ],
+      "fixture/gpt": [
+       2,
+       3,
+       3
+      ],
+      "fixture/google-aio": [
+       2,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-01",
+     "slug": "fixture-dadam-bojagi",
+     "name": "다담보자기",
+     "surface_count": 1,
+     "named_count": 1,
+     "mean_rank": 3.0,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/naver-briefing": [
+       3
+      ]
+     }
+    },
+    {
+     "id": "fixture-id-03",
+     "slug": "fixture-maeum-postcard",
+     "name": "마음엽서",
+     "surface_count": 1,
+     "named_count": 1,
+     "mean_rank": 3.0,
+     "best_rank": 3,
+     "by_surface": {
+      "fixture/claude": [
+       3
+      ]
+     }
+    }
+   ],
+   "cited_domains": [
+    {
+     "domain": "cafe.example.net",
+     "answers": 4,
+     "type": "커뮤니티"
+    },
+    {
+     "domain": "blog.example.com",
+     "answers": 1,
+     "type": "포털"
+    },
+    {
+     "domain": "guide.example.kr",
+     "answers": 1,
+     "type": "그 외"
+    },
+    {
+     "domain": "news.example.org",
+     "answers": 1,
+     "type": "언론"
+    },
+    {
+     "domain": "shop.example.com",
+     "answers": 1,
+     "type": "쇼핑몰"
+    }
+   ],
+   "answers_total": 6,
+   "answers_ok": 6,
+   "insight": {
+    "total_brands": 6,
+    "surfaces_total": 6,
+    "all_surfaces": 1,
+    "majority": 1,
+    "single_surface": 2
+   },
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  }
+ },
+ "categories": {
+  "fixture-gift-sets": {
+   "key": "fixture-gift-sets",
+   "name_ko": "선물 세트",
+   "level": 2,
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "v7.3",
+   "total": 52,
+   "top": [
+    {
+     "id": "fixture-id-00",
+     "slug": "fixture-jeongdam-redginseng",
+     "name": "정담홍삼",
+     "rank": 1,
+     "score": 90.0,
+     "previous_rank": 2
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "rank": 2,
+     "score": 73.7,
+     "previous_rank": 2
+    },
+    {
+     "id": "fixture-id-01",
+     "slug": "fixture-dadam-bojagi",
+     "name": "다담보자기",
+     "rank": 3,
+     "score": 59.4,
+     "previous_rank": 3
+    },
+    {
+     "id": "fixture-id-13",
+     "slug": "fixture-cheongsol-hangwa",
+     "name": "청솔한과",
+     "rank": 4,
+     "score": 47.1,
+     "previous_rank": 4
+    },
+    {
+     "id": "fixture-id-08",
+     "slug": "fixture-bamgoyang-candle",
+     "name": "밤고양이양초",
+     "rank": 5,
+     "score": 36.8,
+     "previous_rank": 5
+    },
+    {
+     "id": "fixture-id-05",
+     "slug": "fixture-gaon-gallery",
+     "name": "가온갤러리",
+     "rank": 6,
+     "score": 28.5,
+     "previous_rank": 6
+    }
+   ],
+   "question_slugs": [
+    "fixture-parents-gift",
+    "fixture-mother-birthday",
+    "fixture-anniversary-gift",
+    "fixture-friend-birthday",
+    "fixture-child-birthday",
+    "fixture-teacher-gift",
+    "fixture-popular-gift"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-redginseng": {
+   "key": "fixture-redginseng",
+   "name_ko": "홍삼",
+   "level": 2,
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "v7.3",
+   "total": 31,
+   "top": [
+    {
+     "id": "fixture-id-00",
+     "slug": "fixture-jeongdam-redginseng",
+     "name": "정담홍삼",
+     "rank": 1,
+     "score": 90.0,
+     "previous_rank": 1
+    },
+    {
+     "id": "fixture-id-13",
+     "slug": "fixture-cheongsol-hangwa",
+     "name": "청솔한과",
+     "rank": 2,
+     "score": 73.7,
+     "previous_rank": 2
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "rank": 3,
+     "score": 59.4,
+     "previous_rank": 3
+    }
+   ],
+   "question_slugs": [
+    "fixture-parents-gift"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-flower": {
+   "key": "fixture-flower",
+   "name_ko": "꽃",
+   "level": 2,
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "v7.3",
+   "total": 44,
+   "top": [
+    {
+     "id": "fixture-id-06",
+     "slug": "fixture-onsaemiro-flower",
+     "name": "온새미로꽃집",
+     "rank": 1,
+     "score": 90.0,
+     "previous_rank": 1
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "rank": 2,
+     "score": 73.7,
+     "previous_rank": 2
+    }
+   ],
+   "question_slugs": [
+    "fixture-mother-birthday"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-candle": {
+   "key": "fixture-candle",
+   "name_ko": "캔들",
+   "level": 2,
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "v7.3",
+   "total": 28,
+   "top": [
+    {
+     "id": "fixture-id-08",
+     "slug": "fixture-bamgoyang-candle",
+     "name": "밤고양이양초",
+     "rank": 1,
+     "score": 90.0,
+     "previous_rank": 1
+    },
+    {
+     "id": "fixture-id-03",
+     "slug": "fixture-maeum-postcard",
+     "name": "마음엽서",
+     "rank": 2,
+     "score": 73.7,
+     "previous_rank": 2
+    },
+    {
+     "id": "fixture-id-00",
+     "slug": "fixture-jeongdam-redginseng",
+     "name": "정담홍삼",
+     "rank": 3,
+     "score": 59.4,
+     "previous_rank": 3
+    }
+   ],
+   "question_slugs": [
+    "fixture-friend-birthday"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-toys": {
+   "key": "fixture-toys",
+   "name_ko": "원목 장난감",
+   "level": 2,
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "v7.3",
+   "total": 37,
+   "top": [
+    {
+     "id": "fixture-id-11",
+     "slug": "fixture-aisom-play",
+     "name": "아이손놀이",
+     "rank": 1,
+     "score": 90.0,
+     "previous_rank": 1
+    },
+    {
+     "id": "fixture-id-12",
+     "slug": "fixture-jongisae-craft",
+     "name": "종이새공방",
+     "rank": 2,
+     "score": 73.7,
+     "previous_rank": 2
+    },
+    {
+     "id": "fixture-id-14",
+     "slug": "fixture-nalgae-bookshop",
+     "name": "날개책방",
+     "rank": 3,
+     "score": 59.4,
+     "previous_rank": 3
+    }
+   ],
+   "question_slugs": [
+    "fixture-child-birthday"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-stationery": {
+   "key": "fixture-stationery",
+   "name_ko": "문구",
+   "level": 2,
+   "week_start": "2026-12-27",
+   "previous_week": "2026-12-20",
+   "methodology_version": "v7.3",
+   "total": 63,
+   "top": [
+    {
+     "id": "fixture-id-03",
+     "slug": "fixture-maeum-postcard",
+     "name": "마음엽서",
+     "rank": 1,
+     "score": 90.0,
+     "previous_rank": 1
+    },
+    {
+     "id": "fixture-id-12",
+     "slug": "fixture-jongisae-craft",
+     "name": "종이새공방",
+     "rank": 2,
+     "score": 73.7,
+     "previous_rank": 2
+    },
+    {
+     "id": "fixture-id-02",
+     "slug": "fixture-dalbit-teahouse",
+     "name": "달빛찻집",
+     "rank": 3,
+     "score": 59.4,
+     "previous_rank": 3
+    }
+   ],
+   "question_slugs": [
+    "fixture-teacher-gift"
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  }
+ },
+ "brands": {
+  "fixture-jeongdam-redginseng": {
+   "id": "fixture-id-00",
+   "slug": "fixture-jeongdam-redginseng",
+   "name": "정담홍삼",
+   "type": "제품",
+   "website": "https://example.com/jeongdam",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-gift-sets",
+     "name_ko": "선물 세트",
+     "rank": 1,
+     "total": 52
+    },
+    {
+     "key": "fixture-redginseng",
+     "name_ko": "홍삼",
+     "rank": 1,
+     "total": 31
+    },
+    {
+     "key": "fixture-candle",
+     "name_ko": "캔들",
+     "rank": 3,
+     "total": 28
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-dadam-bojagi": {
+   "id": "fixture-id-01",
+   "slug": "fixture-dadam-bojagi",
+   "name": "다담보자기",
+   "type": "제품",
+   "website": "https://example.com/dadam",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-gift-sets",
+     "name_ko": "선물 세트",
+     "rank": 3,
+     "total": 52
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-dalbit-teahouse": {
+   "id": "fixture-id-02",
+   "slug": "fixture-dalbit-teahouse",
+   "name": "달빛찻집",
+   "type": "제품",
+   "website": "https://example.com/dalbit",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-gift-sets",
+     "name_ko": "선물 세트",
+     "rank": 2,
+     "total": 52
+    },
+    {
+     "key": "fixture-flower",
+     "name_ko": "꽃",
+     "rank": 2,
+     "total": 44
+    },
+    {
+     "key": "fixture-redginseng",
+     "name_ko": "홍삼",
+     "rank": 3,
+     "total": 31
+    },
+    {
+     "key": "fixture-stationery",
+     "name_ko": "문구",
+     "rank": 3,
+     "total": 63
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-maeum-postcard": {
+   "id": "fixture-id-03",
+   "slug": "fixture-maeum-postcard",
+   "name": "마음엽서",
+   "type": "제품",
+   "website": "https://example.com/maeum",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-stationery",
+     "name_ko": "문구",
+     "rank": 1,
+     "total": 63
+    },
+    {
+     "key": "fixture-candle",
+     "name_ko": "캔들",
+     "rank": 2,
+     "total": 28
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-solsup-therapy": {
+   "id": "fixture-id-04",
+   "slug": "fixture-solsup-therapy",
+   "name": "솔숲테라피",
+   "type": "제품",
+   "website": "https://example.com/solsup",
+   "description": "",
+   "category_ranks": [],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-gaon-gallery": {
+   "id": "fixture-id-05",
+   "slug": "fixture-gaon-gallery",
+   "name": "가온갤러리",
+   "type": "제품",
+   "website": "https://example.com/gaon",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-gift-sets",
+     "name_ko": "선물 세트",
+     "rank": 6,
+     "total": 52
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-onsaemiro-flower": {
+   "id": "fixture-id-06",
+   "slug": "fixture-onsaemiro-flower",
+   "name": "온새미로꽃집",
+   "type": "제품",
+   "website": "https://example.com/onsaemiro",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-flower",
+     "name_ko": "꽃",
+     "rank": 1,
+     "total": 44
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-goldentime-watch": {
+   "id": "fixture-id-07",
+   "slug": "fixture-goldentime-watch",
+   "name": "골든타임워치",
+   "type": "제품",
+   "website": "https://example.com/goldentime",
+   "description": "",
+   "category_ranks": [],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-bamgoyang-candle": {
+   "id": "fixture-id-08",
+   "slug": "fixture-bamgoyang-candle",
+   "name": "밤고양이양초",
+   "type": "제품",
+   "website": "https://example.com/bamgoyang",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-candle",
+     "name_ko": "캔들",
+     "rank": 1,
+     "total": 28
+    },
+    {
+     "key": "fixture-gift-sets",
+     "name_ko": "선물 세트",
+     "rank": 5,
+     "total": 52
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-chambit-wine": {
+   "id": "fixture-id-09",
+   "slug": "fixture-chambit-wine",
+   "name": "참빛와인",
+   "type": "제품",
+   "website": "https://example.com/chambit",
+   "description": "",
+   "category_ranks": [],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-byeolhaneul-scope": {
+   "id": "fixture-id-10",
+   "slug": "fixture-byeolhaneul-scope",
+   "name": "별하늘천체망원경",
+   "type": "제품",
+   "website": "https://example.com/byeolhaneul",
+   "description": "",
+   "category_ranks": [],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-aisom-play": {
+   "id": "fixture-id-11",
+   "slug": "fixture-aisom-play",
+   "name": "아이손놀이",
+   "type": "제품",
+   "website": "https://example.com/aisom",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-toys",
+     "name_ko": "원목 장난감",
+     "rank": 1,
+     "total": 37
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-jongisae-craft": {
+   "id": "fixture-id-12",
+   "slug": "fixture-jongisae-craft",
+   "name": "종이새공방",
+   "type": "제품",
+   "website": "https://example.com/jongisae",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-toys",
+     "name_ko": "원목 장난감",
+     "rank": 2,
+     "total": 37
+    },
+    {
+     "key": "fixture-stationery",
+     "name_ko": "문구",
+     "rank": 2,
+     "total": 63
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-cheongsol-hangwa": {
+   "id": "fixture-id-13",
+   "slug": "fixture-cheongsol-hangwa",
+   "name": "청솔한과",
+   "type": "제품",
+   "website": "https://example.com/cheongsol",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-redginseng",
+     "name_ko": "홍삼",
+     "rank": 2,
+     "total": 31
+    },
+    {
+     "key": "fixture-gift-sets",
+     "name_ko": "선물 세트",
+     "rank": 4,
+     "total": 52
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-nalgae-bookshop": {
+   "id": "fixture-id-14",
+   "slug": "fixture-nalgae-bookshop",
+   "name": "날개책방",
+   "type": "제품",
+   "website": "https://example.com/nalgae",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "fixture-toys",
+     "name_ko": "원목 장난감",
+     "rank": 3,
+     "total": 37
+    }
+   ],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  },
+  "fixture-ongi-sleep": {
+   "id": "fixture-id-15",
+   "slug": "fixture-ongi-sleep",
+   "name": "온기수면",
+   "type": "제품",
+   "website": "https://example.com/ongi",
+   "description": "",
+   "category_ranks": [],
+   "co_mentions": [],
+   "genrank_url": "https://www.genrank.com/ko-kr"
+  }
+ },
+ "stats": {
+  "questions": 7,
+  "categories": 6,
+  "brands": 16,
+  "answers_total": 42,
+  "answers_ok": 40,
+  "surfaces": 6
+ }
+}

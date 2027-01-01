@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tlsql1184-cpu.github.io/chaenggim/sitemap.xml
