@@ -173,8 +173,8 @@ class GenRankClient:
     def question_results(self, slug, week=None):
         return self.get(f"/questions/{slug}/results", {"language": "ko", "week": week})
 
-    def entity_overview(self, entity_id):
-        return self.get(f"/entities/{entity_id}/overview", {"language": "ko"})
+    def entity_overview(self, entity_id, refresh=True):
+        return self.get(f"/entities/{entity_id}/overview", {"language": "ko"}, refresh=refresh)
 
 
 def _now():

@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import html
 import json
 import os
@@ -79,7 +80,14 @@ def week_label(week_start: dt.date) -> str:
 
 
 def slugify(s):
-    return re.sub(r"[^a-zA-Z0-9._-]+", "-", s).strip("-") or "page"
+    s = str(s)
+    base = re.sub(r"[^a-zA-Z0-9._-]+", "-", s).strip("-_")
+    if base == s and base:
+        return base
+    # Names that need cleaning (e.g. Korean brand slugs) would collapse to the same file name,
+    # so add a short stable hash to keep every OG image path distinct.
+    digest = hashlib.sha1(s.encode("utf-8")).hexdigest()[:8]
+    return f"{base or 'page'}-{digest}"
 
 
 # ───────────────────────────────────────────────────────────── fonts / og

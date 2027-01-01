@@ -37,7 +37,8 @@
   },
   "max_questions": 24,
   "max_categories": 8,
-  "max_entities": 18,
+  "max_entities": 80,
+  "entities_per_question": 3,
   "entity_questions_shown": 6,
   "probe_category_queries_limit": 25
 }

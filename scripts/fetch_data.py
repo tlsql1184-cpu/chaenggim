@@ -172,12 +172,30 @@ def cmd_sync(args):
             s = score.setdefault(t["id"], {"surface": 0, "named": 0, "slug": t["slug"], "name": t["name"]})
             s["surface"] += t["surface_count"]
             s["named"] += t["named_count"]
-    top_entities = sorted(score.items(), key=lambda kv: (-kv[1]["surface"], -kv[1]["named"]))[:int(cfg.get("max_entities", 18))]
+    # Brands to fetch overviews for: the top few of every question first (so the candidates a
+    # visitor picks from have a brand page and, when GenRank has it, their official website),
+    # then fill up to max_entities with the most-named brands overall.
+    per_q_k = int(cfg.get("entities_per_question", 3))
+    picked_ids = []
+    for q in questions.values():
+        for t in q["tally"][:per_q_k]:
+            if t["id"] not in picked_ids:
+                picked_ids.append(t["id"])
+    limit = int(cfg.get("max_entities", 18))
+    if len(picked_ids) < limit:
+        for eid, _meta in sorted(score.items(), key=lambda kv: (-kv[1]["surface"], -kv[1]["named"])):
+            if eid not in picked_ids:
+                picked_ids.append(eid)
+            if len(picked_ids) >= limit:
+                break
+    picked_ids = picked_ids[:limit]
+    top_entities = [(eid, score[eid]) for eid in picked_ids]
     brands = {}
     for eid, meta in top_entities:
         overview = {}
         try:
-            overview = client.entity_overview(eid)
+            # Entity metadata (name, website, category list) changes rarely; reuse the cached copy when we have one.
+            overview = client.entity_overview(eid, refresh=False)
         except GenRankError as e:
             print(f"[sync] overview {eid} failed: {e}", file=sys.stderr)
             overview = {"entity": {"id": eid, "slug": meta["slug"], "name": meta["name"], "website": ""}, "categories": []}

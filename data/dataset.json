@@ -4,7 +4,7 @@
  "index": "ko",
  "week_start": "2026-12-27",
  "methodology_version": "7.3",
- "generated_at": "2027-01-01T04:40:42Z",
+ "generated_at": "2027-01-01T04:57:23Z",
  "site": {
   "name": "GenRank.com",
   "home": "https://www.genrank.com/ko-kr",
@@ -746,7 +746,7 @@
      "mean_rank": 10.2,
      "best_rank": 4,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        4,
        10,
        13,
@@ -758,13 +758,13 @@
        13,
        14
       ],
-      "google/gemini-3.5-flash-lite": [
+      "openai/gpt-6-luna": [
        4,
        10,
        13,
        14
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        4,
        10,
        13,
@@ -781,17 +781,17 @@
      "mean_rank": 11.7,
      "best_rank": 11,
      "by_surface": {
-      "serpapi/google-ai-overview": [
-       11,
-       11,
-       13
-      ],
       "google/gemini-3.5-flash-lite": [
        11,
        11,
        13
       ],
       "openai/gpt-6-luna": [
+       11,
+       11,
+       13
+      ],
+      "serpapi/google-ai-overview": [
        11,
        11,
        13
@@ -826,11 +826,11 @@
      "mean_rank": 13.5,
      "best_rank": 12,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        12,
        15
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        12,
        15
       ]
@@ -845,11 +845,11 @@
      "mean_rank": 16.0,
      "best_rank": 15,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        15,
        17
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        15,
        17
       ]
@@ -864,11 +864,11 @@
      "mean_rank": 17.5,
      "best_rank": 17,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        17,
        18
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        17,
        18
       ]
@@ -883,11 +883,11 @@
      "mean_rank": 21.0,
      "best_rank": 21,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        21,
        21
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        21,
        21
       ]
@@ -902,11 +902,11 @@
      "mean_rank": 23.0,
      "best_rank": 22,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        22,
        24
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        22,
        24
       ]
@@ -921,11 +921,11 @@
      "mean_rank": 25.0,
      "best_rank": 24,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        24,
        26
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        24,
        26
       ]
@@ -2125,11 +2125,11 @@
      "mean_rank": 3.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "openai/gpt-6-luna": [
        1,
        5
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        1,
        5
       ]
@@ -2144,11 +2144,11 @@
      "mean_rank": 5.0,
      "best_rank": 4,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        4,
        6
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        4,
        6
       ]
@@ -2163,11 +2163,11 @@
      "mean_rank": 10.0,
      "best_rank": 7,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        7,
        13
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        7,
        13
       ]
@@ -3229,12 +3229,12 @@
      "mean_rank": 5.3,
      "best_rank": 4,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        4,
        5,
        7
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        4,
        5,
        7
@@ -3255,11 +3255,11 @@
      "mean_rank": 2.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        1,
        3
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/naver-ai-overview": [
        1,
        3
       ]
@@ -3274,11 +3274,11 @@
      "mean_rank": 5.0,
      "best_rank": 4,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        4,
        6
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        4,
        6
       ]
@@ -3293,11 +3293,11 @@
      "mean_rank": 5.0,
      "best_rank": 3,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        3,
        7
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        3,
        7
       ]
@@ -3312,11 +3312,11 @@
      "mean_rank": 5.5,
      "best_rank": 5,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        5,
        6
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        5,
        6
       ]
@@ -3973,12 +3973,12 @@
      "mean_rank": 4.0,
      "best_rank": 2,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        2,
        4,
        6
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        2,
        4,
        6
@@ -4816,7 +4816,7 @@
      "mean_rank": 1.3,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        1,
        1,
        2
@@ -4826,7 +4826,7 @@
        1,
        2
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        1,
        1,
        2
@@ -4842,11 +4842,11 @@
      "mean_rank": 1.0,
      "best_rank": 1,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        1,
        1
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        1,
        1
       ]
@@ -4861,11 +4861,11 @@
      "mean_rank": 2.5,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/naver-ai-mode": [
+      "openai/gpt-6-luna": [
        2,
        3
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/naver-ai-mode": [
        2,
        3
       ]
@@ -6333,11 +6333,11 @@
      "mean_rank": 5.0,
      "best_rank": 5,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        5,
        5
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        5,
        5
       ]
@@ -7158,11 +7158,11 @@
      "mean_rank": 1.5,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        1,
        2
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/naver-ai-overview": [
        1,
        2
       ]
@@ -7177,11 +7177,11 @@
      "mean_rank": 6.0,
      "best_rank": 5,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        5,
        7
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        5,
        7
       ]
@@ -8176,11 +8176,11 @@
      "mean_rank": 3.5,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        2,
        5
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        2,
        5
       ]
@@ -8195,11 +8195,11 @@
      "mean_rank": 4.5,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        3,
        6
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/naver-ai-overview": [
        3,
        6
       ]
@@ -8214,11 +8214,11 @@
      "mean_rank": 7.0,
      "best_rank": 3,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        3,
        11
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        3,
        11
       ]
@@ -10310,7 +10310,7 @@
      "mean_rank": 2.5,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        1,
        1,
        1,
@@ -10328,7 +10328,7 @@
        1,
        7
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        1,
        1,
        1,
@@ -10364,11 +10364,11 @@
      "mean_rank": 8.0,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        2,
        14
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        2,
        14
       ]
@@ -11437,14 +11437,6 @@
      "mean_rank": 1.2,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
-       1,
-       1,
-       1,
-       1,
-       1,
-       2
-      ],
       "serpapi/naver-ai-mode": [
        1,
        1,
@@ -11453,7 +11445,7 @@
        1,
        2
       ],
-      "google/gemini-3.5-flash-lite": [
+      "openai/gpt-6-luna": [
        1,
        1,
        1,
@@ -11469,7 +11461,7 @@
        1,
        2
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        1,
        1,
        1,
@@ -11477,7 +11469,15 @@
        1,
        2
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "anthropic/claude-haiku-5.5": [
        1,
        1,
        1,
@@ -11496,6 +11496,12 @@
      "mean_rank": 7.0,
      "best_rank": 2,
      "by_surface": {
+      "google/gemini-3.5-flash-lite": [
+       2,
+       5,
+       6,
+       15
+      ],
       "serpapi/naver-ai-mode": [
        2,
        5,
@@ -11503,12 +11509,6 @@
        15
       ],
       "serpapi/naver-ai-overview": [
-       2,
-       5,
-       6,
-       15
-      ],
-      "google/gemini-3.5-flash-lite": [
        2,
        5,
        6,
@@ -11531,7 +11531,7 @@
      "mean_rank": 8.0,
      "best_rank": 4,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        4,
        5,
        9,
@@ -11549,7 +11549,7 @@
        9,
        14
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        4,
        5,
        9,
@@ -11566,6 +11566,12 @@
      "mean_rank": 8.2,
      "best_rank": 2,
      "by_surface": {
+      "anthropic/claude-haiku-5.5": [
+       2,
+       8,
+       11,
+       12
+      ],
       "google/gemini-3.5-flash-lite": [
        2,
        8,
@@ -11573,12 +11579,6 @@
        12
       ],
       "serpapi/naver-ai-overview": [
-       2,
-       8,
-       11,
-       12
-      ],
-      "anthropic/claude-haiku-5.5": [
        2,
        8,
        11,
@@ -11601,12 +11601,12 @@
      "mean_rank": 5.3,
      "best_rank": 3,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        3,
        3,
        10
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        3,
        3,
        10
@@ -11627,12 +11627,12 @@
      "mean_rank": 7.7,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/naver-ai-mode": [
+      "google/gemini-3.5-flash-lite": [
        3,
        8,
        12
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/naver-ai-mode": [
        3,
        8,
        12
@@ -12407,11 +12407,11 @@
      "mean_rank": 1.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "openai/gpt-6-luna": [
        1,
        1
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        1,
        1
       ]
@@ -13737,14 +13737,6 @@
      "mean_rank": 2.8,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
-       1,
-       1,
-       1,
-       1,
-       6,
-       7
-      ],
       "serpapi/naver-ai-mode": [
        1,
        1,
@@ -13753,7 +13745,7 @@
        6,
        7
       ],
-      "google/gemini-3.5-flash-lite": [
+      "openai/gpt-6-luna": [
        1,
        1,
        1,
@@ -13769,7 +13761,7 @@
        6,
        7
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        1,
        1,
        1,
@@ -13777,7 +13769,15 @@
        6,
        7
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
+       1,
+       1,
+       1,
+       1,
+       6,
+       7
+      ],
+      "anthropic/claude-haiku-5.5": [
        1,
        1,
        1,
@@ -13803,7 +13803,7 @@
        7,
        8
       ],
-      "google/gemini-3.5-flash-lite": [
+      "openai/gpt-6-luna": [
        2,
        3,
        7,
@@ -13817,14 +13817,14 @@
        7,
        8
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        2,
        3,
        7,
        7,
        8
       ],
-      "openai/gpt-6-luna": [
+      "anthropic/claude-haiku-5.5": [
        2,
        3,
        7,
@@ -13842,25 +13842,25 @@
      "mean_rank": 5.5,
      "best_rank": 1,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
-       1,
-       4,
-       5,
-       12
-      ],
       "anthropic/claude-haiku-5.5": [
        1,
        4,
        5,
        12
       ],
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        1,
        4,
        5,
        12
       ],
       "openai/gpt-6-luna": [
+       1,
+       4,
+       5,
+       12
+      ],
+      "serpapi/google-ai-overview": [
        1,
        4,
        5,
@@ -13877,7 +13877,7 @@
      "mean_rank": 3.0,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        2,
        3,
        4
@@ -13887,7 +13887,7 @@
        3,
        4
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        2,
        3,
        4
@@ -13903,7 +13903,7 @@
      "mean_rank": 6.0,
      "best_rank": 5,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        5,
        6,
        7
@@ -13913,7 +13913,7 @@
        6,
        7
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        5,
        6,
        7
@@ -13929,12 +13929,12 @@
      "mean_rank": 6.3,
      "best_rank": 4,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        4,
        5,
        10
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        4,
        5,
        10
@@ -13955,11 +13955,11 @@
      "mean_rank": 5.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/naver-ai-mode": [
+      "google/gemini-3.5-flash-lite": [
        1,
        9
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/naver-ai-mode": [
        1,
        9
       ]
@@ -14743,11 +14743,11 @@
      "mean_rank": 3.5,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "openai/gpt-6-luna": [
        1,
        6
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/naver-ai-overview": [
        1,
        6
       ]
@@ -16013,14 +16013,14 @@
      "mean_rank": 2.0,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "serpapi/naver-ai-mode": [
        2,
        2,
        2,
        2,
        2
       ],
-      "serpapi/naver-ai-mode": [
+      "openai/gpt-6-luna": [
        2,
        2,
        2,
@@ -16034,14 +16034,14 @@
        2,
        2
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        2,
        2,
        2,
        2,
        2
       ],
-      "openai/gpt-6-luna": [
+      "anthropic/claude-haiku-5.5": [
        2,
        2,
        2,
@@ -16059,25 +16059,25 @@
      "mean_rank": 2.5,
      "best_rank": 1,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
-       1,
-       1,
-       4,
-       4
-      ],
       "anthropic/claude-haiku-5.5": [
        1,
        1,
        4,
        4
       ],
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        1,
        1,
        4,
        4
       ],
       "openai/gpt-6-luna": [
+       1,
+       1,
+       4,
+       4
+      ],
+      "serpapi/google-ai-overview": [
        1,
        1,
        4,
@@ -16094,11 +16094,11 @@
      "mean_rank": 1.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "openai/gpt-6-luna": [
        1,
        1
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        1,
        1
       ]
@@ -16113,11 +16113,11 @@
      "mean_rank": 3.0,
      "best_rank": 3,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        3,
        3
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        3,
        3
       ]
@@ -16132,11 +16132,11 @@
      "mean_rank": 4.5,
      "best_rank": 4,
      "by_surface": {
-      "serpapi/naver-ai-mode": [
+      "anthropic/claude-haiku-5.5": [
        4,
        5
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/naver-ai-mode": [
        4,
        5
       ]
@@ -17073,14 +17073,7 @@
      "mean_rank": 2.8,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/google-ai-overview": [
-       2,
-       2,
-       2,
-       4,
-       4
-      ],
-      "google/gemini-3.5-flash-lite": [
+      "openai/gpt-6-luna": [
        2,
        2,
        2,
@@ -17094,14 +17087,21 @@
        4,
        4
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        2,
        2,
        2,
        4,
        4
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
+       2,
+       2,
+       2,
+       4,
+       4
+      ],
+      "anthropic/claude-haiku-5.5": [
        2,
        2,
        2,
@@ -17119,17 +17119,17 @@
      "mean_rank": 1.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
-       1,
-       1,
-       1
-      ],
       "google/gemini-3.5-flash-lite": [
        1,
        1,
        1
       ],
       "openai/gpt-6-luna": [
+       1,
+       1,
+       1
+      ],
+      "serpapi/google-ai-overview": [
        1,
        1,
        1
@@ -17145,7 +17145,7 @@
      "mean_rank": 2.7,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        1,
        3,
        4
@@ -17155,7 +17155,7 @@
        3,
        4
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        1,
        3,
        4
@@ -17171,12 +17171,12 @@
      "mean_rank": 3.7,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        3,
        3,
        5
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/naver-ai-overview": [
        3,
        3,
        5
@@ -17197,17 +17197,17 @@
      "mean_rank": 4.3,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/google-ai-overview": [
-       3,
-       4,
-       6
-      ],
       "anthropic/claude-haiku-5.5": [
        3,
        4,
        6
       ],
       "openai/gpt-6-luna": [
+       3,
+       4,
+       6
+      ],
+      "serpapi/google-ai-overview": [
        3,
        4,
        6
@@ -17223,7 +17223,7 @@
      "mean_rank": 6.0,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        3,
        7,
        8
@@ -17233,7 +17233,7 @@
        7,
        8
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        3,
        7,
        8
@@ -17249,11 +17249,11 @@
      "mean_rank": 9.0,
      "best_rank": 8,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        8,
        10
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        8,
        10
       ]
@@ -18267,12 +18267,12 @@
      "mean_rank": 3.7,
      "best_rank": 1,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        1,
        5,
        5
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        1,
        5,
        5
@@ -18293,7 +18293,7 @@
      "mean_rank": 3.7,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "openai/gpt-6-luna": [
        1,
        2,
        8
@@ -18303,7 +18303,7 @@
        2,
        8
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        1,
        2,
        8
@@ -18319,11 +18319,11 @@
      "mean_rank": 1.5,
      "best_rank": 1,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        1,
        2
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        1,
        2
       ]
@@ -18357,11 +18357,11 @@
      "mean_rank": 7.0,
      "best_rank": 6,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        6,
        8
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        6,
        8
       ]
@@ -18376,11 +18376,11 @@
      "mean_rank": 7.5,
      "best_rank": 7,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        7,
        8
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        7,
        8
       ]
@@ -18414,11 +18414,11 @@
      "mean_rank": 8.0,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        2,
        14
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        2,
        14
       ]
@@ -18433,11 +18433,11 @@
      "mean_rank": 8.0,
      "best_rank": 7,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        7,
        9
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        7,
        9
       ]
@@ -18452,11 +18452,11 @@
      "mean_rank": 15.0,
      "best_rank": 12,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        12,
        18
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        12,
        18
       ]
@@ -18471,11 +18471,11 @@
      "mean_rank": 15.0,
      "best_rank": 15,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        15,
        15
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        15,
        15
       ]
@@ -18490,11 +18490,11 @@
      "mean_rank": 17.0,
      "best_rank": 16,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        16,
        18
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        16,
        18
       ]
@@ -19400,11 +19400,11 @@
      "mean_rank": 1.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        1,
        1
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        1,
        1
       ]
@@ -20466,6 +20466,12 @@
      "mean_rank": 8.2,
      "best_rank": 1,
      "by_surface": {
+      "anthropic/claude-haiku-5.5": [
+       1,
+       4,
+       10,
+       18
+      ],
       "google/gemini-3.5-flash-lite": [
        1,
        4,
@@ -20473,12 +20479,6 @@
        18
       ],
       "serpapi/naver-ai-overview": [
-       1,
-       4,
-       10,
-       18
-      ],
-      "anthropic/claude-haiku-5.5": [
        1,
        4,
        10,
@@ -20501,11 +20501,11 @@
      "mean_rank": 4.5,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        3,
        6
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        3,
        6
       ]
@@ -20520,11 +20520,11 @@
      "mean_rank": 9.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        1,
        17
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        1,
        17
       ]
@@ -20539,11 +20539,11 @@
      "mean_rank": 10.5,
      "best_rank": 5,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        5,
        16
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        5,
        16
       ]
@@ -21650,11 +21650,11 @@
      "mean_rank": 9.5,
      "best_rank": 7,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        7,
        12
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        7,
        12
       ]
@@ -22484,7 +22484,7 @@
      "mean_rank": 2.8,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        1,
        2,
        4,
@@ -22496,13 +22496,13 @@
        4,
        4
       ],
-      "google/gemini-3.5-flash-lite": [
+      "openai/gpt-6-luna": [
        1,
        2,
        4,
        4
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        1,
        2,
        4,
@@ -22519,7 +22519,7 @@
      "mean_rank": 2.7,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "openai/gpt-6-luna": [
        2,
        3,
        3
@@ -22529,7 +22529,7 @@
        3,
        3
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        2,
        3,
        3
@@ -22545,7 +22545,7 @@
      "mean_rank": 3.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        1,
        4,
        4
@@ -22555,7 +22555,7 @@
        4,
        4
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        1,
        4,
        4
@@ -22571,11 +22571,11 @@
      "mean_rank": 3.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        1,
        5
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        1,
        5
       ]
@@ -22590,11 +22590,11 @@
      "mean_rank": 3.5,
      "best_rank": 2,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        2,
        5
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/naver-ai-overview": [
        2,
        5
       ]
@@ -23599,14 +23599,7 @@
      "mean_rank": 1.4,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
-       1,
-       1,
-       1,
-       2,
-       2
-      ],
-      "google/gemini-3.5-flash-lite": [
+      "openai/gpt-6-luna": [
        1,
        1,
        1,
@@ -23620,14 +23613,21 @@
        2,
        2
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        1,
        1,
        1,
        2,
        2
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "anthropic/claude-haiku-5.5": [
        1,
        1,
        1,
@@ -23645,14 +23645,14 @@
      "mean_rank": 6.8,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "serpapi/naver-ai-mode": [
        1,
        4,
        4,
        11,
        14
       ],
-      "serpapi/naver-ai-mode": [
+      "openai/gpt-6-luna": [
        1,
        4,
        4,
@@ -23666,14 +23666,14 @@
        11,
        14
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        1,
        4,
        4,
        11,
        14
       ],
-      "openai/gpt-6-luna": [
+      "anthropic/claude-haiku-5.5": [
        1,
        4,
        4,
@@ -23691,17 +23691,17 @@
      "mean_rank": 2.3,
      "best_rank": 1,
      "by_surface": {
+      "anthropic/claude-haiku-5.5": [
+       1,
+       2,
+       4
+      ],
       "serpapi/naver-ai-mode": [
        1,
        2,
        4
       ],
       "serpapi/naver-ai-overview": [
-       1,
-       2,
-       4
-      ],
-      "anthropic/claude-haiku-5.5": [
        1,
        2,
        4
@@ -23717,7 +23717,7 @@
      "mean_rank": 7.0,
      "best_rank": 5,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        5,
        7,
        9
@@ -23727,7 +23727,7 @@
        7,
        9
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        5,
        7,
        9
@@ -23743,11 +23743,11 @@
      "mean_rank": 3.0,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        3,
        3
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/naver-ai-overview": [
        3,
        3
       ]
@@ -23819,11 +23819,11 @@
      "mean_rank": 6.5,
      "best_rank": 6,
      "by_surface": {
-      "google/gemini-3.5-flash-lite": [
+      "anthropic/claude-haiku-5.5": [
        6,
        7
       ],
-      "anthropic/claude-haiku-5.5": [
+      "google/gemini-3.5-flash-lite": [
        6,
        7
       ]
@@ -23857,11 +23857,11 @@
      "mean_rank": 8.5,
      "best_rank": 6,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "openai/gpt-6-luna": [
        6,
        11
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        6,
        11
       ]
@@ -23876,11 +23876,11 @@
      "mean_rank": 8.5,
      "best_rank": 8,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        8,
        9
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        8,
        9
       ]
@@ -23895,11 +23895,11 @@
      "mean_rank": 10.0,
      "best_rank": 8,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "openai/gpt-6-luna": [
        8,
        12
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/google-ai-overview": [
        8,
        12
       ]
@@ -23933,11 +23933,11 @@
      "mean_rank": 15.0,
      "best_rank": 14,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "anthropic/claude-haiku-5.5": [
        14,
        16
       ],
-      "anthropic/claude-haiku-5.5": [
+      "serpapi/google-ai-overview": [
        14,
        16
       ]
@@ -25105,12 +25105,12 @@
      "mean_rank": 4.0,
      "best_rank": 1,
      "by_surface": {
-      "serpapi/naver-ai-mode": [
+      "google/gemini-3.5-flash-lite": [
        1,
        5,
        6
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/naver-ai-mode": [
        1,
        5,
        6
@@ -25176,11 +25176,11 @@
      "mean_rank": 3.5,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/naver-ai-overview": [
+      "openai/gpt-6-luna": [
        3,
        4
       ],
-      "openai/gpt-6-luna": [
+      "serpapi/naver-ai-overview": [
        3,
        4
       ]
@@ -25195,11 +25195,11 @@
      "mean_rank": 4.0,
      "best_rank": 3,
      "by_surface": {
-      "serpapi/google-ai-overview": [
+      "google/gemini-3.5-flash-lite": [
        3,
        5
       ],
-      "google/gemini-3.5-flash-lite": [
+      "serpapi/google-ai-overview": [
        3,
        5
       ]
@@ -26368,66 +26368,139 @@
   }
  },
  "brands": {
-  "팔선-서울-신라호텔-중식당": {
-   "id": "cd8832db-c0ab-46d6-87dc-1580b940a958",
-   "slug": "팔선-서울-신라호텔-중식당",
-   "name": "팔선 (서울 신라호텔 중식당)",
-   "type": "restaurant",
-   "website": "",
-   "description": "서울 신라호텔에 위치한 최고급 중식당으로, 광동식 요리를 중심으로 한 정통 중식 코스와 단품 요리를 선보입니다.",
+  "j-estina": {
+   "id": "8d4968a8-d2e8-4e54-8a35-045090e36a3c",
+   "slug": "j-estina",
+   "name": "J.Estina",
+   "type": "brand",
+   "website": "jestina.co.kr",
+   "description": "2003년에 론칭한 대한민국의 주얼리 및 핸드백 브랜드로, 티아라를 모티브로 한 디자인이 특징입니다.",
    "category_ranks": [
     {
-     "key": "services-events-banquet",
-     "name_ko": "돌잔치 및 연회장",
-     "rank": 1,
-     "total": 311
+     "key": "products-fashion-jewelry",
+     "name_ko": "주얼리",
+     "rank": 6,
+     "total": 442
     },
     {
-     "key": "services-events",
-     "name_ko": "웨딩 및 이벤트 서비스",
-     "rank": 15,
-     "total": 1743
+     "key": "products-fashion",
+     "name_ko": "패션 및 의류",
+     "rank": 104,
+     "total": 6468
     },
     {
-     "key": "services",
-     "name_ko": "서비스",
-     "rank": 626,
-     "total": 28362
+     "key": "products-fashion-bags",
+     "name_ko": "핸드백 및 지갑",
+     "rank": 133,
+     "total": 585
+    },
+    {
+     "key": "products-fashion-accessories",
+     "name_ko": "패션 잡화",
+     "rank": 222,
+     "total": 498
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 289,
+     "total": 54869
     }
    ],
    "co_mentions": [
     {
-     "slug": "메이필드호텔-봉래헌",
-     "name": "메이필드호텔 '봉래헌'",
-     "answers": 13
+     "slug": "stone-henge",
+     "name": "Stone Henge",
+     "answers": 28
     },
     {
-     "slug": "명월관-그랜드-워커힐-서울-한식당",
-     "name": "명월관 (그랜드 워커힐 서울 한식당)",
-     "answers": 11
+     "slug": "lloyd",
+     "name": "Lloyd",
+     "answers": 20
     },
     {
-     "slug": "서울-신라호텔",
-     "name": "서울 신라호텔",
-     "answers": 10
+     "slug": "티파니",
+     "name": "티파니",
+     "answers": 16
     },
     {
-     "slug": "도림-롯데호텔-서울-중식당",
-     "name": "도림 (롯데호텔 서울 중식당)",
-     "answers": 7
+     "slug": "didier-dubot",
+     "name": "Didier Dubot",
+     "answers": 15
     },
     {
-     "slug": "신라호텔-더-파크뷰",
-     "name": "신라호텔 – 더 파크뷰",
-     "answers": 6
+     "slug": "cartier-2",
+     "name": "Cartier",
+     "answers": 15
     },
     {
-     "slug": "포시즌스-호텔-서울",
-     "name": "포시즌스 호텔 서울",
-     "answers": 6
+     "slug": "golden-dew",
+     "name": "Golden Dew",
+     "answers": 14
     }
    ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/팔선-서울-신라호텔-중식당"
+   "genrank_url": "https://www.genrank.com/ko-kr/e/j-estina"
+  },
+  "stone-henge": {
+   "id": "a41f385d-563c-4281-ba27-d9240d233881",
+   "slug": "stone-henge",
+   "name": "Stone Henge",
+   "type": "brand",
+   "website": "stonehenge.co.kr",
+   "description": "2000년에 론칭한 대한민국의 주얼리 브랜드로, '뷰티풀 모먼츠'를 슬로건으로 고급스러운 디자인을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "products-fashion-jewelry",
+     "name_ko": "주얼리",
+     "rank": 3,
+     "total": 442
+    },
+    {
+     "key": "products-fashion",
+     "name_ko": "패션 및 의류",
+     "rank": 65,
+     "total": 6468
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 148,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "didier-dubot",
+     "name": "Didier Dubot",
+     "answers": 28
+    },
+    {
+     "slug": "j-estina",
+     "name": "J.Estina",
+     "answers": 28
+    },
+    {
+     "slug": "티파니",
+     "name": "티파니",
+     "answers": 24
+    },
+    {
+     "slug": "golden-dew",
+     "name": "Golden Dew",
+     "answers": 23
+    },
+    {
+     "slug": "cartier-2",
+     "name": "Cartier",
+     "answers": 22
+    },
+    {
+     "slug": "lloyd",
+     "name": "Lloyd",
+     "answers": 20
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/stone-henge"
   },
   "hermès": {
    "id": "f61bd680-68d3-4b66-a356-66ff330ba079",
@@ -26508,109 +26581,1209 @@
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/hermès"
   },
-  "gucci-2": {
-   "id": "7b877a53-ab9e-4c0f-b391-40e6b27debb8",
-   "slug": "gucci-2",
-   "name": "Gucci",
-   "type": "brand",
+  "파커-조터": {
+   "id": "2a8de3ed-7ce8-426a-88af-70ea3bebe88d",
+   "slug": "파커-조터",
+   "name": "파커 조터",
+   "type": "product",
    "website": "",
-   "description": "1921년 이탈리아 피렌체에서 구찌오 구찌가 설립한 명품 패션 브랜드입니다.",
+   "description": "파커의 대표적인 볼펜 라인으로, 실용성과 내구성을 겸비한 제품입니다.",
    "category_ranks": [
     {
-     "key": "products-fashion-wallets",
-     "name_ko": "지갑",
-     "rank": 1,
-     "total": 148
+     "key": "products-office-pens",
+     "name_ko": "펜 및 필기구",
+     "rank": 20,
+     "total": 355
     },
     {
-     "key": "products-fashion-accessories",
-     "name_ko": "패션 잡화",
-     "rank": 5,
-     "total": 498
-    },
-    {
-     "key": "products-fashion",
-     "name_ko": "패션 및 의류",
-     "rank": 5,
-     "total": 6468
-    },
-    {
-     "key": "products-fashion-eyewear",
-     "name_ko": "선글라스 및 안경",
-     "rank": 6,
-     "total": 397
+     "key": "products-office",
+     "name_ko": "사무 및 학용품",
+     "rank": 75,
+     "total": 1324
     },
     {
      "key": "products",
      "name_ko": "제품",
-     "rank": 8,
+     "rank": 4975,
      "total": 54869
-    },
-    {
-     "key": "products-fashion-scarves",
-     "name_ko": "머플러와 장갑",
-     "rank": 11,
-     "total": 77
     }
    ],
    "co_mentions": [
     {
-     "slug": "프라다",
-     "name": "프라다",
-     "answers": 63
+     "slug": "라미-사파리",
+     "name": "라미 사파리",
+     "answers": 2
     },
     {
-     "slug": "루이-비통",
-     "name": "루이 비통",
-     "answers": 57
+     "slug": "lamy-safari-ballpoint-pen",
+     "name": "Lamy Safari ballpoint pen",
+     "answers": 1
     },
     {
-     "slug": "hermès",
-     "name": "Hermès",
-     "answers": 55
+     "slug": "montblanc-meisterstück-ballpoint-pen",
+     "name": "Montblanc Meisterstück ballpoint pen",
+     "answers": 1
     },
     {
-     "slug": "dior",
-     "name": "Dior",
-     "answers": 51
+     "slug": "s-t-듀퐁",
+     "name": "S.T. 듀퐁",
+     "answers": 1
     },
     {
-     "slug": "셀린느",
-     "name": "셀린느",
-     "answers": 45
+     "slug": "까렌다쉬-849",
+     "name": "까렌다쉬 849",
+     "answers": 1
     },
     {
-     "slug": "chanel-2",
-     "name": "Chanel",
-     "answers": 44
+     "slug": "라미-2000-볼펜",
+     "name": "라미 2000 볼펜",
+     "answers": 1
     }
    ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/gucci-2"
+   "genrank_url": "https://www.genrank.com/ko-kr/e/파커-조터"
   },
-  "메이필드호텔-봉래헌": {
-   "id": "7219a48d-602d-4a32-9485-cb7d4112c56b",
-   "slug": "메이필드호텔-봉래헌",
-   "name": "메이필드호텔 '봉래헌'",
-   "type": "restaurant",
+  "파커": {
+   "id": "78c466c5-15fa-408f-9ee4-d3c2a6174d11",
+   "slug": "파커",
+   "name": "파커",
+   "type": "company",
    "website": "",
-   "description": "메이필드호텔에 위치한 한식당으로, 전통 한옥에서 품격 있는 한정식 코스를 즐길 수 있습니다.",
+   "description": "1888년 설립된 미국의 고급 필기구 제조업체입니다.",
    "category_ranks": [
     {
-     "key": "services-events-banquet",
-     "name_ko": "돌잔치 및 연회장",
-     "rank": 3,
-     "total": 311
+     "key": "products-office-pens",
+     "name_ko": "펜 및 필기구",
+     "rank": 54,
+     "total": 355
+    },
+    {
+     "key": "products-office",
+     "name_ko": "사무 및 학용품",
+     "rank": 170,
+     "total": 1324
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 9802,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "라미",
+     "name": "라미",
+     "answers": 4
+    },
+    {
+     "slug": "jetstream",
+     "name": "Jetstream",
+     "answers": 3
+    },
+    {
+     "slug": "parker-sonnet-2",
+     "name": "Parker Sonnet",
+     "answers": 3
+    },
+    {
+     "slug": "라미-사파리",
+     "name": "라미 사파리",
+     "answers": 3
+    },
+    {
+     "slug": "마이스터스튁",
+     "name": "마이스터스튁",
+     "answers": 3
+    },
+    {
+     "slug": "몽블랑",
+     "name": "몽블랑",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/파커"
+  },
+  "라미": {
+   "id": "3748393d-ce60-4f8a-bf1c-f1f21ab98488",
+   "slug": "라미",
+   "name": "라미",
+   "type": "company",
+   "website": "lamy.com",
+   "description": "1930년 설립된 독일의 현대적인 디자인 필기구 제조업체입니다.",
+   "category_ranks": [
+    {
+     "key": "products-office-pens",
+     "name_ko": "펜 및 필기구",
+     "rank": 29,
+     "total": 355
+    },
+    {
+     "key": "products-office",
+     "name_ko": "사무 및 학용품",
+     "rank": 100,
+     "total": 1324
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 6583,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "몽블랑",
+     "name": "몽블랑",
+     "answers": 4
+    },
+    {
+     "slug": "파커",
+     "name": "파커",
+     "answers": 4
+    },
+    {
+     "slug": "jetstream",
+     "name": "Jetstream",
+     "answers": 3
+    },
+    {
+     "slug": "parker-sonnet-2",
+     "name": "Parker Sonnet",
+     "answers": 3
+    },
+    {
+     "slug": "라미-사파리",
+     "name": "라미 사파리",
+     "answers": 3
+    },
+    {
+     "slug": "마이스터스튁",
+     "name": "마이스터스튁",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/라미"
+  },
+  "컬투플라워": {
+   "id": "4231ed78-4071-45d5-8875-f5efb3a5832c",
+   "slug": "컬투플라워",
+   "name": "컬투플라워",
+   "type": "online flower delivery service",
+   "website": "cultwo-flower.com",
+   "description": "대한민국의 온라인 꽃 배달 서비스로, 개그맨 컬투가 모델이며 다양한 꽃 상품을 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-florists",
+     "name_ko": "꽃집",
+     "rank": 4,
+     "total": 337
     },
     {
      "key": "services-events",
      "name_ko": "웨딩 및 이벤트 서비스",
-     "rank": 30,
+     "rank": 14,
+     "total": 1743
+    },
+    {
+     "key": "animals-plants",
+     "name_ko": "식물 및 가드닝",
+     "rank": 88,
+     "total": 90
+    },
+    {
+     "key": "animals",
+     "name_ko": "동물 및 자연",
+     "rank": 468,
+     "total": 493
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 578,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "꽃집청년들",
+     "name": "꽃집청년들",
+     "answers": 21
+    },
+    {
+     "slug": "99플라워",
+     "name": "99플라워",
+     "answers": 13
+    },
+    {
+     "slug": "플라워119",
+     "name": "플라워119",
+     "answers": 11
+    },
+    {
+     "slug": "꾸까",
+     "name": "꾸까",
+     "answers": 11
+    },
+    {
+     "slug": "플로라운지",
+     "name": "플로라운지",
+     "answers": 11
+    },
+    {
+     "slug": "원모먼트",
+     "name": "원모먼트",
+     "answers": 8
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/컬투플라워"
+  },
+  "정성꽃배달": {
+   "id": "959f55d1-b0b1-47ac-9c33-fa20bf22c20b",
+   "slug": "정성꽃배달",
+   "name": "정성꽃배달",
+   "type": "flower delivery service",
+   "website": "jsflower.kr",
+   "description": "대한민국의 꽃 배달 서비스 업체입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-florists",
+     "name_ko": "꽃집",
+     "rank": 6,
+     "total": 337
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 20,
      "total": 1743
     },
     {
      "key": "services",
      "name_ko": "서비스",
-     "rank": 1010,
+     "rank": 740,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "꽃집청년들",
+     "name": "꽃집청년들",
+     "answers": 9
+    },
+    {
+     "slug": "플라워119",
+     "name": "플라워119",
+     "answers": 9
+    },
+    {
+     "slug": "컬투플라워",
+     "name": "컬투플라워",
+     "answers": 7
+    },
+    {
+     "slug": "99플라워",
+     "name": "99플라워",
+     "answers": 6
+    },
+    {
+     "slug": "90분꽃배달",
+     "name": "90분꽃배달",
+     "answers": 4
+    },
+    {
+     "slug": "오후의-꽃",
+     "name": "오후의 꽃",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/정성꽃배달"
+  },
+  "꽃집청년들": {
+   "id": "7ff188b7-167c-4aa6-8ff0-71d018f2c1b8",
+   "slug": "꽃집청년들",
+   "name": "꽃집청년들",
+   "type": "online flower delivery service",
+   "website": "f-mans.com",
+   "description": "대한민국의 온라인 꽃 배달 서비스로, 청년들이 운영하며 트렌디한 꽃 상품을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-florists",
+     "name_ko": "꽃집",
+     "rank": 3,
+     "total": 337
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 12,
+     "total": 1743
+    },
+    {
+     "key": "animals-plants",
+     "name_ko": "식물 및 가드닝",
+     "rank": 75,
+     "total": 90
+    },
+    {
+     "key": "animals",
+     "name_ko": "동물 및 자연",
+     "rank": 403,
+     "total": 493
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 541,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "컬투플라워",
+     "name": "컬투플라워",
+     "answers": 21
+    },
+    {
+     "slug": "플라워119",
+     "name": "플라워119",
+     "answers": 16
+    },
+    {
+     "slug": "꾸까",
+     "name": "꾸까",
+     "answers": 12
+    },
+    {
+     "slug": "99플라워",
+     "name": "99플라워",
+     "answers": 9
+    },
+    {
+     "slug": "플로라운지",
+     "name": "플로라운지",
+     "answers": 9
+    },
+    {
+     "slug": "정성꽃배달",
+     "name": "정성꽃배달",
+     "answers": 9
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/꽃집청년들"
+  },
+  "팔선-서울-신라호텔-중식당": {
+   "id": "cd8832db-c0ab-46d6-87dc-1580b940a958",
+   "slug": "팔선-서울-신라호텔-중식당",
+   "name": "팔선 (서울 신라호텔 중식당)",
+   "type": "restaurant",
+   "website": "",
+   "description": "서울 신라호텔에 위치한 최고급 중식당으로, 광동식 요리를 중심으로 한 정통 중식 코스와 단품 요리를 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 1,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 15,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 626,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "메이필드호텔-봉래헌",
+     "name": "메이필드호텔 '봉래헌'",
+     "answers": 13
+    },
+    {
+     "slug": "명월관-그랜드-워커힐-서울-한식당",
+     "name": "명월관 (그랜드 워커힐 서울 한식당)",
+     "answers": 11
+    },
+    {
+     "slug": "서울-신라호텔",
+     "name": "서울 신라호텔",
+     "answers": 10
+    },
+    {
+     "slug": "도림-롯데호텔-서울-중식당",
+     "name": "도림 (롯데호텔 서울 중식당)",
+     "answers": 7
+    },
+    {
+     "slug": "신라호텔-더-파크뷰",
+     "name": "신라호텔 – 더 파크뷰",
+     "answers": 6
+    },
+    {
+     "slug": "포시즌스-호텔-서울",
+     "name": "포시즌스 호텔 서울",
+     "answers": 6
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/팔선-서울-신라호텔-중식당"
+  },
+  "다온재-한옥스튜디오": {
+   "id": "a2248995-70fc-477a-a224-18f306d98a4d",
+   "slug": "다온재-한옥스튜디오",
+   "name": "다온재 한옥스튜디오",
+   "type": "organization",
+   "website": "",
+   "description": "대한민국의 한옥 배경 사진 스튜디오로, 전통적인 분위기의 촬영을 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 55,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 330,
+     "total": 1743
+    },
+    {
+     "key": "services-events-photography",
+     "name_ko": "사진 스튜디오",
+     "rank": 383,
+     "total": 391
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 6309,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "신라호텔-더-파크뷰",
+     "name": "신라호텔 – 더 파크뷰",
+     "answers": 5
+    },
+    {
+     "slug": "메이필드호텔-봉래헌",
+     "name": "메이필드호텔 '봉래헌'",
+     "answers": 3
+    },
+    {
+     "slug": "반얀트리-클럽-앤-스파-서울",
+     "name": "반얀트리 클럽 앤 스파 서울",
+     "answers": 3
+    },
+    {
+     "slug": "양재-엘타워-el-tower",
+     "name": "양재 엘타워 (El Tower)",
+     "answers": 3
+    },
+    {
+     "slug": "63뷔페-파빌리온-용산",
+     "name": "63뷔페 파빌리온 용산",
+     "answers": 2
+    },
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/다온재-한옥스튜디오"
+  },
+  "여의도-메리어트-파크-카페": {
+   "id": "1ec251fa-36b8-488b-92f9-131289e02d82",
+   "slug": "여의도-메리어트-파크-카페",
+   "name": "여의도 메리어트 '파크 카페'",
+   "type": "hotel restaurant",
+   "website": "",
+   "description": "여의도 메리어트 호텔에 위치한 '파크 카페'로, 캐주얼한 분위기에서 뷔페 및 단품 요리를 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 12,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 99,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 2564,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "파크-하얏트-서울",
+     "name": "파크 하얏트 서울",
+     "answers": 4
+    },
+    {
+     "slug": "도림-롯데호텔-서울-중식당",
+     "name": "도림 (롯데호텔 서울 중식당)",
+     "answers": 2
+    },
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 2
+    },
+    {
+     "slug": "노보텔-앰배서더-서울-강남-보르도홀",
+     "name": "노보텔 앰배서더 서울 강남 보르도홀",
+     "answers": 2
+    },
+    {
+     "slug": "더-그레이트-홍연",
+     "name": "더 그레이트 홍연",
+     "answers": 1
+    },
+    {
+     "slug": "르꼬숑",
+     "name": "르꼬숑",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/여의도-메리어트-파크-카페"
+  },
+  "오설록-프리미엄-티-컬렉션": {
+   "id": "e7c30458-c3b4-4982-b0fc-6be4d8e30a7f",
+   "slug": "오설록-프리미엄-티-컬렉션",
+   "name": "오설록 프리미엄 티 컬렉션",
+   "type": "tea gift set",
+   "website": "",
+   "description": "오설록의 고급 차들을 엄선하여 구성한 프리미엄 선물용 티 컬렉션입니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-tea",
+     "name_ko": "차(티)",
+     "rank": 11,
+     "total": 270
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 227,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 1673,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "스미스티-시그니처-선물세트",
+     "name": "스미스티 시그니처 선물세트",
+     "answers": 3
+    },
+    {
+     "slug": "티트라-아뜰리에-컬렉션",
+     "name": "티트라 아뜰리에 컬렉션",
+     "answers": 3
+    },
+    {
+     "slug": "osulloc",
+     "name": "Osulloc",
+     "answers": 2
+    },
+    {
+     "slug": "twg-그랜드-티-테이스터-컬렉션",
+     "name": "TWG 그랜드 티 테이스터 컬렉션",
+     "answers": 2
+    },
+    {
+     "slug": "로얄오차드-버라이어티10",
+     "name": "로얄오차드 버라이어티10",
+     "answers": 2
+    },
+    {
+     "slug": "로얄오차드-스페셜에디션20",
+     "name": "로얄오차드 스페셜에디션20",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/오설록-프리미엄-티-컬렉션"
+  },
+  "twg-그랜드-티-테이스터-컬렉션": {
+   "id": "8f6e8f84-b286-4972-90cf-353769439b6c",
+   "slug": "twg-그랜드-티-테이스터-컬렉션",
+   "name": "TWG 그랜드 티 테이스터 컬렉션",
+   "type": "tea gift set",
+   "website": "",
+   "description": "싱가포르 프리미엄 티 브랜드 TWG의 다양한 차를 경험할 수 있도록 구성된 컬렉션입니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-tea",
+     "name_ko": "차(티)",
+     "rank": 18,
+     "total": 270
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 473,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 3388,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "osulloc",
+     "name": "Osulloc",
+     "answers": 3
+    },
+    {
+     "slug": "twg",
+     "name": "TWG",
+     "answers": 2
+    },
+    {
+     "slug": "vahdam-럭셔리-티-기프트-세트",
+     "name": "VAHDAM 럭셔리 티 기프트 세트",
+     "answers": 2
+    },
+    {
+     "slug": "오설록-프리미엄-티-컬렉션",
+     "name": "오설록 프리미엄 티 컬렉션",
+     "answers": 2
+    },
+    {
+     "slug": "자연애-수제한차-6종-세트",
+     "name": "자연애 수제한차 6종 세트",
+     "answers": 2
+    },
+    {
+     "slug": "타바론-우드-박스-세트",
+     "name": "타바론 우드 박스 세트",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/twg-그랜드-티-테이스터-컬렉션"
+  },
+  "오설록-티-에디션-스페셜": {
+   "id": "7f9e29e2-6b38-44e4-8473-8c08d3ae1e50",
+   "slug": "오설록-티-에디션-스페셜",
+   "name": "오설록 티 에디션 스페셜",
+   "type": "tea gift set",
+   "website": "",
+   "description": "오설록의 특별한 차들을 엄선하여 구성한 한정판 또는 특별 기획 티 에디션입니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-tea",
+     "name_ko": "차(티)",
+     "rank": 33,
+     "total": 270
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 871,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 6289,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "쌍계명차-프리미엄-오마주-티-마스터-60티백-차선물세트-우전-홍차-전통차",
+     "name": "쌍계명차 프리미엄 오마주 티 마스터 60티백 차선물세트 우전 홍차 전통차",
+     "answers": 3
+    },
+    {
+     "slug": "오설록-티-에디션-헤리티지",
+     "name": "오설록 티 에디션 헤리티지",
+     "answers": 3
+    },
+    {
+     "slug": "포트넘앤메이슨-티-앤-비스킷-선물세트",
+     "name": "포트넘앤메이슨 티 앤 비스킷 선물세트",
+     "answers": 3
+    },
+    {
+     "slug": "osulloc",
+     "name": "Osulloc",
+     "answers": 2
+    },
+    {
+     "slug": "twg-스타일-기프트-세트",
+     "name": "TWG 스타일 기프트 세트",
+     "answers": 2
+    },
+    {
+     "slug": "twg-인스퍼레이션-기프트-세트",
+     "name": "TWG 인스퍼레이션 기프트 세트",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/오설록-티-에디션-스페셜"
+  },
+  "소피토": {
+   "id": "2fc3efee-124e-4048-be3c-29bfadb943d9",
+   "slug": "소피토",
+   "name": "소피토",
+   "type": "organization",
+   "website": "",
+   "description": "플라워 디자인 및 스타일링을 전문으로 하는 스튜디오입니다. 웨딩, 파티, 기업 행사 등 다양한 공간을 연출합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-florists",
+     "name_ko": "꽃집",
+     "rank": 157,
+     "total": 337
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 856,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 14012,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "고도플레르",
+     "name": "고도플레르",
+     "answers": 1
+    },
+    {
+     "slug": "그린화원",
+     "name": "그린화원",
+     "answers": 1
+    },
+    {
+     "slug": "까치화방-플라워-마켓-강남점",
+     "name": "까치화방 플라워 마켓 강남점",
+     "answers": 1
+    },
+    {
+     "slug": "더루즈플라워",
+     "name": "더루즈플라워",
+     "answers": 1
+    },
+    {
+     "slug": "로렌스-꽃집",
+     "name": "로렌스 (꽃집)",
+     "answers": 1
+    },
+    {
+     "slug": "메이아이-플라워",
+     "name": "메이아이 플라워",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/소피토"
+  },
+  "원모먼트": {
+   "id": "e0621ce0-e60c-4dc9-9c0d-f82dfb161ce8",
+   "slug": "원모먼트",
+   "name": "원모먼트",
+   "type": "flower delivery service",
+   "website": "1moment.co.kr",
+   "description": "대한민국의 꽃 배달 서비스로, 당일 배송과 함께 트렌디한 디자인의 꽃다발을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-florists",
+     "name_ko": "꽃집",
+     "rank": 18,
+     "total": 337
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 92,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 2413,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "컬투플라워",
+     "name": "컬투플라워",
+     "answers": 8
+    },
+    {
+     "slug": "꽃집청년들",
+     "name": "꽃집청년들",
+     "answers": 6
+    },
+    {
+     "slug": "플로라운지",
+     "name": "플로라운지",
+     "answers": 4
+    },
+    {
+     "slug": "쿠팡",
+     "name": "쿠팡",
+     "answers": 3
+    },
+    {
+     "slug": "꾸까",
+     "name": "꾸까",
+     "answers": 2
+    },
+    {
+     "slug": "99플라워",
+     "name": "99플라워",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/원모먼트"
+  },
+  "플로라현": {
+   "id": "76bc0f2a-f2eb-48ed-9571-6e3c1e17a369",
+   "slug": "플로라현",
+   "name": "플로라현",
+   "type": "florist",
+   "website": "",
+   "description": "꽃집입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-florists",
+     "name_ko": "꽃집",
+     "rank": 115,
+     "total": 337
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 597,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 10031,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "베르데이-꽃집",
+     "name": "베르데이 꽃집",
+     "answers": 1
+    },
+    {
+     "slug": "아르비스튜디오",
+     "name": "아르비스튜디오",
+     "answers": 1
+    },
+    {
+     "slug": "페아라플라워",
+     "name": "페아라플라워",
+     "answers": 1
+    },
+    {
+     "slug": "필로시코스-포레앙쥬",
+     "name": "필로시코스 포레앙쥬",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/플로라현"
+  },
+  "이속우화-천공": {
+   "id": "a0056644-21a6-4421-ba8b-9ea962685468",
+   "slug": "이속우화-천공",
+   "name": "이속우화 천공",
+   "type": "restaurant",
+   "website": "",
+   "description": "서울 용산구에 위치한 한우 오마카세 전문점으로, 고급스러운 분위기에서 최상급 한우 요리를 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "places-dining",
+     "name_ko": "식당",
+     "rank": 295,
+     "total": 1191
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 8741,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "몽중식",
+     "name": "몽중식",
+     "answers": 2
+    },
+    {
+     "slug": "세이류",
+     "name": "세이류",
+     "answers": 2
+    },
+    {
+     "slug": "스시소라-광화문점",
+     "name": "스시소라 광화문점",
+     "answers": 2
+    },
+    {
+     "slug": "미오-레스토랑",
+     "name": "미오 (레스토랑)",
+     "answers": 1
+    },
+    {
+     "slug": "미호",
+     "name": "미호",
+     "answers": 1
+    },
+    {
+     "slug": "스시-결",
+     "name": "스시 결",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/이속우화-천공"
+  },
+  "슈치쿠-여의도": {
+   "id": "7d428a35-8f18-4896-b744-6165f46da592",
+   "slug": "슈치쿠-여의도",
+   "name": "슈치쿠 (여의도)",
+   "type": "restaurant",
+   "website": "",
+   "description": "서울 영등포구 여의도에 있는 일식당이다.",
+   "category_ranks": [
+    {
+     "key": "places-dining",
+     "name_ko": "식당",
+     "rank": 184,
+     "total": 1191
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 6538,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "림-사시미-오마카세",
+     "name": "림 사시미 오마카세",
+     "answers": 2
+    },
+    {
+     "slug": "여의도-아루히",
+     "name": "여의도 아루히",
+     "answers": 2
+    },
+    {
+     "slug": "오마카세-해-서대문구",
+     "name": "오마카세 해 (서대문구)",
+     "answers": 2
+    },
+    {
+     "slug": "오마카세-히토사-공릉동",
+     "name": "오마카세 히토사 (공릉동)",
+     "answers": 2
+    },
+    {
+     "slug": "우마담-합정",
+     "name": "우마담 (합정)",
+     "answers": 2
+    },
+    {
+     "slug": "스시젠",
+     "name": "스시젠",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/슈치쿠-여의도"
+  },
+  "스시-결": {
+   "id": "d6d71ad3-5579-4254-899f-2dd13f2dac34",
+   "slug": "스시-결",
+   "name": "스시 결",
+   "type": "restaurant",
+   "website": "",
+   "description": "서울 강남구에 위치한 스시 오마카세 전문점입니다. 신선한 재료와 숙련된 기술로 만든 스시를 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "places-dining",
+     "name_ko": "식당",
+     "rank": 120,
+     "total": 1191
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 5315,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "스시리큐",
+     "name": "스시리큐",
+     "answers": 3
+    },
+    {
+     "slug": "몽중식",
+     "name": "몽중식",
+     "answers": 2
+    },
+    {
+     "slug": "이속우화",
+     "name": "이속우화",
+     "answers": 2
+    },
+    {
+     "slug": "네이버-예약",
+     "name": "네이버 예약",
+     "answers": 1
+    },
+    {
+     "slug": "림-사시미-오마카세",
+     "name": "림 사시미 오마카세",
+     "answers": 1
+    },
+    {
+     "slug": "스시사이토-쥬욘",
+     "name": "스시사이토 쥬욘",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/스시-결"
+  },
+  "파크-하얏트-서울": {
+   "id": "3a6a028d-2120-4f23-9dc0-642aefe54a8d",
+   "slug": "파크-하얏트-서울",
+   "name": "파크 하얏트 서울",
+   "type": "hotel",
+   "website": "",
+   "description": "대한민국 서울 강남구에 위치한 파크 하얏트 브랜드의 럭셔리 호텔입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 4,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 29,
+     "total": 1743
+    },
+    {
+     "key": "services-events-wedding",
+     "name_ko": "웨딩플래너 및 웨딩홀",
+     "rank": 103,
+     "total": 372
+    },
+    {
+     "key": "places-accommodations",
+     "name_ko": "호텔 및 숙박",
+     "rank": 222,
+     "total": 679
+    },
+    {
+     "key": "services-travel",
+     "name_ko": "여행 및 교통",
+     "rank": 607,
+     "total": 1599
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 828,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "글래드-여의도-호텔",
+     "name": "글래드 여의도 호텔",
+     "answers": 6
+    },
+    {
+     "slug": "그랜드-인터컨티넨탈-서울-파르나스",
+     "name": "그랜드 인터컨티넨탈 서울 파르나스",
+     "answers": 5
+    },
+    {
+     "slug": "포시즌스-호텔-서울",
+     "name": "포시즌스 호텔 서울",
+     "answers": 5
+    },
+    {
+     "slug": "signiel-seoul",
+     "name": "Signiel Seoul",
+     "answers": 4
+    },
+    {
+     "slug": "롯데호텔-서울",
+     "name": "롯데호텔 서울",
+     "answers": 4
+    },
+    {
+     "slug": "여의도-메리어트-파크-카페",
+     "name": "여의도 메리어트 '파크 카페'",
+     "answers": 4
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/파크-하얏트-서울"
+  },
+  "더비앙-송도-연회장": {
+   "id": "670cf969-5c35-4ff0-beeb-2a53a6069af9",
+   "slug": "더비앙-송도-연회장",
+   "name": "더비앙 (송도 연회장)",
+   "type": "event venue",
+   "website": "",
+   "description": "인천 송도에 위치한 웨딩 및 연회 전문 공간으로, 다양한 규모의 행사를 위한 홀과 서비스를 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 61,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 445,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 7949,
      "total": 28362
     }
    ],
@@ -26618,35 +27791,651 @@
     {
      "slug": "팔선-서울-신라호텔-중식당",
      "name": "팔선 (서울 신라호텔 중식당)",
-     "answers": 13
+     "answers": 2
     },
     {
-     "slug": "신라호텔-더-파크뷰",
-     "name": "신라호텔 – 더 파크뷰",
-     "answers": 8
+     "slug": "글래드-여의도-호텔",
+     "name": "글래드 여의도 호텔",
+     "answers": 2
+    },
+    {
+     "slug": "시그니엘",
+     "name": "시그니엘",
+     "answers": 2
+    },
+    {
+     "slug": "코트야드-바이-메리어트-세종",
+     "name": "코트야드 바이 메리어트 세종",
+     "answers": 2
+    },
+    {
+     "slug": "파크-하얏트-서울",
+     "name": "파크 하얏트 서울",
+     "answers": 2
+    },
+    {
+     "slug": "다온재-한옥스튜디오",
+     "name": "다온재 한옥스튜디오",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/더비앙-송도-연회장"
+  },
+  "서울-웨스틴-조선호텔-중식당-홍연": {
+   "id": "83fca324-2218-4ece-8739-035d17c37902",
+   "slug": "서울-웨스틴-조선호텔-중식당-홍연",
+   "name": "서울 웨스틴 조선호텔 중식당 홍연",
+   "type": "restaurant",
+   "website": "",
+   "description": "서울 웨스틴 조선호텔에 위치한 중식당으로, 정통 광동식 요리를 기반으로 한 고급 중식을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 18,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 149,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 3458,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 4
     },
     {
      "slug": "포시즌스-호텔-서울",
      "name": "포시즌스 호텔 서울",
-     "answers": 8
+     "answers": 3
     },
     {
-     "slug": "메이필드호텔-낙원",
-     "name": "메이필드호텔 낙원",
-     "answers": 7
+     "slug": "메이필드호텔-봉래헌",
+     "name": "메이필드호텔 '봉래헌'",
+     "answers": 3
     },
     {
-     "slug": "반얀트리-클럽-앤-스파-서울",
-     "name": "반얀트리 클럽 앤 스파 서울",
-     "answers": 7
+     "slug": "도림-롯데호텔-서울-중식당",
+     "name": "도림 (롯데호텔 서울 중식당)",
+     "answers": 3
     },
     {
      "slug": "서울-신라호텔",
      "name": "서울 신라호텔",
-     "answers": 7
+     "answers": 2
+    },
+    {
+     "slug": "파크-하얏트-서울",
+     "name": "파크 하얏트 서울",
+     "answers": 2
     }
    ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/메이필드호텔-봉래헌"
+   "genrank_url": "https://www.genrank.com/ko-kr/e/서울-웨스틴-조선호텔-중식당-홍연"
+  },
+  "문배술-헤리티지-세트": {
+   "id": "dadb7d0f-3b71-4cad-8976-5d2365f52cb0",
+   "slug": "문배술-헤리티지-세트",
+   "name": "문배술 헤리티지 세트",
+   "type": "alcohol set",
+   "website": "",
+   "description": "국가무형문화재 문배술 명인이 빚은 문배술의 헤리티지 선물 세트입니다. 조, 수수, 밀로 빚어 독특한 향이 일품입니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-makgeolli",
+     "name_ko": "막걸리 및 전통주",
+     "rank": 18,
+     "total": 252
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 702,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 5091,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "복분자음-세트",
+     "name": "복분자음 세트",
+     "answers": 3
+    },
+    {
+     "slug": "지평소주-설-선물세트",
+     "name": "지평소주 설 선물세트",
+     "answers": 3
+    },
+    {
+     "slug": "느린마을-약주",
+     "name": "느린마을 약주",
+     "answers": 2
+    },
+    {
+     "slug": "문배술-40도-특1호-세트",
+     "name": "문배술 40도 특1호 세트",
+     "answers": 2
+    },
+    {
+     "slug": "박재서명인-안동소주-부부탈-세트",
+     "name": "박재서명인 '안동소주 부부탈 세트'",
+     "answers": 2
+    },
+    {
+     "slug": "배상면주가-오매락-세트",
+     "name": "배상면주가 오매락 세트",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/문배술-헤리티지-세트"
+  },
+  "오매락퍽-선물-세트": {
+   "id": "2b9add34-a1d1-44c1-bfea-b3622b481152",
+   "slug": "오매락퍽-선물-세트",
+   "name": "오매락퍽 선물 세트",
+   "type": "traditional liquor gift set",
+   "website": "",
+   "description": "오매락퍽 제품으로 구성된 전통주 선물세트다.",
+   "category_ranks": [
+    {
+     "key": "products-food-makgeolli",
+     "name_ko": "막걸리 및 전통주",
+     "rank": 86,
+     "total": 252
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 2497,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 18344,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "감홍로-화이트-선물-세트",
+     "name": "감홍로 화이트 선물 세트",
+     "answers": 2
+    },
+    {
+     "slug": "배상면주가-느린마을-홍시과실주-세트",
+     "name": "배상면주가 느린마을 홍시과실주 세트",
+     "answers": 2
+    },
+    {
+     "slug": "the주막",
+     "name": "The주막",
+     "answers": 1
+    },
+    {
+     "slug": "감사",
+     "name": "감사",
+     "answers": 1
+    },
+    {
+     "slug": "감홍로",
+     "name": "감홍로",
+     "answers": 1
+    },
+    {
+     "slug": "고흥-유자주",
+     "name": "고흥 유자주",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/오매락퍽-선물-세트"
+  },
+  "한산소곡주-18도": {
+   "id": "cb5a63b6-dad5-4cd3-9bf3-fd9e930250e0",
+   "slug": "한산소곡주-18도",
+   "name": "한산소곡주 (18도)",
+   "type": "soju",
+   "website": "",
+   "description": "충청남도 한산 지역의 전통주로, 찹쌀을 주원료로 하여 빚는 앉은뱅이술로 유명합니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-makgeolli",
+     "name_ko": "막걸리 및 전통주",
+     "rank": 30,
+     "total": 252
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 1069,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 7606,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "안동소주",
+     "name": "안동소주",
+     "answers": 2
+    },
+    {
+     "slug": "이강주",
+     "name": "이강주",
+     "answers": 2
+    },
+    {
+     "slug": "the주막",
+     "name": "The주막",
+     "answers": 1
+    },
+    {
+     "slug": "감사",
+     "name": "감사",
+     "answers": 1
+    },
+    {
+     "slug": "감홍로",
+     "name": "감홍로",
+     "answers": 1
+    },
+    {
+     "slug": "고운달-오미나라",
+     "name": "고운달 (오미나라)",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/한산소곡주-18도"
+  },
+  "정관장-kgc인삼공사-브랜드": {
+   "id": "9581197c-2097-4193-8c61-9d396c43d699",
+   "slug": "정관장-kgc인삼공사-브랜드",
+   "name": "정관장 (KGC인삼공사 브랜드)",
+   "type": "brand",
+   "website": "kgc.co.kr",
+   "description": "1899년 시작된 KGC인삼공사의 홍삼 전문 브랜드로, 한국을 대표하는 건강기능식품 기업입니다.",
+   "category_ranks": [
+    {
+     "key": "products-health-vitamins",
+     "name_ko": "비타민 및 영양제",
+     "rank": 1,
+     "total": 291
+    },
+    {
+     "key": "products-health",
+     "name_ko": "건강 및 웰빙 제품",
+     "rank": 7,
+     "total": 2608
+    },
+    {
+     "key": "orgs-brands",
+     "name_ko": "브랜드",
+     "rank": 11,
+     "total": 418
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 81,
+     "total": 54869
+    },
+    {
+     "key": "products-pets-health",
+     "name_ko": "반려동물 건강 및 영양제",
+     "rank": 144,
+     "total": 412
+    },
+    {
+     "key": "organizations",
+     "name_ko": "조직",
+     "rank": 161,
+     "total": 2069
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "설화수",
+     "name": "설화수",
+     "answers": 18
+    },
+    {
+     "slug": "kgc인삼공사-정관장",
+     "name": "KGC인삼공사 정관장",
+     "answers": 15
+    },
+    {
+     "slug": "종근당건강",
+     "name": "종근당건강",
+     "answers": 12
+    },
+    {
+     "slug": "닥스",
+     "name": "닥스",
+     "answers": 12
+    },
+    {
+     "slug": "세라젬",
+     "name": "세라젬",
+     "answers": 12
+    },
+    {
+     "slug": "풀리오",
+     "name": "풀리오",
+     "answers": 11
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/정관장-kgc인삼공사-브랜드"
+  },
+  "종근당-락토핏-골드-선물세트": {
+   "id": "559680fe-4824-4061-94fc-6df28b1a977d",
+   "slug": "종근당-락토핏-골드-선물세트",
+   "name": "종근당 락토핏 골드 선물세트",
+   "type": "probiotic supplement product",
+   "website": "",
+   "description": "종근당건강의 프로바이오틱스 건강기능식품 락토핏 골드로 구성된 선물세트입니다.",
+   "category_ranks": [
+    {
+     "key": "products-health",
+     "name_ko": "건강 및 웰빙 제품",
+     "rank": 1957,
+     "total": 2608
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 42697,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "cj-한뿌리-흑삼단-침향환",
+     "name": "CJ 한뿌리 흑삼단 침향환",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-관절-올케어-콘드로이친-msm-nag-30포",
+     "name": "고려은단 관절 올케어 콘드로이친·MSM·NAG 30포",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-식물성-퓨어-알티지-오메가3",
+     "name": "고려은단 식물성 퓨어 알티지 오메가3",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-코엔자임q10",
+     "name": "고려은단 코엔자임Q10",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-퓨어-밀크씨슬",
+     "name": "고려은단 퓨어 밀크씨슬",
+     "answers": 1
+    },
+    {
+     "slug": "장사의신-홍삼진액",
+     "name": "장사의신 홍삼진액",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/종근당-락토핏-골드-선물세트"
+  },
+  "장사의신-홍삼진액": {
+   "id": "eafd8966-8963-4601-9aff-fc51ea53ea1c",
+   "slug": "장사의신-홍삼진액",
+   "name": "장사의신 홍삼진액",
+   "type": "dietary supplement",
+   "website": "",
+   "description": "장사의신 브랜드의 홍삼 추출액 제품으로, 홍삼을 원료로 한 건강기능식품입니다.",
+   "category_ranks": [
+    {
+     "key": "products-health",
+     "name_ko": "건강 및 웰빙 제품",
+     "rank": 2088,
+     "total": 2608
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 45471,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "cj-한뿌리-흑삼단-침향환",
+     "name": "CJ 한뿌리 흑삼단 침향환",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-관절-올케어-콘드로이친-msm-nag-30포",
+     "name": "고려은단 관절 올케어 콘드로이친·MSM·NAG 30포",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-식물성-퓨어-알티지-오메가3",
+     "name": "고려은단 식물성 퓨어 알티지 오메가3",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-코엔자임q10",
+     "name": "고려은단 코엔자임Q10",
+     "answers": 1
+    },
+    {
+     "slug": "고려은단-퓨어-밀크씨슬",
+     "name": "고려은단 퓨어 밀크씨슬",
+     "answers": 1
+    },
+    {
+     "slug": "종근당-락토핏-골드-선물세트",
+     "name": "종근당 락토핏 골드 선물세트",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/장사의신-홍삼진액"
+  },
+  "몬테스-알파-카베르네-소비뇽": {
+   "id": "5f9018eb-313e-4f9f-9540-5f3d318e1fa0",
+   "slug": "몬테스-알파-카베르네-소비뇽",
+   "name": "몬테스 알파 카베르네 소비뇽",
+   "type": "wine",
+   "website": "",
+   "description": "칠레 몬테스(Montes)에서 생산하는 프리미엄 카베르네 소비뇽 와인으로, 칠레 와인의 품질을 높인 선구자로 평가받습니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-wine",
+     "name_ko": "와인",
+     "rank": 1,
+     "total": 518
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 90,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 674,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "롱반-샤르도네",
+     "name": "롱반 샤르도네",
+     "answers": 5
+    },
+    {
+     "slug": "josh-cellars-cabernet-sauvignon",
+     "name": "Josh Cellars Cabernet Sauvignon",
+     "answers": 4
+    },
+    {
+     "slug": "1865-까베르네-소비뇽",
+     "name": "1865 까베르네 소비뇽",
+     "answers": 3
+    },
+    {
+     "slug": "까시에로-디아블로-카베르네-소비뇽",
+     "name": "까시에로 디아블로 카베르네 소비뇽",
+     "answers": 3
+    },
+    {
+     "slug": "칸티-모스카토-다스티",
+     "name": "칸티 모스카토 다스티",
+     "answers": 3
+    },
+    {
+     "slug": "마르-데-프라데스-알바리노-아틀란티코",
+     "name": "마르 데 프라데스 알바리노 아틀란티코",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/몬테스-알파-카베르네-소비뇽"
+  },
+  "josh-cellars-cabernet-sauvignon": {
+   "id": "cd9357b0-0bb4-48f8-ac70-ca5db00777a4",
+   "slug": "josh-cellars-cabernet-sauvignon",
+   "name": "Josh Cellars Cabernet Sauvignon",
+   "type": "wine",
+   "website": "",
+   "description": "미국 캘리포니아의 조쉬 셀러스에서 생산하는 카베르네 소비뇽 와인으로, 설립자가 아버지의 이름을 따서 명명했습니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-wine",
+     "name_ko": "와인",
+     "rank": 77,
+     "total": 518
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 1752,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 12670,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "몬테스-알파-카베르네-소비뇽",
+     "name": "몬테스 알파 카베르네 소비뇽",
+     "answers": 4
+    },
+    {
+     "slug": "long-barn-pinot-noir",
+     "name": "Long Barn Pinot Noir",
+     "answers": 2
+    },
+    {
+     "slug": "롱반-샤르도네",
+     "name": "롱반 샤르도네",
+     "answers": 2
+    },
+    {
+     "slug": "이마트-도스코파스-샤르도네",
+     "name": "이마트 도스코파스 샤르도네",
+     "answers": 2
+    },
+    {
+     "slug": "1865-카베르네-소비뇽-양띠-에디션",
+     "name": "1865 카베르네 소비뇽 양띠 에디션",
+     "answers": 1
+    },
+    {
+     "slug": "costco-2",
+     "name": "Costco",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/josh-cellars-cabernet-sauvignon"
+  },
+  "몬테스-폴리-시라": {
+   "id": "17d51f56-b6d5-4550-a2fd-5726100b9d08",
+   "slug": "몬테스-폴리-시라",
+   "name": "몬테스 폴리 시라",
+   "type": "wine",
+   "website": "",
+   "description": "칠레 와이너리 몬테스의 폴리 시라 와인입니다.",
+   "category_ranks": [
+    {
+     "key": "products-food-wine",
+     "name_ko": "와인",
+     "rank": 178,
+     "total": 518
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 3196,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 23558,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "caymus-cabernet-sauvignon",
+     "name": "Caymus Cabernet Sauvignon",
+     "answers": 1
+    },
+    {
+     "slug": "girard-cabernet-sauvignon",
+     "name": "Girard Cabernet Sauvignon",
+     "answers": 1
+    },
+    {
+     "slug": "josh-cellars-cabernet-sauvignon",
+     "name": "Josh Cellars Cabernet Sauvignon",
+     "answers": 1
+    },
+    {
+     "slug": "montes-alpha-chardonnay",
+     "name": "Montes Alpha Chardonnay",
+     "answers": 1
+    },
+    {
+     "slug": "돈-멜초",
+     "name": "돈 멜초",
+     "answers": 1
+    },
+    {
+     "slug": "마리에따-로만-진판델",
+     "name": "마리에따 로만 진판델",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/몬테스-폴리-시라"
   },
   "설화수": {
    "id": "db04674e-efeb-404d-b650-9932ddaf7da9",
@@ -26727,6 +28516,665 @@
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/설화수"
   },
+  "the-history-of-whoo": {
+   "id": "ef319d5c-2d84-459a-99de-257a0c0d0e29",
+   "slug": "the-history-of-whoo",
+   "name": "The History of Whoo",
+   "type": "brand",
+   "website": "",
+   "description": "LG생활건강의 럭셔리 한방 화장품 브랜드로, 왕후의 비방을 현대적으로 재해석한 제품을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "products-beauty-skincare",
+     "name_ko": "스킨케어",
+     "rank": 78,
+     "total": 267
+    },
+    {
+     "key": "products-beauty",
+     "name_ko": "뷰티 및 퍼스널케어",
+     "rank": 182,
+     "total": 8760
+    },
+    {
+     "key": "products-beauty-inner",
+     "name_ko": "이너뷰티",
+     "rank": 244,
+     "total": 280
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 721,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "설화수",
+     "name": "설화수",
+     "answers": 25
+    },
+    {
+     "slug": "iope",
+     "name": "IOPE",
+     "answers": 13
+    },
+    {
+     "slug": "hera",
+     "name": "헤라",
+     "answers": 10
+    },
+    {
+     "slug": "estée-lauder",
+     "name": "Estée Lauder",
+     "answers": 8
+    },
+    {
+     "slug": "닥스",
+     "name": "닥스",
+     "answers": 8
+    },
+    {
+     "slug": "정관장-kgc인삼공사-브랜드",
+     "name": "정관장 (KGC인삼공사 브랜드)",
+     "answers": 8
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/the-history-of-whoo"
+  },
+  "iope": {
+   "id": "ef1ea1a6-56a5-4cec-a29b-f321b8cb0494",
+   "slug": "iope",
+   "name": "IOPE",
+   "type": "brand",
+   "website": "iope.com",
+   "description": "아모레퍼시픽의 바이오 기능성 화장품 브랜드로, 피부 과학 연구를 통해 혁신적인 제품을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "products-beauty-skincare",
+     "name_ko": "스킨케어",
+     "rank": 6,
+     "total": 267
+    },
+    {
+     "key": "products-beauty",
+     "name_ko": "뷰티 및 퍼스널케어",
+     "rank": 39,
+     "total": 8760
+    },
+    {
+     "key": "products-beauty-derma",
+     "name_ko": "더마 및 트러블 케어",
+     "rank": 60,
+     "total": 330
+    },
+    {
+     "key": "products-beauty-mens",
+     "name_ko": "남성 화장품",
+     "rank": 93,
+     "total": 356
+    },
+    {
+     "key": "services-professional-marketing",
+     "name_ko": "마케팅 및 광고 대행사",
+     "rank": 201,
+     "total": 329
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 318,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "설화수",
+     "name": "설화수",
+     "answers": 35
+    },
+    {
+     "slug": "hera",
+     "name": "헤라",
+     "answers": 17
+    },
+    {
+     "slug": "the-history-of-whoo",
+     "name": "The History of Whoo",
+     "answers": 13
+    },
+    {
+     "slug": "dr-g",
+     "name": "Dr.G",
+     "answers": 12
+    },
+    {
+     "slug": "estée-lauder",
+     "name": "Estée Lauder",
+     "answers": 12
+    },
+    {
+     "slug": "aestura-2",
+     "name": "Aestura",
+     "answers": 11
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/iope"
+  },
+  "산리오캐릭터즈-페이스-피규어-세트": {
+   "id": "b7f167b5-5150-40cd-9f56-926f9cb2c74b",
+   "slug": "산리오캐릭터즈-페이스-피규어-세트",
+   "name": "산리오캐릭터즈 페이스 피규어 세트",
+   "type": "product",
+   "website": "",
+   "description": "산리오의 인기 캐릭터들 얼굴 모양으로 디자인된 소형 피규어 세트입니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-dolls",
+     "name_ko": "인형 및 피규어",
+     "rank": 48,
+     "total": 856
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 561,
+     "total": 5455
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 6230,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "pop-mart-skullpanda-off-mode-series-plush-doll-pendant-sealed-case-12-blind-boxe",
+     "name": "Pop Mart Skullpanda Off Mode Series Plush Doll Pendant Sealed Case (12 Blind Boxes)",
+     "answers": 1
+    },
+    {
+     "slug": "레고-미니피겨-시리즈",
+     "name": "레고 미니피겨 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "레고-슈렉-미니피겨",
+     "name": "레고 슈렉 미니피겨",
+     "answers": 1
+    },
+    {
+     "slug": "몬콜레-피규어-세트",
+     "name": "몬콜레 피규어 세트",
+     "answers": 1
+    },
+    {
+     "slug": "산리오-캐릭터-피규어-인형의집-세트",
+     "name": "산리오 캐릭터 피규어 인형의집 세트",
+     "answers": 1
+    },
+    {
+     "slug": "산리오-캐릭터즈-소프트-피규어",
+     "name": "산리오 캐릭터즈 소프트 피규어",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/산리오캐릭터즈-페이스-피규어-세트"
+  },
+  "라인프렌즈-차량용-11종": {
+   "id": "aab708de-c8a2-46bf-9fc7-a95a0d157958",
+   "slug": "라인프렌즈-차량용-11종",
+   "name": "라인프렌즈 차량용 11종",
+   "type": "product",
+   "website": "",
+   "description": "라인프렌즈의 다양한 캐릭터 11종으로 구성된 차량용 피규어 세트입니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-dolls",
+     "name_ko": "인형 및 피규어",
+     "rank": 141,
+     "total": 856
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 1330,
+     "total": 5455
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 15491,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "움직이는-짱구-선물용-태엽-피규어",
+     "name": "움직이는 짱구 선물용 태엽 피규어",
+     "answers": 3
+    },
+    {
+     "slug": "핑크퐁-아기상어-피규어-6개-세트",
+     "name": "핑크퐁 아기상어 피규어 6개 세트",
+     "answers": 3
+    },
+    {
+     "slug": "치이카와-2탄-초코사프-초코-에그-피규어-14종-세트",
+     "name": "치이카와 2탄 초코사프 초코 에그 피규어 14종 세트",
+     "answers": 2
+    },
+    {
+     "slug": "포켓몬스터-30주년-스타팅-피규어-랜덤박스",
+     "name": "포켓몬스터 30주년 스타팅 피규어 랜덤박스",
+     "answers": 2
+    },
+    {
+     "slug": "chillfigg-케이온-5종-세트",
+     "name": "CHILLfigg 케이온 5종 세트",
+     "answers": 1
+    },
+    {
+     "slug": "hello-kitty-피규어-8개세트",
+     "name": "Hello Kitty 피규어 8개세트",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/라인프렌즈-차량용-11종"
+  },
+  "산리오-캐릭터즈-피규어-세트": {
+   "id": "d8873f6c-233d-4f49-8bc2-8f6809873c44",
+   "slug": "산리오-캐릭터즈-피규어-세트",
+   "name": "산리오 캐릭터즈 피규어 세트",
+   "type": "product",
+   "website": "",
+   "description": "일본 캐릭터 회사 산리오의 다양한 캐릭터들을 담은 피규어 세트입니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-dolls",
+     "name_ko": "인형 및 피규어",
+     "rank": 55,
+     "total": 856
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 607,
+     "total": 5455
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 6910,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "genshin-impact-2",
+     "name": "Genshin Impact",
+     "answers": 2
+    },
+    {
+     "slug": "굿스마일-넨도로이드-nendoroid-세트-또는-시리즈",
+     "name": "굿스마일 넨도로이드 (Nendoroid) 세트 또는 시리즈",
+     "answers": 2
+    },
+    {
+     "slug": "주술회전",
+     "name": "주술회전",
+     "answers": 2
+    },
+    {
+     "slug": "짱구는-못말려-피규어-세트",
+     "name": "짱구는 못말려 피규어 세트",
+     "answers": 2
+    },
+    {
+     "slug": "lego-미니피겨",
+     "name": "LEGO 미니피겨",
+     "answers": 1
+    },
+    {
+     "slug": "nendoroid",
+     "name": "Nendoroid",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/산리오-캐릭터즈-피규어-세트"
+  },
+  "gucci-2": {
+   "id": "7b877a53-ab9e-4c0f-b391-40e6b27debb8",
+   "slug": "gucci-2",
+   "name": "Gucci",
+   "type": "brand",
+   "website": "",
+   "description": "1921년 이탈리아 피렌체에서 구찌오 구찌가 설립한 명품 패션 브랜드입니다.",
+   "category_ranks": [
+    {
+     "key": "products-fashion-wallets",
+     "name_ko": "지갑",
+     "rank": 1,
+     "total": 148
+    },
+    {
+     "key": "products-fashion-accessories",
+     "name_ko": "패션 잡화",
+     "rank": 5,
+     "total": 498
+    },
+    {
+     "key": "products-fashion",
+     "name_ko": "패션 및 의류",
+     "rank": 5,
+     "total": 6468
+    },
+    {
+     "key": "products-fashion-eyewear",
+     "name_ko": "선글라스 및 안경",
+     "rank": 6,
+     "total": 397
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 8,
+     "total": 54869
+    },
+    {
+     "key": "products-fashion-scarves",
+     "name_ko": "머플러와 장갑",
+     "rank": 11,
+     "total": 77
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "프라다",
+     "name": "프라다",
+     "answers": 63
+    },
+    {
+     "slug": "루이-비통",
+     "name": "루이 비통",
+     "answers": 57
+    },
+    {
+     "slug": "hermès",
+     "name": "Hermès",
+     "answers": 55
+    },
+    {
+     "slug": "dior",
+     "name": "Dior",
+     "answers": 51
+    },
+    {
+     "slug": "셀린느",
+     "name": "셀린느",
+     "answers": 45
+    },
+    {
+     "slug": "chanel-2",
+     "name": "Chanel",
+     "answers": 44
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/gucci-2"
+  },
+  "닥스": {
+   "id": "af79e0c5-4bf4-4aef-8ec9-dcbb3967f98e",
+   "slug": "닥스",
+   "name": "닥스",
+   "type": "brand",
+   "website": "daks.com",
+   "description": "영국의 럭셔리 패션 브랜드로, 1894년 심슨(S. Simpson)이 설립했으며, 트렌치코트와 체크 패턴으로 유명합니다.",
+   "category_ranks": [
+    {
+     "key": "products-fashion-accessories",
+     "name_ko": "패션 잡화",
+     "rank": 1,
+     "total": 498
+    },
+    {
+     "key": "products-fashion-scarves",
+     "name_ko": "머플러와 장갑",
+     "rank": 4,
+     "total": 77
+    },
+    {
+     "key": "products-fashion-wallets",
+     "name_ko": "지갑",
+     "rank": 5,
+     "total": 148
+    },
+    {
+     "key": "products-fashion-hats",
+     "name_ko": "모자",
+     "rank": 7,
+     "total": 221
+    },
+    {
+     "key": "products-fashion",
+     "name_ko": "패션 및 의류",
+     "rank": 7,
+     "total": 6468
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 10,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "헤지스",
+     "name": "헤지스",
+     "answers": 41
+    },
+    {
+     "slug": "gucci-2",
+     "name": "Gucci",
+     "answers": 34
+    },
+    {
+     "slug": "hermès",
+     "name": "Hermès",
+     "answers": 28
+    },
+    {
+     "slug": "페라가모",
+     "name": "페라가모",
+     "answers": 27
+    },
+    {
+     "slug": "루이-비통",
+     "name": "루이 비통",
+     "answers": 23
+    },
+    {
+     "slug": "몽블랑",
+     "name": "몽블랑",
+     "answers": 20
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/닥스"
+  },
+  "apple-watch-se-3": {
+   "id": "46c5da56-a166-454f-b929-6065549ed3c3",
+   "slug": "apple-watch-se-3",
+   "name": "Apple Watch SE 3",
+   "type": "smartwatch",
+   "website": "",
+   "description": "애플에서 출시한 보급형 스마트워치로, 핵심적인 건강 및 피트니스 기능을 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "products-electronics-wearables",
+     "name_ko": "웨어러블 및 스마트워치",
+     "rank": 8,
+     "total": 205
+    },
+    {
+     "key": "products-electronics",
+     "name_ko": "전자기기 및 가젯",
+     "rank": 47,
+     "total": 5051
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 758,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "samsung-galaxy-watch9",
+     "name": "Samsung Galaxy Watch9",
+     "answers": 12
+    },
+    {
+     "slug": "가민-포러너-garmin-forerunner-165",
+     "name": "가민 포러너 (Garmin Forerunner 165)",
+     "answers": 7
+    },
+    {
+     "slug": "garmin-forerunner-265-2",
+     "name": "Garmin Forerunner 265",
+     "answers": 6
+    },
+    {
+     "slug": "samsung-galaxy-watch-8-2",
+     "name": "Samsung Galaxy Watch 8",
+     "answers": 5
+    },
+    {
+     "slug": "coros-pace-3",
+     "name": "Coros PACE 3",
+     "answers": 5
+    },
+    {
+     "slug": "apple-watch-series-10-2",
+     "name": "Apple Watch Series 10",
+     "answers": 4
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/apple-watch-se-3"
+  },
+  "소니-wh-1000xm5": {
+   "id": "e9c72fc9-ede8-489d-b3e1-c2011fe237c8",
+   "slug": "소니-wh-1000xm5",
+   "name": "소니 WH-1000XM5",
+   "type": "product",
+   "website": "",
+   "description": "소니(Sony)의 프리미엄 무선 노이즈 캔슬링 헤드폰으로, 향상된 노이즈 캔슬링 성능과 음질을 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "products-electronics-audio",
+     "name_ko": "오디오 및 헤드폰",
+     "rank": 79,
+     "total": 302
+    },
+    {
+     "key": "products-electronics",
+     "name_ko": "전자기기 및 가젯",
+     "rank": 754,
+     "total": 5051
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 8694,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "소니-wh-1000xm6",
+     "name": "소니 WH-1000XM6",
+     "answers": 3
+    },
+    {
+     "slug": "bose-quietcomfort-ultra-headphones-2nd-gen",
+     "name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+     "answers": 2
+    },
+    {
+     "slug": "포칼-베띠스",
+     "name": "포칼 베띠스",
+     "answers": 2
+    },
+    {
+     "slug": "airpods-max-2",
+     "name": "AirPods Max 2",
+     "answers": 1
+    },
+    {
+     "slug": "anker-nano-power-bank-10k-30w",
+     "name": "Anker Nano Power Bank 10K, 30W",
+     "answers": 1
+    },
+    {
+     "slug": "apple-airpods-max",
+     "name": "Apple AirPods Max",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/소니-wh-1000xm5"
+  },
+  "쇼블리스-롤리-3in1-led-스탠드-무선충전기-맥세이프-거치대": {
+   "id": "24c6f0d3-e6f5-4b2c-a58e-ddae29fdfe59",
+   "slug": "쇼블리스-롤리-3in1-led-스탠드-무선충전기-맥세이프-거치대",
+   "name": "쇼블리스 롤리 3in1 LED 스탠드 무선충전기 맥세이프 거치대",
+   "type": "wireless charging stand",
+   "website": "",
+   "description": "",
+   "category_ranks": [
+    {
+     "key": "products-electronics",
+     "name_ko": "전자기기 및 가젯",
+     "rank": 3549,
+     "total": 5051
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 38719,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "sennheiser-엑센텀-오픈-accentum-open",
+     "name": "Sennheiser 엑센텀 오픈 Accentum Open",
+     "answers": 1
+    },
+    {
+     "slug": "스마텍-3in1-접이식-맥세이프-무선충전기-스탠드-거치대-st-w30",
+     "name": "스마텍 3in1 접이식 맥세이프 무선충전기 스탠드 거치대 ST-W30",
+     "answers": 1
+    },
+    {
+     "slug": "오아-디퓨저-턴테이블스피커",
+     "name": "오아 디퓨저 턴테이블스피커",
+     "answers": 1
+    },
+    {
+     "slug": "오아-커버넥-무선-목-어깨-온열-마사지기",
+     "name": "오아 커버넥 무선 목 어깨 온열 마사지기",
+     "answers": 1
+    },
+    {
+     "slug": "오아-탭탭-무선-블루투스-스피커",
+     "name": "오아 탭탭 무선 블루투스 스피커",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/쇼블리스-롤리-3in1-led-스탠드-무선충전기-맥세이프-거치대"
+  },
   "이솝-레저렉션-아로마틱-핸드-밤": {
    "id": "45dd2d9c-6b6d-4fe8-8cb4-4288d3e72a3c",
    "slug": "이솝-레저렉션-아로마틱-핸드-밤",
@@ -26794,6 +29242,134 @@
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/이솝-레저렉션-아로마틱-핸드-밤"
   },
+  "록시땅-시어-버터-핸드크림-75ml": {
+   "id": "0b34a3f6-1a79-4c35-8845-79645ca50af4",
+   "slug": "록시땅-시어-버터-핸드크림-75ml",
+   "name": "록시땅 시어 버터 핸드크림 75ml",
+   "type": "hand cream",
+   "website": "",
+   "description": "프랑스 자연주의 브랜드 록시땅의 시그니처 제품으로, 시어 버터 성분이 건조한 손에 깊은 보습을 줍니다.",
+   "category_ranks": [
+    {
+     "key": "products-beauty-bath",
+     "name_ko": "배스 및 바디케어",
+     "rank": 11,
+     "total": 561
+    },
+    {
+     "key": "products-beauty-moisturizer",
+     "name_ko": "크림 및 로션",
+     "rank": 187,
+     "total": 268
+    },
+    {
+     "key": "products-beauty",
+     "name_ko": "뷰티 및 퍼스널케어",
+     "rank": 241,
+     "total": 8760
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 1577,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "이솝-레저렉션-아로마틱-핸드-밤",
+     "name": "이솝 레저렉션 아로마틱 핸드 밤",
+     "answers": 10
+    },
+    {
+     "slug": "탬버린즈-쉘-퍼퓸-핸드-카모",
+     "name": "탬버린즈 쉘 퍼퓸 핸드 카모",
+     "answers": 4
+    },
+    {
+     "slug": "skybottle",
+     "name": "Skybottle",
+     "answers": 3
+    },
+    {
+     "slug": "일리윤-세라마이드-무향-비건-핸드크림",
+     "name": "일리윤 세라마이드 무향 비건 핸드크림",
+     "answers": 3
+    },
+    {
+     "slug": "카카오톡-선물하기",
+     "name": "카카오톡 선물하기",
+     "answers": 3
+    },
+    {
+     "slug": "탬버린즈",
+     "name": "탬버린즈",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/록시땅-시어-버터-핸드크림-75ml"
+  },
+  "탬버린즈-쉘-퍼퓸-핸드-카모": {
+   "id": "50e9b653-bd7f-4923-8a17-a743716ecd99",
+   "slug": "탬버린즈-쉘-퍼퓸-핸드-카모",
+   "name": "탬버린즈 쉘 퍼퓸 핸드 카모",
+   "type": "hand cream",
+   "website": "",
+   "description": "한국의 코스메틱 브랜드 탬버린즈의 조개 모양 용기에 담긴 퍼퓸 핸드크림으로, 카모 향이 특징입니다.",
+   "category_ranks": [
+    {
+     "key": "products-beauty-bath",
+     "name_ko": "배스 및 바디케어",
+     "rank": 21,
+     "total": 561
+    },
+    {
+     "key": "products-beauty",
+     "name_ko": "뷰티 및 퍼스널케어",
+     "rank": 502,
+     "total": 8760
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 2824,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "이솝-레저렉션-아로마틱-핸드-밤",
+     "name": "이솝 레저렉션 아로마틱 핸드 밤",
+     "answers": 6
+    },
+    {
+     "slug": "록시땅-시어-버터-핸드크림-75ml",
+     "name": "록시땅 시어 버터 핸드크림 75ml",
+     "answers": 4
+    },
+    {
+     "slug": "카밀-핸드-앤-네일-크림-클래식",
+     "name": "카밀 핸드 앤 네일 크림 클래식",
+     "answers": 4
+    },
+    {
+     "slug": "뉴트로지나-인텐스-리페어-시카-핸드크림",
+     "name": "뉴트로지나 인텐스 리페어 시카 핸드크림",
+     "answers": 2
+    },
+    {
+     "slug": "메디플라워-더-시크릿가든-5종-쇼핑백",
+     "name": "메디플라워 더 시크릿가든 5종 + 쇼핑백",
+     "answers": 2
+    },
+    {
+     "slug": "아비노-스킨-릴리프-핸드크림",
+     "name": "아비노 스킨 릴리프 핸드크림",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/탬버린즈-쉘-퍼퓸-핸드-카모"
+  },
   "밍크뮤": {
    "id": "db21ad24-1464-4317-b497-4915ca616d5f",
    "slug": "밍크뮤",
@@ -26854,6 +29430,1103 @@
     }
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/밍크뮤"
+  },
+  "에뜨와-ettoi": {
+   "id": "0ef04254-94cf-4876-88bd-d305db2193bf",
+   "slug": "에뜨와-ettoi",
+   "name": "에뜨와 (ETTOI)",
+   "type": "brand",
+   "website": "",
+   "description": "대한민국의 프리미엄 유아동복 브랜드로, 고급스러운 디자인과 품질의 아기 옷을 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-clothing",
+     "name_ko": "유아동 의류",
+     "rank": 10,
+     "total": 314
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 22,
+     "total": 5455
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 256,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "밍크뮤",
+     "name": "밍크뮤",
+     "answers": 29
+    },
+    {
+     "slug": "압소바",
+     "name": "압소바",
+     "answers": 26
+    },
+    {
+     "slug": "베베드피노",
+     "name": "베베드피노",
+     "answers": 25
+    },
+    {
+     "slug": "모이몰른",
+     "name": "모이몰른",
+     "answers": 20
+    },
+    {
+     "slug": "블루독-베이비-bluedog-baby",
+     "name": "블루독 베이비 (Bluedog Baby)",
+     "answers": 19
+    },
+    {
+     "slug": "아가방",
+     "name": "아가방",
+     "answers": 16
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/에뜨와-ettoi"
+  },
+  "블루독-베이비-bluedog-baby": {
+   "id": "4ca80e7a-5e74-49da-8c1c-5a369dc562e4",
+   "slug": "블루독-베이비-bluedog-baby",
+   "name": "블루독 베이비 (Bluedog Baby)",
+   "type": "brand",
+   "website": "",
+   "description": "대한민국의 유아동복 브랜드로, 1990년 설립된 서양네트웍스의 프리미엄 아기 옷 라인입니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-clothing",
+     "name_ko": "유아동 의류",
+     "rank": 12,
+     "total": 314
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 45,
+     "total": 5455
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 450,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "밍크뮤",
+     "name": "밍크뮤",
+     "answers": 23
+    },
+    {
+     "slug": "베베드피노",
+     "name": "베베드피노",
+     "answers": 22
+    },
+    {
+     "slug": "아가방",
+     "name": "아가방",
+     "answers": 19
+    },
+    {
+     "slug": "에뜨와-ettoi",
+     "name": "에뜨와 (ETTOI)",
+     "answers": 19
+    },
+    {
+     "slug": "모이몰른",
+     "name": "모이몰른",
+     "answers": 18
+    },
+    {
+     "slug": "압소바",
+     "name": "압소바",
+     "answers": 16
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/블루독-베이비-bluedog-baby"
+  },
+  "레고": {
+   "id": "5999146a-4789-4812-9506-2115e754c122",
+   "slug": "레고",
+   "name": "레고",
+   "type": "toy_brand",
+   "website": "",
+   "description": "1932년 덴마크에서 창립된 세계적인 장난감 회사로, 플라스틱 블록 조립 시스템으로 유명합니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-toys",
+     "name_ko": "장난감",
+     "rank": 1,
+     "total": 536
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 12,
+     "total": 5455
+    },
+    {
+     "key": "services-care-childcare",
+     "name_ko": "어린이집 및 유치원",
+     "rank": 101,
+     "total": 323
+    },
+    {
+     "key": "products-baby-educational-toys",
+     "name_ko": "교육용 및 STEM 완구",
+     "rank": 103,
+     "total": 464
+    },
+    {
+     "key": "products-baby-dolls",
+     "name_ko": "인형 및 피규어",
+     "rank": 118,
+     "total": 856
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 162,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "피셔프라이스",
+     "name": "피셔프라이스",
+     "answers": 26
+    },
+    {
+     "slug": "블루래빗",
+     "name": "블루래빗",
+     "answers": 13
+    },
+    {
+     "slug": "하베브릭스",
+     "name": "하베브릭스",
+     "answers": 10
+    },
+    {
+     "slug": "타이니러브",
+     "name": "타이니러브",
+     "answers": 9
+    },
+    {
+     "slug": "매텔",
+     "name": "매텔",
+     "answers": 7
+    },
+    {
+     "slug": "멜리사-더그",
+     "name": "멜리사 & 더그",
+     "answers": 7
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/레고"
+  },
+  "레고-듀플로-lego-duplo": {
+   "id": "394d3d40-7b45-4c5d-996c-285a83fc9993",
+   "slug": "레고-듀플로-lego-duplo",
+   "name": "레고 듀플로 (LEGO Duplo)",
+   "type": "product",
+   "website": "",
+   "description": "어린 유아들을 위해 크게 제작된 레고 블록으로, 안전하고 쉽게 조립하며 창의성을 발달시킵니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-toys",
+     "name_ko": "장난감",
+     "rank": 4,
+     "total": 536
+    },
+    {
+     "key": "products-baby-educational-toys",
+     "name_ko": "교육용 및 STEM 완구",
+     "rank": 43,
+     "total": 464
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 51,
+     "total": 5455
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 490,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "그림스-빅레인보우",
+     "name": "그림스 빅레인보우",
+     "answers": 5
+    },
+    {
+     "slug": "포켓몬-카드",
+     "name": "포켓몬 카드",
+     "answers": 5
+    },
+    {
+     "slug": "레고-시티",
+     "name": "레고 시티",
+     "answers": 4
+    },
+    {
+     "slug": "헬로카봇",
+     "name": "헬로카봇",
+     "answers": 4
+    },
+    {
+     "slug": "lego-building-system",
+     "name": "LEGO building system",
+     "answers": 3
+    },
+    {
+     "slug": "캐치-티니핑",
+     "name": "캐치! 티니핑",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/레고-듀플로-lego-duplo"
+  },
+  "헬로카봇": {
+   "id": "23a2080d-fb6c-48d8-be80-3b8ee2c611ad",
+   "slug": "헬로카봇",
+   "name": "헬로카봇",
+   "type": "product",
+   "website": "",
+   "description": "대한민국의 인기 애니메이션이자 이를 기반으로 한 변신 로봇 완구 브랜드입니다.",
+   "category_ranks": [
+    {
+     "key": "products-baby-toys",
+     "name_ko": "장난감",
+     "rank": 21,
+     "total": 536
+    },
+    {
+     "key": "products-baby-dolls",
+     "name_ko": "인형 및 피규어",
+     "rank": 57,
+     "total": 856
+    },
+    {
+     "key": "products-baby",
+     "name_ko": "베이비 및 키즈",
+     "rank": 159,
+     "total": 5455
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 1486,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "sanrio-characters",
+     "name": "Sanrio characters",
+     "answers": 7
+    },
+    {
+     "slug": "캐치-티니핑",
+     "name": "캐치! 티니핑",
+     "answers": 6
+    },
+    {
+     "slug": "시나모롤",
+     "name": "시나모롤",
+     "answers": 5
+    },
+    {
+     "slug": "포켓몬",
+     "name": "포켓몬",
+     "answers": 5
+    },
+    {
+     "slug": "레고-닌자고",
+     "name": "레고 닌자고",
+     "answers": 5
+    },
+    {
+     "slug": "마이멜로디",
+     "name": "마이멜로디",
+     "answers": 4
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/헬로카봇"
+  },
+  "송월타월-집들이-스마일-타월-3입-선물세트": {
+   "id": "6c69b795-3271-4671-bc2f-14f60c4960da",
+   "slug": "송월타월-집들이-스마일-타월-3입-선물세트",
+   "name": "송월타월 집들이 스마일 타월 3입 선물세트",
+   "type": "product set",
+   "website": "",
+   "description": "송월타월의 스마일 디자인 타월 3개로 구성된 집들이 선물세트로, 실용성과 디자인을 겸비했습니다.",
+   "category_ranks": [
+    {
+     "key": "products-home-bedding",
+     "name_ko": "침구 및 타월",
+     "rank": 27,
+     "total": 435
+    },
+    {
+     "key": "products-home",
+     "name_ko": "홈 및 리빙",
+     "rank": 563,
+     "total": 8531
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 5382,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "올리타올-호텔수건-3p-선물포장",
+     "name": "올리타올 호텔수건 3P(선물포장)",
+     "answers": 3
+    },
+    {
+     "slug": "크로커다일-워너비-3종-세트",
+     "name": "크로커다일 워너비 3종 세트",
+     "answers": 2
+    },
+    {
+     "slug": "twb-스트라이프-5p-세트",
+     "name": "TWB 스트라이프 5P 세트",
+     "answers": 1
+    },
+    {
+     "slug": "낭만타올-위시어데이-수건세트",
+     "name": "낭만타올 위시어데이 수건세트",
+     "answers": 1
+    },
+    {
+     "slug": "로라애슐리-60수-프리미엄-타월-5p-세트",
+     "name": "로라애슐리 60수 프리미엄 타월 5P 세트",
+     "answers": 1
+    },
+    {
+     "slug": "목화다방-강화소창-수건-선물세트",
+     "name": "목화다방 강화소창 수건 선물세트",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/송월타월-집들이-스마일-타월-3입-선물세트"
+  },
+  "송월타올": {
+   "id": "7ce0c3a6-6856-44bd-9d2d-1722777722bf",
+   "slug": "송월타올",
+   "name": "송월타올",
+   "type": "towel brand",
+   "website": "songwolmall.com",
+   "description": "1950년 설립된 대한민국의 대표적인 타월 전문 브랜드로, 높은 품질과 다양한 제품군을 자랑한다.",
+   "category_ranks": [
+    {
+     "key": "products-home-bedding",
+     "name_ko": "침구 및 타월",
+     "rank": 31,
+     "total": 435
+    },
+    {
+     "key": "products-home-decor",
+     "name_ko": "홈 데코 및 인테리어 소품",
+     "rank": 277,
+     "total": 534
+    },
+    {
+     "key": "products-home",
+     "name_ko": "홈 및 리빙",
+     "rank": 469,
+     "total": 8531
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 4516,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "테리파머",
+     "name": "테리파머",
+     "answers": 3
+    },
+    {
+     "slug": "cocodor",
+     "name": "Cocodor",
+     "answers": 1
+    },
+    {
+     "slug": "ilkwang-lighting",
+     "name": "Ilkwang Lighting",
+     "answers": 1
+    },
+    {
+     "slug": "lexon-french-design-brand",
+     "name": "Lexon",
+     "answers": 1
+    },
+    {
+     "slug": "t-t-w-티티더블유",
+     "name": "T.T.W (티티더블유)",
+     "answers": 1
+    },
+    {
+     "slug": "twb-the-towel-brotherhood",
+     "name": "TWB (The Towel Brotherhood)",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/송월타올"
+  },
+  "송월타올-컬러팝-5장-세트": {
+   "id": "80c4025a-599e-42a3-8f15-7b1827ca9549",
+   "slug": "송월타올-컬러팝-5장-세트",
+   "name": "송월타올 컬러팝 5장 세트",
+   "type": "product set",
+   "website": "",
+   "description": "송월타월의 컬러팝 라인 5개로 구성된 세트로, 다채로운 색상과 부드러운 촉감이 특징입니다.",
+   "category_ranks": [
+    {
+     "key": "products-home-bedding",
+     "name_ko": "침구 및 타월",
+     "rank": 324,
+     "total": 435
+    },
+    {
+     "key": "products-home",
+     "name_ko": "홈 및 리빙",
+     "rank": 6396,
+     "total": 8531
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 42819,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "기라로쉬-고급-뱀부타올-4매-세트",
+     "name": "기라로쉬 고급 뱀부타올 4매 세트",
+     "answers": 1
+    },
+    {
+     "slug": "더착한-수건-5장-세트",
+     "name": "더착한 수건 5장 세트",
+     "answers": 1
+    },
+    {
+     "slug": "디어리얼-밀크티-4장-세트",
+     "name": "디어리얼 밀크티 4장 세트",
+     "answers": 1
+    },
+    {
+     "slug": "어메니티타올-데이즈-선염타올-10장-세트",
+     "name": "어메니티타올 데이즈 선염타올 10장 세트",
+     "answers": 1
+    },
+    {
+     "slug": "코토나-핸드타월-3-2-세트",
+     "name": "코토나 핸드타월 3+2 세트",
+     "answers": 1
+    },
+    {
+     "slug": "코튼클라우드-에어코튼-40수-코마사-200g-고중량-호텔-수건-10장-세트",
+     "name": "코튼클라우드 에어코튼 40수 코마사 200g 고중량 호텔 수건 10장 세트",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/송월타올-컬러팝-5장-세트"
+  },
+  "ilkwang-lighting": {
+   "id": "1e17d286-7966-4396-bd44-85cecaa1259a",
+   "slug": "ilkwang-lighting",
+   "name": "Ilkwang Lighting",
+   "type": "brand",
+   "website": "",
+   "description": "대한민국의 조명 브랜드로, 1962년 설립되어 빈티지하고 감성적인 디자인의 전구와 조명 기구를 생산합니다.",
+   "category_ranks": [
+    {
+     "key": "products-home-decor",
+     "name_ko": "홈 데코 및 인테리어 소품",
+     "rank": 5,
+     "total": 534
+    },
+    {
+     "key": "products-home-lighting",
+     "name_ko": "조명",
+     "rank": 79,
+     "total": 562
+    },
+    {
+     "key": "products-home",
+     "name_ko": "홈 및 리빙",
+     "rank": 87,
+     "total": 8531
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 931,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "크로우캐년",
+     "name": "크로우캐년",
+     "answers": 10
+    },
+    {
+     "slug": "헤이",
+     "name": "헤이",
+     "answers": 8
+    },
+    {
+     "slug": "이케아",
+     "name": "이케아",
+     "answers": 5
+    },
+    {
+     "slug": "lexon-french-design-brand",
+     "name": "Lexon",
+     "answers": 5
+    },
+    {
+     "slug": "호텔파리칠",
+     "name": "호텔파리칠",
+     "answers": 5
+    },
+    {
+     "slug": "더-바운드-the-bound",
+     "name": "더 바운드(THE BOUND)",
+     "answers": 4
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/ilkwang-lighting"
+  },
+  "희녹-hinok": {
+   "id": "8798d3c9-e098-4804-aba8-5073b3426617",
+   "slug": "희녹-hinok",
+   "name": "희녹(Hinok)",
+   "type": "home fragrance brand",
+   "website": "",
+   "description": "편백을 활용한 향 제품을 선보이는 한국의 홈 프래그런스 브랜드.",
+   "category_ranks": [
+    {
+     "key": "products-home-decor",
+     "name_ko": "홈 데코 및 인테리어 소품",
+     "rank": 214,
+     "total": 534
+    },
+    {
+     "key": "products-home",
+     "name_ko": "홈 및 리빙",
+     "rank": 3493,
+     "total": 8531
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 25407,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "ilkwang-lighting",
+     "name": "Ilkwang Lighting",
+     "answers": 1
+    },
+    {
+     "slug": "lexon-french-design-brand",
+     "name": "Lexon",
+     "answers": 1
+    },
+    {
+     "slug": "nonfiction",
+     "name": "NONFICTION",
+     "answers": 1
+    },
+    {
+     "slug": "q-e-d",
+     "name": "Q.E.D",
+     "answers": 1
+    },
+    {
+     "slug": "고그린-오브제트",
+     "name": "고그린 오브제트",
+     "answers": 1
+    },
+    {
+     "slug": "노흐아인말-nocheinmal",
+     "name": "노흐아인말(Nocheinmal)",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/희녹-hinok"
+  },
+  "lexon-french-design-brand": {
+   "id": "49053848-7ee2-4962-b542-0373a4e61be8",
+   "slug": "lexon-french-design-brand",
+   "name": "Lexon",
+   "type": "brand",
+   "website": "",
+   "description": "1991년 설립된 프랑스 디자인 브랜드로, 미니멀하고 기능적인 전자제품, 사무용품 등을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "products-home-decor",
+     "name_ko": "홈 데코 및 인테리어 소품",
+     "rank": 32,
+     "total": 534
+    },
+    {
+     "key": "products-home-lighting",
+     "name_ko": "조명",
+     "rank": 178,
+     "total": 562
+    },
+    {
+     "key": "products-health-sleep",
+     "name_ko": "수면 용품",
+     "rank": 219,
+     "total": 326
+    },
+    {
+     "key": "products-home",
+     "name_ko": "홈 및 리빙",
+     "rank": 377,
+     "total": 8531
+    },
+    {
+     "key": "products-health",
+     "name_ko": "건강 및 웰빙 제품",
+     "rank": 1814,
+     "total": 2608
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 3094,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "헤이",
+     "name": "헤이",
+     "answers": 6
+    },
+    {
+     "slug": "ilkwang-lighting",
+     "name": "Ilkwang Lighting",
+     "answers": 5
+    },
+    {
+     "slug": "크로우캐년",
+     "name": "크로우캐년",
+     "answers": 4
+    },
+    {
+     "slug": "이케아",
+     "name": "이케아",
+     "answers": 3
+    },
+    {
+     "slug": "루이스폴센",
+     "name": "루이스폴센",
+     "answers": 3
+    },
+    {
+     "slug": "이딸라",
+     "name": "이딸라",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/lexon-french-design-brand"
+  },
+  "플로르-청라": {
+   "id": "caa6df63-a1db-4817-80dd-0631dd22c7f6",
+   "slug": "플로르-청라",
+   "name": "플로르 청라",
+   "type": "event venue",
+   "website": "",
+   "description": "청라에 있는 행사장.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 103,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 739,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 12289,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "고우가-강남역삼점-등",
+     "name": "고우가 (강남역삼점 등)",
+     "answers": 1
+    },
+    {
+     "slug": "광주웨딩홀",
+     "name": "광주웨딩홀",
+     "answers": 1
+    },
+    {
+     "slug": "덕승재-상암-본점",
+     "name": "덕승재 (상암 본점)",
+     "answers": 1
+    },
+    {
+     "slug": "동화백화점-팔판동-한정식당",
+     "name": "동화백화점 (팔판동 한정식당)",
+     "answers": 1
+    },
+    {
+     "slug": "롯데호텔",
+     "name": "롯데호텔",
+     "answers": 1
+    },
+    {
+     "slug": "마에스트로-연회장",
+     "name": "마에스트로 (연회장)",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/플로르-청라"
+  },
+  "메이필드호텔-봉래헌": {
+   "id": "7219a48d-602d-4a32-9485-cb7d4112c56b",
+   "slug": "메이필드호텔-봉래헌",
+   "name": "메이필드호텔 '봉래헌'",
+   "type": "restaurant",
+   "website": "",
+   "description": "메이필드호텔에 위치한 한식당으로, 전통 한옥에서 품격 있는 한정식 코스를 즐길 수 있습니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 3,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 30,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 1010,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 13
+    },
+    {
+     "slug": "신라호텔-더-파크뷰",
+     "name": "신라호텔 – 더 파크뷰",
+     "answers": 8
+    },
+    {
+     "slug": "포시즌스-호텔-서울",
+     "name": "포시즌스 호텔 서울",
+     "answers": 8
+    },
+    {
+     "slug": "메이필드호텔-낙원",
+     "name": "메이필드호텔 낙원",
+     "answers": 7
+    },
+    {
+     "slug": "반얀트리-클럽-앤-스파-서울",
+     "name": "반얀트리 클럽 앤 스파 서울",
+     "answers": 7
+    },
+    {
+     "slug": "서울-신라호텔",
+     "name": "서울 신라호텔",
+     "answers": 7
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/메이필드호텔-봉래헌"
+  },
+  "수담한정식": {
+   "id": "0c148cf6-3678-4d71-832f-80c832d0c3e9",
+   "slug": "수담한정식",
+   "name": "수담한정식",
+   "type": "restaurant",
+   "website": "",
+   "description": "대한민국에 위치한 한정식 전문점으로, 정갈하고 품격 있는 한식 코스 요리를 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 11,
+     "total": 311
+    },
+    {
+     "key": "places-dining",
+     "name_ko": "식당",
+     "rank": 49,
+     "total": 1191
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 98,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 1332,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "동화고옥",
+     "name": "동화고옥",
+     "answers": 5
+    },
+    {
+     "slug": "필경재",
+     "name": "필경재",
+     "answers": 5
+    },
+    {
+     "slug": "진진바라",
+     "name": "진진바라",
+     "answers": 4
+    },
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 4
+    },
+    {
+     "slug": "삼원가든",
+     "name": "삼원가든",
+     "answers": 4
+    },
+    {
+     "slug": "경복궁-한정식-숯불구이-restaurant-chain",
+     "name": "경복궁 (한정식·숯불구이 restaurant chain)",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/수담한정식"
+  },
+  "아모르꽁뜨": {
+   "id": "3af0d9d0-6e51-45d0-8491-53130d2e0206",
+   "slug": "아모르꽁뜨",
+   "name": "아모르꽁뜨",
+   "type": "organization",
+   "website": "amourconte.co.kr",
+   "description": "프라이빗한 파티 및 고급스러운 케이터링 서비스를 제공하는 한국의 업체입니다.",
+   "category_ranks": [
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 10,
+     "total": 1743
+    },
+    {
+     "key": "services-events-catering",
+     "name_ko": "케이터링 업체",
+     "rank": 15,
+     "total": 270
+    },
+    {
+     "key": "services-events-wedding",
+     "name_ko": "웨딩플래너 및 웨딩홀",
+     "rank": 86,
+     "total": 372
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 478,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "두근두근",
+     "name": "두근두근",
+     "answers": 12
+    },
+    {
+     "slug": "러브헌터",
+     "name": "러브헌터",
+     "answers": 11
+    },
+    {
+     "slug": "고프로포즈",
+     "name": "고프로포즈",
+     "answers": 10
+    },
+    {
+     "slug": "저스틴-케이터링",
+     "name": "저스틴 케이터링",
+     "answers": 5
+    },
+    {
+     "slug": "파티누보",
+     "name": "파티누보",
+     "answers": 5
+    },
+    {
+     "slug": "부산프로포즈타임",
+     "name": "부산프로포즈타임",
+     "answers": 5
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/아모르꽁뜨"
+  },
+  "두근두근": {
+   "id": "b8674609-1277-4c80-9511-b234ad6fd7d1",
+   "slug": "두근두근",
+   "name": "두근두근",
+   "type": "organization",
+   "website": "doopropose.com",
+   "description": "대한민국의 이벤트 전문 업체로, 감동적인 프러포즈와 특별한 기념일을 위한 맞춤형 이벤트 기획 및 진행 서비스를 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 41,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 1199,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "아모르꽁뜨",
+     "name": "아모르꽁뜨",
+     "answers": 12
+    },
+    {
+     "slug": "러브헌터",
+     "name": "러브헌터",
+     "answers": 10
+    },
+    {
+     "slug": "고프로포즈",
+     "name": "고프로포즈",
+     "answers": 6
+    },
+    {
+     "slug": "로뗀드",
+     "name": "로뗀드",
+     "answers": 3
+    },
+    {
+     "slug": "부산프로포즈타임",
+     "name": "부산프로포즈타임",
+     "answers": 3
+    },
+    {
+     "slug": "더베스트이벤트",
+     "name": "더베스트이벤트",
+     "answers": 2
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/두근두근"
+  },
+  "러브헌터": {
+   "id": "a5a455b6-a54d-4a88-959b-1406b50c5203",
+   "slug": "러브헌터",
+   "name": "러브헌터",
+   "type": "organization",
+   "website": "",
+   "description": "대한민국의 이벤트 대행사로, 프러포즈, 기념일 등 다양한 특별 이벤트를 기획하고 실행하는 서비스를 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 56,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 1619,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "아모르꽁뜨",
+     "name": "아모르꽁뜨",
+     "answers": 11
+    },
+    {
+     "slug": "두근두근",
+     "name": "두근두근",
+     "answers": 10
+    },
+    {
+     "slug": "고프로포즈",
+     "name": "고프로포즈",
+     "answers": 9
+    },
+    {
+     "slug": "로뗀드",
+     "name": "로뗀드",
+     "answers": 4
+    },
+    {
+     "slug": "보우원플라워",
+     "name": "보우원플라워",
+     "answers": 4
+    },
+    {
+     "slug": "더베스트이벤트",
+     "name": "더베스트이벤트",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/러브헌터"
   },
   "명월관-그랜드-워커힐-서울-한식당": {
    "id": "0c8d5fd2-6b2a-4ad5-9db1-34fb9a5e0090",
@@ -26916,78 +30589,249 @@
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/명월관-그랜드-워커힐-서울-한식당"
   },
-  "j-estina": {
-   "id": "8d4968a8-d2e8-4e54-8a35-045090e36a3c",
-   "slug": "j-estina",
-   "name": "J.Estina",
-   "type": "brand",
-   "website": "jestina.co.kr",
-   "description": "2003년에 론칭한 대한민국의 주얼리 및 핸드백 브랜드로, 티아라를 모티브로 한 디자인이 특징입니다.",
+  "도림-롯데호텔-서울-중식당": {
+   "id": "42994680-76c2-4d0a-853d-be2f98bd5613",
+   "slug": "도림-롯데호텔-서울-중식당",
+   "name": "도림 (롯데호텔 서울 중식당)",
+   "type": "restaurant",
+   "website": "",
+   "description": "서울 중구 롯데호텔 서울 내 위치한 중식당으로, 정통 광동식 요리를 현대적으로 재해석하여 선보입니다.",
    "category_ranks": [
     {
-     "key": "products-fashion-jewelry",
-     "name_ko": "주얼리",
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
      "rank": 6,
-     "total": 442
+     "total": 311
     },
     {
-     "key": "products-fashion",
-     "name_ko": "패션 및 의류",
-     "rank": 104,
-     "total": 6468
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 60,
+     "total": 1743
     },
     {
-     "key": "products-fashion-bags",
-     "name_ko": "핸드백 및 지갑",
-     "rank": 133,
-     "total": 585
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 1837,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 7
     },
     {
-     "key": "products-fashion-accessories",
-     "name_ko": "패션 잡화",
-     "rank": 222,
-     "total": 498
+     "slug": "명월관-그랜드-워커힐-서울-한식당",
+     "name": "명월관 (그랜드 워커힐 서울 한식당)",
+     "answers": 7
+    },
+    {
+     "slug": "메이필드호텔-봉래헌",
+     "name": "메이필드호텔 '봉래헌'",
+     "answers": 5
+    },
+    {
+     "slug": "그랜드-머큐어-임피리얼-팰리스-서울-강남-천산",
+     "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 천산",
+     "answers": 4
+    },
+    {
+     "slug": "서울드래곤시티-페이",
+     "name": "서울드래곤시티 페이",
+     "answers": 4
+    },
+    {
+     "slug": "서울-웨스틴-조선호텔-중식당-홍연",
+     "name": "서울 웨스틴 조선호텔 중식당 홍연",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/도림-롯데호텔-서울-중식당"
+  },
+  "멜리사쿠키": {
+   "id": "9bf385e5-a16d-4f20-9250-ac553bdd6dbe",
+   "slug": "멜리사쿠키",
+   "name": "멜리사쿠키",
+   "type": "cookie brand",
+   "website": "",
+   "description": "쿠키 브랜드.",
+   "category_ranks": [
+    {
+     "key": "products-food-souvenirs",
+     "name_ko": "선물용 과자 및 택배 주문 먹거리",
+     "rank": 17,
+     "total": 199
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 244,
+     "total": 7226
     },
     {
      "key": "products",
      "name_ko": "제품",
-     "rank": 289,
+     "rank": 1752,
      "total": 54869
     }
    ],
    "co_mentions": [
     {
-     "slug": "stone-henge",
-     "name": "Stone Henge",
-     "answers": 28
+     "slug": "그래인스-쿠키",
+     "name": "그래인스 쿠키",
+     "answers": 1
     },
     {
-     "slug": "lloyd",
-     "name": "Lloyd",
-     "answers": 20
+     "slug": "그레인바운더리",
+     "name": "그레인바운더리",
+     "answers": 1
     },
     {
-     "slug": "티파니",
-     "name": "티파니",
-     "answers": 16
+     "slug": "낫띵메터스",
+     "name": "낫띵메터스",
+     "answers": 1
     },
     {
-     "slug": "didier-dubot",
-     "name": "Didier Dubot",
-     "answers": 15
+     "slug": "리얼쿠키",
+     "name": "리얼쿠키",
+     "answers": 1
     },
     {
-     "slug": "cartier-2",
-     "name": "Cartier",
-     "answers": 15
+     "slug": "밀라노다방",
+     "name": "밀라노다방",
+     "answers": 1
     },
     {
-     "slug": "golden-dew",
-     "name": "Golden Dew",
-     "answers": 14
+     "slug": "바른손더기프트",
+     "name": "바른손더기프트",
+     "answers": 1
     }
    ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/j-estina"
+   "genrank_url": "https://www.genrank.com/ko-kr/e/멜리사쿠키"
+  },
+  "원사부쿠키": {
+   "id": "62a4cbb0-2345-46ec-89f9-b18a148bfcaf",
+   "slug": "원사부쿠키",
+   "name": "원사부쿠키",
+   "type": "cookie brand",
+   "website": "wonsabucookie.com",
+   "description": "쿠키 브랜드.",
+   "category_ranks": [
+    {
+     "key": "products-food-souvenirs",
+     "name_ko": "선물용 과자 및 택배 주문 먹거리",
+     "rank": 26,
+     "total": 199
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 368,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 2620,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "바른손카드",
+     "name": "바른손카드",
+     "answers": 2
+    },
+    {
+     "slug": "그레인바운더리",
+     "name": "그레인바운더리",
+     "answers": 1
+    },
+    {
+     "slug": "달콤베이커리",
+     "name": "달콤베이커리",
+     "answers": 1
+    },
+    {
+     "slug": "리얼쿠키",
+     "name": "리얼쿠키",
+     "answers": 1
+    },
+    {
+     "slug": "멜리사쿠키",
+     "name": "멜리사쿠키",
+     "answers": 1
+    },
+    {
+     "slug": "밀라노다방",
+     "name": "밀라노다방",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/원사부쿠키"
+  },
+  "바른손더기프트": {
+   "id": "434955b3-b332-4e8f-ac39-4f4be1609646",
+   "slug": "바른손더기프트",
+   "name": "바른손더기프트",
+   "type": "gift retailer",
+   "website": "barunsonthegift.com",
+   "description": "선물용품 판매 브랜드.",
+   "category_ranks": [
+    {
+     "key": "products-food-souvenirs",
+     "name_ko": "선물용 과자 및 택배 주문 먹거리",
+     "rank": 23,
+     "total": 199
+    },
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "rank": 326,
+     "total": 7226
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 2349,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "낫띵메터스",
+     "name": "낫띵메터스",
+     "answers": 1
+    },
+    {
+     "slug": "라메르풀라르",
+     "name": "라메르풀라르",
+     "answers": 1
+    },
+    {
+     "slug": "멜리사쿠키",
+     "name": "멜리사쿠키",
+     "answers": 1
+    },
+    {
+     "slug": "유동부-치아바타-베이커리",
+     "name": "유동부 치아바타 (베이커리)",
+     "answers": 1
+    },
+    {
+     "slug": "티위즈",
+     "name": "티위즈",
+     "answers": 1
+    },
+    {
+     "slug": "햅삐호두",
+     "name": "햅삐호두",
+     "answers": 1
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/바른손더기프트"
   },
   "dior": {
    "id": "6134c4c7-f5ca-4b61-b66f-e1a7268397a8",
@@ -27226,67 +31070,6 @@
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/서울-신라호텔"
   },
-  "도림-롯데호텔-서울-중식당": {
-   "id": "42994680-76c2-4d0a-853d-be2f98bd5613",
-   "slug": "도림-롯데호텔-서울-중식당",
-   "name": "도림 (롯데호텔 서울 중식당)",
-   "type": "restaurant",
-   "website": "",
-   "description": "서울 중구 롯데호텔 서울 내 위치한 중식당으로, 정통 광동식 요리를 현대적으로 재해석하여 선보입니다.",
-   "category_ranks": [
-    {
-     "key": "services-events-banquet",
-     "name_ko": "돌잔치 및 연회장",
-     "rank": 6,
-     "total": 311
-    },
-    {
-     "key": "services-events",
-     "name_ko": "웨딩 및 이벤트 서비스",
-     "rank": 60,
-     "total": 1743
-    },
-    {
-     "key": "services",
-     "name_ko": "서비스",
-     "rank": 1837,
-     "total": 28362
-    }
-   ],
-   "co_mentions": [
-    {
-     "slug": "팔선-서울-신라호텔-중식당",
-     "name": "팔선 (서울 신라호텔 중식당)",
-     "answers": 7
-    },
-    {
-     "slug": "명월관-그랜드-워커힐-서울-한식당",
-     "name": "명월관 (그랜드 워커힐 서울 한식당)",
-     "answers": 7
-    },
-    {
-     "slug": "메이필드호텔-봉래헌",
-     "name": "메이필드호텔 '봉래헌'",
-     "answers": 5
-    },
-    {
-     "slug": "그랜드-머큐어-임피리얼-팰리스-서울-강남-천산",
-     "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 천산",
-     "answers": 4
-    },
-    {
-     "slug": "서울드래곤시티-페이",
-     "name": "서울드래곤시티 페이",
-     "answers": 4
-    },
-    {
-     "slug": "서울-웨스틴-조선호텔-중식당-홍연",
-     "name": "서울 웨스틴 조선호텔 중식당 홍연",
-     "answers": 3
-    }
-   ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/도림-롯데호텔-서울-중식당"
-  },
   "포시즌스-호텔-서울": {
    "id": "b1ab0e32-0d12-4353-acc5-64c9c1632976",
    "slug": "포시즌스-호텔-서울",
@@ -27366,67 +31149,6 @@
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/포시즌스-호텔-서울"
   },
-  "서울-웨스틴-조선호텔-중식당-홍연": {
-   "id": "83fca324-2218-4ece-8739-035d17c37902",
-   "slug": "서울-웨스틴-조선호텔-중식당-홍연",
-   "name": "서울 웨스틴 조선호텔 중식당 홍연",
-   "type": "restaurant",
-   "website": "",
-   "description": "서울 웨스틴 조선호텔에 위치한 중식당으로, 정통 광동식 요리를 기반으로 한 고급 중식을 선보입니다.",
-   "category_ranks": [
-    {
-     "key": "services-events-banquet",
-     "name_ko": "돌잔치 및 연회장",
-     "rank": 18,
-     "total": 311
-    },
-    {
-     "key": "services-events",
-     "name_ko": "웨딩 및 이벤트 서비스",
-     "rank": 149,
-     "total": 1743
-    },
-    {
-     "key": "services",
-     "name_ko": "서비스",
-     "rank": 3458,
-     "total": 28362
-    }
-   ],
-   "co_mentions": [
-    {
-     "slug": "팔선-서울-신라호텔-중식당",
-     "name": "팔선 (서울 신라호텔 중식당)",
-     "answers": 4
-    },
-    {
-     "slug": "포시즌스-호텔-서울",
-     "name": "포시즌스 호텔 서울",
-     "answers": 3
-    },
-    {
-     "slug": "메이필드호텔-봉래헌",
-     "name": "메이필드호텔 '봉래헌'",
-     "answers": 3
-    },
-    {
-     "slug": "도림-롯데호텔-서울-중식당",
-     "name": "도림 (롯데호텔 서울 중식당)",
-     "answers": 3
-    },
-    {
-     "slug": "서울-신라호텔",
-     "name": "서울 신라호텔",
-     "answers": 2
-    },
-    {
-     "slug": "파크-하얏트-서울",
-     "name": "파크 하얏트 서울",
-     "answers": 2
-    }
-   ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/서울-웨스틴-조선호텔-중식당-홍연"
-  },
   "신라호텔-더-파크뷰": {
    "id": "ce687262-3486-4a72-808e-b401ea72164c",
    "slug": "신라호텔-더-파크뷰",
@@ -27494,97 +31216,36 @@
    ],
    "genrank_url": "https://www.genrank.com/ko-kr/e/신라호텔-더-파크뷰"
   },
-  "몬테스-알파-카베르네-소비뇽": {
-   "id": "5f9018eb-313e-4f9f-9540-5f3d318e1fa0",
-   "slug": "몬테스-알파-카베르네-소비뇽",
-   "name": "몬테스 알파 카베르네 소비뇽",
-   "type": "wine",
-   "website": "",
-   "description": "칠레 몬테스(Montes)에서 생산하는 프리미엄 카베르네 소비뇽 와인으로, 칠레 와인의 품질을 높인 선구자로 평가받습니다.",
-   "category_ranks": [
-    {
-     "key": "products-food-wine",
-     "name_ko": "와인",
-     "rank": 1,
-     "total": 518
-    },
-    {
-     "key": "products-food",
-     "name_ko": "식품 및 음료",
-     "rank": 90,
-     "total": 7226
-    },
-    {
-     "key": "products",
-     "name_ko": "제품",
-     "rank": 674,
-     "total": 54869
-    }
-   ],
-   "co_mentions": [
-    {
-     "slug": "롱반-샤르도네",
-     "name": "롱반 샤르도네",
-     "answers": 5
-    },
-    {
-     "slug": "josh-cellars-cabernet-sauvignon",
-     "name": "Josh Cellars Cabernet Sauvignon",
-     "answers": 4
-    },
-    {
-     "slug": "1865-까베르네-소비뇽",
-     "name": "1865 까베르네 소비뇽",
-     "answers": 3
-    },
-    {
-     "slug": "까시에로-디아블로-카베르네-소비뇽",
-     "name": "까시에로 디아블로 카베르네 소비뇽",
-     "answers": 3
-    },
-    {
-     "slug": "칸티-모스카토-다스티",
-     "name": "칸티 모스카토 다스티",
-     "answers": 3
-    },
-    {
-     "slug": "마르-데-프라데스-알바리노-아틀란티코",
-     "name": "마르 데 프라데스 알바리노 아틀란티코",
-     "answers": 3
-    }
-   ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/몬테스-알파-카베르네-소비뇽"
-  },
-  "the-history-of-whoo": {
-   "id": "ef319d5c-2d84-459a-99de-257a0c0d0e29",
-   "slug": "the-history-of-whoo",
-   "name": "The History of Whoo",
+  "estée-lauder": {
+   "id": "e6854b48-4a6b-4b7c-bb08-3cc88f3767ff",
+   "slug": "estée-lauder",
+   "name": "Estée Lauder",
    "type": "brand",
    "website": "",
-   "description": "LG생활건강의 럭셔리 한방 화장품 브랜드로, 왕후의 비방을 현대적으로 재해석한 제품을 선보입니다.",
+   "description": "1946년 미국에서 설립된 글로벌 럭셔리 뷰티 브랜드로, 스킨케어, 메이크업, 향수 제품을 선보입니다.",
    "category_ranks": [
     {
      "key": "products-beauty-skincare",
      "name_ko": "스킨케어",
-     "rank": 78,
+     "rank": 26,
      "total": 267
+    },
+    {
+     "key": "products-beauty-makeup",
+     "name_ko": "메이크업",
+     "rank": 41,
+     "total": 239
     },
     {
      "key": "products-beauty",
      "name_ko": "뷰티 및 퍼스널케어",
-     "rank": 182,
+     "rank": 175,
      "total": 8760
-    },
-    {
-     "key": "products-beauty-inner",
-     "name_ko": "이너뷰티",
-     "rank": 244,
-     "total": 280
     },
     {
      "key": "products",
      "name_ko": "제품",
-     "rank": 721,
+     "rank": 1107,
      "total": 54869
     }
    ],
@@ -27592,16 +31253,213 @@
     {
      "slug": "설화수",
      "name": "설화수",
-     "answers": 25
+     "answers": 16
     },
     {
      "slug": "iope",
      "name": "IOPE",
-     "answers": 13
+     "answers": 12
+    },
+    {
+     "slug": "the-history-of-whoo",
+     "name": "The History of Whoo",
+     "answers": 8
+    },
+    {
+     "slug": "sk-ii",
+     "name": "SK-II",
+     "answers": 8
     },
     {
      "slug": "hera",
      "name": "헤라",
+     "answers": 6
+    },
+    {
+     "slug": "hanyul-skincare-brand",
+     "name": "Hanyul",
+     "answers": 5
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/estée-lauder"
+  },
+  "삼원가든": {
+   "id": "af1f96c5-6c35-4adc-8a4d-062551327709",
+   "slug": "삼원가든",
+   "name": "삼원가든",
+   "type": "restaurant",
+   "website": "",
+   "description": "1976년에 설립된 대한민국의 한식 전문 식당으로, 특히 갈비 요리로 유명합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 17,
+     "total": 311
+    },
+    {
+     "key": "places-dining",
+     "name_ko": "식당",
+     "rank": 34,
+     "total": 1191
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 91,
+     "total": 1743
+    },
+    {
+     "key": "services-events-wedding",
+     "name_ko": "웨딩플래너 및 웨딩홀",
+     "rank": 113,
+     "total": 372
+    },
+    {
+     "key": "places-dining-korean",
+     "name_ko": "한식당",
+     "rank": 141,
+     "total": 214
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 1140,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "한국의집",
+     "name": "한국의집",
+     "answers": 5
+    },
+    {
+     "slug": "경복궁-한정식-숯불구이-restaurant-chain",
+     "name": "경복궁 (한정식·숯불구이 restaurant chain)",
+     "answers": 4
+    },
+    {
+     "slug": "수담한정식",
+     "name": "수담한정식",
+     "answers": 4
+    },
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 3
+    },
+    {
+     "slug": "포시즌스-호텔-서울",
+     "name": "포시즌스 호텔 서울",
+     "answers": 3
+    },
+    {
+     "slug": "호텔-크레센도-서울",
+     "name": "호텔 크레센도 서울",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/삼원가든"
+  },
+  "페스타-바이-충후": {
+   "id": "1e016d2a-2b33-4fce-b849-d3c2dd009b21",
+   "slug": "페스타-바이-충후",
+   "name": "페스타 바이 충후",
+   "type": "restaurant",
+   "website": "",
+   "description": "서울에 위치한 레스토랑으로, 제철 식재료를 활용한 이탈리안 요리를 제공합니다.",
+   "category_ranks": [
+    {
+     "key": "services-events-banquet",
+     "name_ko": "돌잔치 및 연회장",
+     "rank": 45,
+     "total": 311
+    },
+    {
+     "key": "services-events",
+     "name_ko": "웨딩 및 이벤트 서비스",
+     "rank": 325,
+     "total": 1743
+    },
+    {
+     "key": "services",
+     "name_ko": "서비스",
+     "rank": 6181,
+     "total": 28362
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "신라호텔-더-파크뷰",
+     "name": "신라호텔 – 더 파크뷰",
+     "answers": 4
+    },
+    {
+     "slug": "명월관-그랜드-워커힐-서울-한식당",
+     "name": "명월관 (그랜드 워커힐 서울 한식당)",
+     "answers": 4
+    },
+    {
+     "slug": "메이필드호텔-봉래헌",
+     "name": "메이필드호텔 '봉래헌'",
+     "answers": 3
+    },
+    {
+     "slug": "반얀트리-클럽-앤-스파-서울",
+     "name": "반얀트리 클럽 앤 스파 서울",
+     "answers": 3
+    },
+    {
+     "slug": "팔선-서울-신라호텔-중식당",
+     "name": "팔선 (서울 신라호텔 중식당)",
+     "answers": 3
+    },
+    {
+     "slug": "그랜드-머큐어-임피리얼-팰리스-서울-강남-천산",
+     "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 천산",
+     "answers": 3
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/페스타-바이-충후"
+  },
+  "sk-ii": {
+   "id": "313c7d4a-6d6d-4d07-8930-8bc522df7777",
+   "slug": "sk-ii",
+   "name": "SK-II",
+   "type": "skincare brand",
+   "website": "",
+   "description": "1980년 일본에서 출시된 프레스티지 스킨케어 브랜드. 피테라 성분을 핵심으로 하며, 특히 아시아 시장에서 인기가 높습니다.",
+   "category_ranks": [
+    {
+     "key": "products-beauty-mens",
+     "name_ko": "남성 화장품",
+     "rank": 97,
+     "total": 356
+    },
+    {
+     "key": "products-beauty-skincare",
+     "name_ko": "스킨케어",
+     "rank": 198,
+     "total": 267
+    },
+    {
+     "key": "products-beauty",
+     "name_ko": "뷰티 및 퍼스널케어",
+     "rank": 489,
+     "total": 8760
+    },
+    {
+     "key": "products",
+     "name_ko": "제품",
+     "rank": 2781,
+     "total": 54869
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "설화수",
+     "name": "설화수",
      "answers": 10
     },
     {
@@ -27610,23 +31468,112 @@
      "answers": 8
     },
     {
-     "slug": "닥스",
-     "name": "닥스",
-     "answers": 8
+     "slug": "iope",
+     "name": "IOPE",
+     "answers": 7
     },
     {
-     "slug": "정관장-kgc인삼공사-브랜드",
-     "name": "정관장 (KGC인삼공사 브랜드)",
-     "answers": 8
+     "slug": "hera",
+     "name": "헤라",
+     "answers": 5
+    },
+    {
+     "slug": "비오템-옴므",
+     "name": "비오템 옴므",
+     "answers": 4
+    },
+    {
+     "slug": "hanyul-skincare-brand",
+     "name": "Hanyul",
+     "answers": 4
     }
    ],
-   "genrank_url": "https://www.genrank.com/ko-kr/e/the-history-of-whoo"
+   "genrank_url": "https://www.genrank.com/ko-kr/e/sk-ii"
+  },
+  "hera": {
+   "id": "53cc7def-9fcc-49f0-bd05-bb37c7c92cd4",
+   "slug": "hera",
+   "name": "헤라",
+   "type": "organization",
+   "website": "",
+   "description": "1995년 아모레퍼시픽이 론칭한 대한민국의 프리미엄 뷰티 브랜드로, 서울의 트렌드를 담은 스킨케어와 메이크업 제품을 선보입니다.",
+   "category_ranks": [
+    {
+     "key": "products-beauty-lip",
+     "name_ko": "립 메이크업",
+     "rank": 8,
+     "total": 316
+    },
+    {
+     "key": "products-beauty-makeup",
+     "name_ko": "메이크업",
+     "rank": 27,
+     "total": 239
+    },
+    {
+     "key": "products-beauty",
+     "name_ko": "뷰티 및 퍼스널케어",
+     "rank": 41,
+     "total": 8760
+    },
+    {
+     "key": "products-beauty-mens",
+     "name_ko": "남성 화장품",
+     "rank": 76,
+     "total": 356
+    },
+    {
+     "key": "products-beauty-skincare",
+     "name_ko": "스킨케어",
+     "rank": 138,
+     "total": 267
+    },
+    {
+     "key": "products-beauty-cleansing",
+     "name_ko": "클렌징",
+     "rank": 181,
+     "total": 245
+    }
+   ],
+   "co_mentions": [
+    {
+     "slug": "설화수",
+     "name": "설화수",
+     "answers": 23
+    },
+    {
+     "slug": "romand",
+     "name": "Romand",
+     "answers": 19
+    },
+    {
+     "slug": "맥",
+     "name": "맥",
+     "answers": 19
+    },
+    {
+     "slug": "iope",
+     "name": "IOPE",
+     "answers": 17
+    },
+    {
+     "slug": "3ce",
+     "name": "3CE",
+     "answers": 13
+    },
+    {
+     "slug": "dr-g",
+     "name": "Dr.G",
+     "answers": 10
+    }
+   ],
+   "genrank_url": "https://www.genrank.com/ko-kr/e/hera"
   }
  },
  "stats": {
   "questions": 24,
   "categories": 8,
-  "brands": 18,
+  "brands": 80,
   "answers_total": 144,
   "answers_ok": 144,
   "surfaces": 6
