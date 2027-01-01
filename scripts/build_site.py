@@ -419,8 +419,8 @@ class Builder:
                          f'<span>{esc(r["label"])}</span></label>')
         default_date = (self.today + dt.timedelta(days=21)).isoformat()
         form = f"""<form id="plan-form" class="form-col" novalidate>
-  <h2>누구의 무슨 날인가요?</h2>
-  <p class="hint">관계와 날짜만 넣으면 오늘 할 일을 순서대로 보여 줍니다. 브랜드 이름 없이 ‘떠보기 카드’로 상대 취향도 살짝 떠볼 수 있어요.</p>
+  <h2>준비표 만들기</h2>
+  <p class="hint">관계와 날짜만 고르면 오늘 할 일을 순서대로 보여 드려요.</p>
   <fieldset>
     <legend>관계</legend>
     <div class="chips">{''.join(chips)}</div>
@@ -539,11 +539,14 @@ class Builder:
 </section>"""
 
         hero_sub = ("생신·기념일 준비 수첩")
+        hint_href = f"hint/?rel=parents&amp;to=%EC%96%B4%EB%A8%B8%EB%8B%88&amp;date={default_date}"
         body = f"""
 <section class="hero">
   <p class="eyebrow">{hero_sub} · <span class="week">{esc(self.week_label)} · {esc(self.edition_short)} 에디션</span></p>
-  <h1>어머니 생신 D-21,<br>눈치 안 채고 떠보고 —<br>AI 6곳이 가장 많이 부른 선물부터 챙겨요.</h1>
-  <p class="lede">관계와 날짜를 넣으면 오늘 할 일을 순서대로 보여 줍니다. 브랜드 이름 없이 상대 취향을 살짝 떠보는 <b>떠보기 카드</b>로 선물 방향을 고르고, 후보는 GenRank.com이 이번 주 AI 6곳에 직접 묻고 센 답에서 <b>안전빵</b>과 <b>히든픽</b> 두 갈래로 보여 드려요. 카드와 캘린더 알림까지 이 화면에서 끝나요.</p>
+  <h1>어머니 생신 D-21,<br>눈치 안 채고 떠보기부터.</h1>
+  <p class="lede">브랜드 이름 없이 3초 만에 상대 취향을 떠보고, AI 6곳이 가장 많이 부른 선물부터 D-day 준비표·카드·캘린더 알림까지 한 화면에서 끝내요.</p>
+  <p class="hero-cta"><a class="btn btn-accent btn-hero" id="hero-hint" href="{hint_href}">브랜드 이름 없이 3초 만에 취향 떠보기</a></p>
+  <p class="hero-sub">로그인 없이 바로 · <a href="#plan-form">날짜부터 준비표 만들기</a></p>
 </section>
 <section class="app" aria-label="준비표 만들기">
   {form}
@@ -576,7 +579,7 @@ class Builder:
                   "inLanguage": "ko", "applicationCategory": "LifestyleApplication",
                   "operatingSystem": "Any", "description": desc,
                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}
-        page = self.layout(title="챙김 — 어머니 생신 D-21, 눈치 안 채고 떠보고 AI 6곳이 가장 많이 부른 선물부터 챙겨요",
+        page = self.layout(title="챙김 — 어머니 생신 D-21, 눈치 안 채고 떠보기부터 (AI 6곳 선물 준비표)",
                            desc=desc, path="", root="", body=body, og_key="home",
                            og_title="어머니 생신 D-21, 눈치 안 채고 떠보고 선물 챙기기",
                            og_eyebrow=f"생신 준비 수첩 · {self.week_label}", jsonld=jsonld, script=True)

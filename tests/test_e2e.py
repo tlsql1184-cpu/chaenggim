@@ -98,6 +98,30 @@ class E2ETest(unittest.TestCase):
         self.assertLessEqual(overflow, 1, f"390px 가로 넘침 {overflow}px")
         self.assertEqual(errs, [])
 
+    def test_first_screen_hint_cta_above_fold_and_opens_hint(self):
+        for w, h in ((390, 844), (320, 568)):
+            page = self.ctx(w, h).new_page()
+            page.goto(self.base, wait_until="networkidle")
+            page.wait_for_timeout(200)
+            h1 = page.locator("h1").inner_text()
+            self.assertEqual(h1.count("\n"), 1, repr(h1))
+            self.assertIn("어머니 생신 D-21", h1)
+            cta = page.locator("#hero-hint")
+            self.assertTrue(cta.is_visible())
+            self.assertEqual(cta.inner_text().strip(), "브랜드 이름 없이 3초 만에 취향 떠보기")
+            bb = cta.bounding_box()
+            self.assertIsNotNone(bb)
+            self.assertLessEqual(bb["y"] + bb["height"], h, f"{w}x{h} 첫 화면 아래로 CTA가 밀림: {bb}")
+            self.assertGreaterEqual(round(bb["height"]), 44, f"CTA 높이 {bb['height']}")
+            self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth - window.innerWidth"), 1)
+            page.close()
+        page = self.ctx().new_page()
+        page.goto(self.base, wait_until="networkidle")
+        page.locator("#hero-hint").click()
+        page.wait_for_load_state("networkidle")
+        self.assertIn("/hint/", page.url)
+        self.assertEqual(page.locator(".hint-opt").count(), 3)
+
     def test_320_no_overflow_and_touch_targets(self):
         page = self.ctx(320, 568).new_page()
         page.goto(self.base, wait_until="networkidle")

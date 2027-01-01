@@ -37,3 +37,15 @@ python3 scripts/capture_screens.py                          # docs/screens/ 33�
 
 - 실측 동기화: 2027-01-01, GenRank.com API v2, 이번 주 2026-12-27(2026-53주, 방법론 7.3) + 이전 주 2026-12-20(7.2)·2026-12-13·2026-12-06, 질문 24개 × 6 AI = 답변 144/144.
 - API 키(`grk_…`)는 환경변수에만 있고 저장소·화면·캐시에 없습니다(테스트 검사).
+
+## v3 (2027-01-01) — 2차 심사평(54.2 / 80) 반영
+
+2차 재심(커밋 `a458eb7…`) 뒤 확보한 심사평의 핵심은 "README가 길어 일부만 읽힘(실행 방법·재빌드 일정·모바일 화면 자료가 전달되지 않음)"과 "첫 화면이 날짜·관계 입력을 먼저 요구하고 설명이 길다"였습니다. v3는 기능을 더하지 않고 **전달과 첫인상**을 고쳤습니다.
+
+| 2차 감점(요지) | v3에서 바꾼 것 | 확인 |
+|---|---|---|
+| 안정성 "README 실행 방법 항목이 보이지 않음" | README를 37KB → **7.6KB(65줄)**로 압축, 첫 100줄에 실행 명령 5줄(`venv`·`pip install`·`fetch_data.py`·`build_site.py`·`unittest`)·`requirements.txt` 포함 | `README.md`, `requirements.txt`, `tests/test_v3.py` |
+| GenRank 연결 "새 측정 주에 맞춰 다시 만드는 일정이 확인되지 않음" | README 앞머리에 `.github/workflows/deploy.yml`·월요일 06:00 KST·`cron: 0 21 * * 0`·`GENRANK_API_KEY`를 먼저 명시 | `README.md` 「GenRank API v2 경로 · 주간 자동 재빌드」 |
+| 디자인 "휴대전화 화면 자료를 확인할 수 없음" | README에 대표 실화면 4장(390×844·320×568·1280×900·`/hint/`)을 임베드하고, **치수·44px·글꼴·팔레트·상태 8종을 본문 텍스트로** 명세. 전체 33장 갤러리는 [`docs/screens/README.md`](screens/README.md)로 분리 | `README.md` 「휴대전화 화면·디자인 명세」, `docs/screens/` |
+| 사용자와 문제 "첫 화면이 날짜와 관계를 넣어야 쓸 수 있고 설명이 길어 바로 쓸 이유가 약함" | 첫 화면 h1을 3줄→**2줄**(`어머니 생신 D-21,` / `눈치 안 채고 떠보기부터.`), lede를 4문장→**1문장**으로 줄이고, 스크롤 없이 보이는 빨간 CTA **「브랜드 이름 없이 3초 만에 취향 떠보기」** → `/hint/` 원클릭을 폼보다 먼저 배치. 관계·날짜 폼과 D-day 준비표는 그대로 아래에 유지 | `scripts/build_site.py` `build_index`, `assets/style.css`, E2E `test_first_screen_hint_cta_above_fold_and_opens_hint` |
+| 독창성 "순위·언급 비율 화면" 인상 | README 제목·한 줄 정의·첫 문단을 **「눈치 안 채고 떠보기 카드」(`/hint/`) → AI 6곳 실데이터 합의도·4주 변화 → D-day 선물 결정** 순서로 다시 씀 | `README.md` 상단 |

@@ -1,0 +1,5 @@
+# 빌드 핵심은 Python 3.10+ 표준 라이브러리만으로 동작합니다.
+# 아래는 공유 그림(OG PNG)과 글꼴 서브셋(woff2)까지 만들 때 쓰는 선택 패키지입니다.
+pillow
+fonttools
+brotli
