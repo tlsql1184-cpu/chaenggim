@@ -73,6 +73,8 @@ scripts/fetch_data.py   probe(탐색) / sync(최신 완료 주 수집 → data/d
 scripts/assemble.py     응답 → 화면 데이터 (질문별 집계·관계 매핑·사실 계산)
 scripts/make_fixture.py 샘플 데이터 생성
 scripts/build_site.py   정적 사이트 생성 (site/)
+scripts/setup_fonts.sh  CI용 빌드 도구·한글 글꼴 설치 (로컬은 /workspace/.fonts 사용)
+scripts/ci_build.sh     CI용 빌드 (GITHUB_REPOSITORY로 site URL을 만들어 build_site.py 실행)
 assets/style.css|app.js 화면 디자인·동작 (의존성 0)
 data/cache/             주별 API 응답 원본 캐시 (다음 빌드에서 재사용)
 data/fixture/           샘플 데이터 (실측 아님)
